@@ -41,6 +41,9 @@ export const metadata: Metadata = {
     ],
     apple: '/favicon-180x180.png',
   },
+  ...(process.env.CONTEXT === "deploy-preview"
+    ? { robots: { index: false, follow: false } }
+    : {}),
 };
 
 const siteJsonLd = getSiteJsonLd();
@@ -72,6 +75,20 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         />
         <Suspense fallback={<FiltersLoader />}>
           <FiltersProvider>
+            {process.env.CONTEXT === "deploy-preview" && (
+              <div
+                role="status"
+                style={{
+                  background: "#134e4a",
+                  color: "#fff",
+                  textAlign: "center",
+                  padding: "0.6rem 1rem",
+                  fontSize: "0.95rem",
+                }}
+              >
+                Draft preview only — not live on planyourpark.com. Unpublished draft posts and a few ride-finder updates are visible here so they can be reviewed.
+              </div>
+            )}
             <Header />
             <main className="main-content">
               {children}
