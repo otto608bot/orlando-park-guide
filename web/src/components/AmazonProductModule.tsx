@@ -29,7 +29,7 @@ function ProductLink({
       >
         <span className="amp-item-row">
           <span className="amp-item-name">{product.name}</span>
-          <span className="amp-cta">View →</span>
+          <span className="amp-cta">See on Amazon</span>
         </span>
         <span className="amp-item-why">{product.why}</span>
       </a>

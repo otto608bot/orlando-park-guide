@@ -294,6 +294,9 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
     const text = portableBlockText(value) || plainReactText(children);
     const flushed = flushPendingModule();
     pendingHeading = text;
+    if (Tag === "h2") {
+      nextOrderedListStart = 1;
+    }
     return (
       <>
         {flushed}
