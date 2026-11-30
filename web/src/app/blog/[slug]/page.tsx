@@ -261,7 +261,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
   const firstAffiliateBlockKey = bodyAlreadyHasAmazonDisclosure
     ? null
     : findFirstAffiliateBlockKey(post.body, slug);
-  const disclosure = { shown: false };
+  const disclosure = { shown: bodyAlreadyHasAmazonDisclosure };
   let pendingHeading: string | null = null;
 
   function disclosureIfBlock(value?: { _key?: string }) {
