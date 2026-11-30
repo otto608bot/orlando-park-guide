@@ -1,0 +1,34 @@
+[
+ {
+  "draftId": "drafts.ride-legoland-kid-power-towers",
+  "name": "Kid Power Towers",
+  "field": "closureNote",
+  "before": "Closed starting Nov 10, 2026; LEGOLAND lists no reopening date (checked Nov 16, 2026)",
+  "after": null,
+  "source": "https://www.legoland.com/florida/plan-your-visit/know-before-you-go/temporary-closures/"
+ },
+ {
+  "draftId": "drafts.ride-legoland-kid-power-towers",
+  "name": "Kid Power Towers",
+  "field": "isClosed",
+  "before": true,
+  "after": false,
+  "source": "https://www.legoland.com/florida/plan-your-visit/know-before-you-go/temporary-closures/"
+ },
+ {
+  "draftId": "drafts.ride-legoland-duplo-tractor",
+  "name": "DUPLO Tractor",
+  "field": "isClosed",
+  "before": null,
+  "after": true,
+  "source": "https://www.legoland.com/florida/plan-your-visit/know-before-you-go/temporary-closures/"
+ },
+ {
+  "draftId": "drafts.ride-legoland-duplo-tractor",
+  "name": "DUPLO Tractor",
+  "field": "closureNote",
+  "before": null,
+  "after": "Temporarily closed starting Nov 2, 2026, with no reopening date given, per LEGOLAND Florida's official temporary closures page (checked Nov 30, 2026).",
+  "source": "https://www.legoland.com/florida/plan-your-visit/know-before-you-go/temporary-closures/"
+ }
+]

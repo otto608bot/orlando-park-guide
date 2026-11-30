@@ -1,0 +1,18 @@
+{
+ "_createdAt": "2026-11-10T14:21:50Z",
+ "_id": "ride-legoland-duplo-tractor",
+ "_rev": "21hSuEQTviULGZpa4rUMU8",
+ "_type": "ride",
+ "_updatedAt": "2026-11-10T14:21:50Z",
+ "accessibility": [],
+ "description": "A toddler tractor ride through DUPLO Valley; under 42\" ride with a responsible person 14+ and 48\"+. No handheld infants.",
+ "heightRequirement": 0,
+ "name": "DUPLO Tractor",
+ "park": "LEGOLAND Florida",
+ "rideType": "Kiddie Ride",
+ "slug": {
+  "_type": "slug",
+  "current": "ll-duplo-tractor"
+ },
+ "thrillLevel": 1
+}

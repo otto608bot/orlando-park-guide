@@ -1,0 +1,44 @@
+GSC sc-domain:planyourpark.com, read-only pull 2026-11-30 (scripts: gsc_pull_2026-11-30.py). Pattern: how ma[ny]y? rides|how many attractions|number of rides|epcot size
+
+=== 28d 2026-11-01..2026-11-28: queries=11 impressions=94 clicks=0 CTR=0.00% impr-weighted avg pos=26.0
+  0 clk   23 impr  pos  29.8 | how may rides are at epcot
+  0 clk   17 impr  pos  19.5 | how many rides are at animal kingdom
+  0 clk   15 impr  pos  35.5 | how many rides are at legoland florida
+  0 clk   11 impr  pos  20.5 | how many rides are at magic kingdom
+  0 clk    9 impr  pos  25.1 | how many rides at epic universe
+  0 clk    5 impr  pos  27.6 | epcot size
+  0 clk    5 impr  pos  35.0 | how many rides are at epic universe
+  0 clk    5 impr  pos  16.6 | how many rides will epic universe have
+  0 clk    2 impr  pos  11.0 | how many rides at epcot
+  0 clk    1 impr  pos   1.0 | how many rides are in animal kingdom?
+  0 clk    1 impr  pos  28.0 | how many rides does epic universe have
+
+=== 90d 2026-08-31..2026-11-28: queries=14 impressions=137 clicks=0 CTR=0.00% impr-weighted avg pos=29.8
+  0 clk   34 impr  pos  39.0 | how many rides are at legoland florida
+  0 clk   32 impr  pos  29.3 | how may rides are at epcot
+  0 clk   17 impr  pos  19.5 | how many rides are at animal kingdom
+  0 clk   11 impr  pos  20.5 | how many rides are at magic kingdom
+  0 clk   10 impr  pos  29.0 | epcot size
+  0 clk   10 impr  pos  37.8 | how many rides are at epic universe
+  0 clk   10 impr  pos  25.2 | how many rides at epic universe
+  0 clk    5 impr  pos  16.6 | how many rides will epic universe have
+  0 clk    2 impr  pos  11.0 | how many rides at epcot
+  0 clk    2 impr  pos  47.0 | how many rides does epic universe have
+  0 clk    1 impr  pos  29.0 | how many rides are at islands of adventure
+  0 clk    1 impr  pos   1.0 | how many rides are in animal kingdom?
+  0 clk    1 impr  pos  47.0 | how many rides are in each park at disney world
+  0 clk    1 impr  pos  65.0 | how many rides at universal studios orlando
+
+=== 28d pages ranking for the cluster (query x page)
+   24 impr pos  28.6 https://planyourpark.com/parks/epcot/
+   19 impr pos  24.2 https://planyourpark.com/blog/epic-universe-rides-ranked-guide/
+   12 impr pos  33.5 https://planyourpark.com/rides/for/legoland-48/
+   11 impr pos  20.5 https://planyourpark.com/blog/magic-kingdom-with-kids-rides-by-height/
+   10 impr pos  19.4 https://planyourpark.com/blog/animal-kingdom-with-kids-rides-by-height
+    9 impr pos  30.3 https://planyourpark.com/blog/epcot-with-kids-rides-by-height/
+    8 impr pos  17.2 https://planyourpark.com/blog/animal-kingdom-with-kids-rides-by-height/
+    2 impr pos  57.5 https://planyourpark.com/parks/legoland-florida/
+    1 impr pos  53.0 https://planyourpark.com/rides/for/epic-universe-48/
+    1 impr pos  16.0 https://planyourpark.com/blog/legoland-florida-rides-by-height/
+
+Site query-level totals (anonymized queries excluded by GSC): {'28': (2887, 0, 598), '90': (4811, 1, 784)}

@@ -1,0 +1,1 @@
+[{'_id': 'drafts.ride-legoland-duplo-tractor', 'closureNote': "Temporarily closed starting Nov 2, 2026, with no reopening date given, per LEGOLAND Florida's official temporary closures page (checked Nov 30, 2026).", 'heightRequirement': 0, 'isClosed': True}, {'_id': 'drafts.ride-legoland-kid-power-towers', 'closureNote': None, 'heightRequirement': 38, 'isClosed': False}]
