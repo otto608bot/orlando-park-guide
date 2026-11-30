@@ -17,7 +17,7 @@
 Prices, wait times, crowd predictions, Lightning Lane/Express policies, age-to-height mapping, LEGOLAND holiday event details (not fetched), Universal holiday details (linked to the Nov 23 post), Antarctica: Empire of the Penguin (no longer on SeaWorld's rides page; status unconfirmed), SEAQuest (opens 2027, not counted).
 
 ## Open issues for the reviewer
-1. **Images not generated yet** (executor has no image tool). Prompts, sizes and exact paths are in `ops/buffer/how-many-rides-orlando-theme-parks-2026-11/README.md`. No hero on the draft yet; `set_hero.py` is ready.
+1. **Images generated 2026-11-30** (new, original; files in `ops/buffer/how-many-rides-orlando-theme-parks-2026-11/images/`). Hero set on `drafts.blogPost-how-many-rides-orlando-theme-parks` only via `set_hero.py` (asset `image-9820c977dff950557a123ce5c5c9055d0d65009e-1376x768-jpg`); nothing published.
 2. **Ride-finder drafts created (Sanity drafts only, `ride-fix-2026-11-30/`):** Kid Power Towers isClosed true→false (closureNote removed); DUPLO Tractor isClosed→true + dated closureNote. Publish with the post or revert via `revert.py`.
 3. **Flagged, not changed:** temporary closures (Jurassic Park River Adventure to Dec 16, Monsters Unchained Dec 11–15, NINJAGO and The Dragon to Dec 18, Abby's Flower Tower), Antarctica still open in Sanity, Elmo's Choo Choo Train 36 vs "36 or with a companion", missing docs (Main Street Vehicles; SeaWorld Abby's Flower Tower, Cookie Drop!, Slimey's Slider, Sunny Day Carousel).
 4. Publish-day recheck: Tiana's reopening (Disney says December 2026), Jurassic Park River Adventure (Dec 17), LEGOLAND closures page.

@@ -1,5 +1,5 @@
 # Image specs + prompts: How Many Rides Are at Each Orlando Theme Park? 2026 Counts by Height
-Slug: `how-many-rides-orlando-theme-parks` · Pack written 2026-11-30 · Status: **images NOT generated yet** (executor has no image tool; parent bot generates, then resumes the executor).
+Slug: `how-many-rides-orlando-theme-parks` · Pack written 2026-11-30 · Status: **images generated 2026-11-30** (new, original; parent bot generated, checked for no text/logos/characters). Hero set on the Sanity draft only (asset `image-9820c977dff950557a123ce5c5c9055d0d65009e-1376x768-jpg`).
 All art must be **new and original for this post**: never reused or cropped from another post's art (Bennett, Nov 2). Follow `ops/hero-image-style.md`.
 
 ## Exact target files (worktree `/workspace/pyp-wt-2026-11-30`)
@@ -8,7 +8,7 @@ All art must be **new and original for this post**: never reused or cropped from
 | Blog hero (`heroImage` on `drafts.blogPost-how-many-rides-orlando-theme-parks`) | 16:9 | `ops/buffer/how-many-rides-orlando-theme-parks-2026-11/images/hero-1376x768.jpg` | **1376×768 JPG, q85–90** (resize from 16:9; ~1.79:1, slight center crop) |
 | Instagram (+ FB if an image post is used) | 1:1 | `ops/buffer/how-many-rides-orlando-theme-parks-2026-11/images/instagram-1x1.jpg` | **1080×1080 JPG** |
 | Pinterest pin | 9:16, then center-crop to 2:3 | `ops/buffer/how-many-rides-orlando-theme-parks-2026-11/images/pin-1000x1500.jpg` | **1000×1500 JPG** (don't commit the uncropped 9:16) |
-Delete `images/.gitkeep` once the files are in.
+`images/.gitkeep` deleted (files are in). Sources were 1280×720 / 1024×1024 / 720×1280, so all three are slight Lanczos upscales (pin ~1.39× after the 2:3 crop).
 
 ## Rules for every image (ops/hero-image-style.md + Bennett's rules)
 - Photorealistic travel-photo look with AI-illustrated polish. Not flat, vector or cartoon. Warm golden hour or bright blue sky.
@@ -28,7 +28,7 @@ Tall palm trees, pink and purple flower beds along the plaza; a subtle holiday t
 Sky: peach and soft orange sunset glow with light clouds. Horizon in the upper third, family in the lower third, the ride-filled valley and globe as the focal point near center so a 16:9 card crop keeps them.
 Wide establishing shot, 16:9. No text, no signs, no numbers, no logos, no brand marks, no cartoon or costumed characters, no readable words anywhere.
 ```
-**Alt text:** write after generating, describing the actual image (draft: "A family of four looks out from a plaza railing over a valley of carousel, river boat, coaster and train rides, with a sandstone fairytale castle, a bronze ring-globe fountain and palm trees at sunset.").
+**Alt text (final):** "A family of four seen from behind at a brick plaza railing, a child on dad's shoulders, looks out over a theme-park valley with a striped carousel, a turquoise river with boats, a looping coaster, a swing tower, a steam train on a trestle, a bronze globe fountain and a sandstone castle with teal turrets at sunset."
 
 ## 2) SOCIAL — Instagram/Facebook 1:1 → 1080×1080 JPG. Fun, close-up kids' delight on a ride
 ```
@@ -38,7 +38,7 @@ Carousel canopy overhead with warm round bulbs glowing and a few red-and-gold ho
 Square 1:1 composition, the kids' faces and raised arms in the upper-center, safe margins on all sides.
 No text, no signs, no numbers, no logos, no brand marks, no cartoon or costumed characters, no readable words.
 ```
-**Alt text:** write after generating (draft: "Two laughing kids throw their arms up on a sea-horse and flamingo carousel ride while a parent smiles beside them under glowing bulbs and holiday garlands.").
+**Alt text (final):** "Two laughing kids throw their arms up while riding a teal sea-horse and a pink flamingo on a carousel, as a smiling dad holds the pole beside them under glowing bulbs and red-and-gold holiday garlands."
 
 ## 3) SOCIAL — Pinterest pin, 9:16 → center-crop to 1000×1500 JPG. A ride-in-motion moment
 ```
@@ -48,7 +48,7 @@ Below and behind: a winding turquoise river with a small boat ride, pink and pur
 Keep the coaster car and kids in the center two-thirds so a 2:3 center-crop loses nothing important; leave the top 15% as calm sky.
 No text, no signs, no numbers, no logos, no brand marks, no cartoon or costumed characters, no readable words.
 ```
-**Alt text:** write after generating (draft: "Two kids with hands up and a grinning parent ride the front car of a teal-and-coral family coaster cresting a hill between palm trees, with a river, a sandstone tower and a ring-globe sculpture below.").
+**Alt text (final):** "Two kids with hands up and a grinning parent ride a teal-and-coral family coaster car past palm trees, with a sandstone tower, a ring-globe sculpture and a turquoise river with a boat behind them."
 
 ## After generating (parent resumes the executor)
 1. Save the three files at the exact paths above (hero resized to 1376×768; pin center-cropped to 1000×1500).

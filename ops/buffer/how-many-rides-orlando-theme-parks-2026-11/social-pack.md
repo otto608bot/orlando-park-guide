@@ -2,7 +2,7 @@
 Status: **DRAFT. Do not queue, do not shareNow, do not create Buffer posts or ideas.** Nothing was sent to Buffer.
 - The post is a Sanity draft (`drafts.blogPost-how-many-rides-orlando-theme-parks`) and is **not live yet**. The URLs below 404 until it is published.
 - Use only after Bennett approves publish + queue (via Plan Your Park CEO).
-- **Images:** NOT generated yet (placeholders). New, original art is required (no crops/reuse). Prompts, sizes and exact paths are in `README.md`.
+- **Images:** generated 2026-11-30, new and original for this post (prompts in `README.md`). Hero is set on the Sanity draft only.
 - **Instagram bio:** already points to https://planyourpark.com/links/ (updates from Sanity on each deploy). No bio swap needed.
 
 Slug: `how-many-rides-orlando-theme-parks` · Campaign: `evergreen-2026-11` (UTM scheme per ops/distribution.md)
@@ -26,8 +26,8 @@ Plus how many your child can ride at each height, what's closed this December, a
 https://planyourpark.com/blog/how-many-rides-orlando-theme-parks/?utm_source=facebook&utm_medium=social&utm_campaign=evergreen-2026-11&utm_content=how-many-rides-orlando-theme-parks
 
 ## Instagram (planyourparknow)
-**Image:** `images/instagram-1x1.jpg` (1080×1080) — not generated yet
-**Alt text:** _(write after the image exists; must describe the actual image)_
+**Image:** `images/instagram-1x1.jpg` (1080×1080)
+**Alt text:** Two laughing kids throw their arms up while riding a teal sea-horse and a pink flamingo on a carousel, as a smiling dad holds the pole beside them under glowing bulbs and red-and-gold holiday garlands.
 
 **Caption:**
 How many rides can your kid actually ride? 🎠🎢
@@ -47,15 +47,15 @@ Counted from each park's official pages Nov 30, 2026. Full list by height for al
 - **Title:** How Many Rides Are at Each Orlando Theme Park? (2026, by Height)
 - **Description:** Ride counts for 9 Orlando theme parks: Magic Kingdom, EPCOT, Hollywood Studios, Animal Kingdom, Universal Studios Florida, Islands of Adventure, Epic Universe, LEGOLAND Florida and SeaWorld Orlando. See how many rides have no height minimum, how many open at 40 and 44 inches, every ride listed by height, and what's closed in December 2026. Checked on official park pages November 30, 2026.
 - **Board:** **Orlando Theme Parks** (boardServiceId `1106900483355706576`), the existing board used in prior packs. Not re-checked in Buffer (no Buffer API used).
-- **Image:** `images/pin-1000x1500.jpg` (1000×1500, center-cropped to 2:3) — not generated yet
-- **Alt text:** _(write after the image exists)_
+- **Image:** `images/pin-1000x1500.jpg` (1000×1500, center-cropped to 2:3)
+- **Alt text:** Two kids with hands up and a grinning parent ride a teal-and-coral family coaster car past palm trees, with a sandstone tower, a ring-globe sculpture and a turquoise river with a boat behind them.
 - **Destination URL:** https://planyourpark.com/blog/how-many-rides-orlando-theme-parks/?utm_source=pinterest&utm_medium=social&utm_campaign=evergreen-2026-11&utm_content=how-many-rides-orlando-theme-parks
 
 ## Checks
 - [x] UTM matches the approved scheme: `?utm_source={facebook|instagram|pinterest}&utm_medium=social&utm_campaign=evergreen-2026-11&utm_content=how-many-rides-orlando-theme-parks`
 - [x] Counts, heights and dates match the post and official pages (accessed 2026-11-30)
 - [x] No prices; no baked-in text in image prompts; no Disney/Universal/LEGO/SeaWorld logos or trademarked characters in prompts
-- [ ] Images generated (new, original) + alt text written to match
-- [ ] Hero set on the Sanity draft (`set_hero.py` in ops/drafts/how-many-rides-orlando-theme-parks/)
+- [x] Images generated (new, original) + alt text written to match
+- [x] Hero set on the Sanity draft (`set_hero.py` in ops/drafts/how-many-rides-orlando-theme-parks/)
 - [ ] Post published (needs Bennett's approval)
 - [ ] Times confirmed by CEO; not queued
