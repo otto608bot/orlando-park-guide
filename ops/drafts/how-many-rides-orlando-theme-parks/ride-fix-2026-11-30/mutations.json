@@ -1,0 +1,39 @@
+[
+ {
+  "createOrReplace": {
+   "_id": "drafts.ride-legoland-kid-power-towers",
+   "_type": "ride",
+   "accessibility": [],
+   "description": "Pull yourself up the tower, then float back down. Under 48\" ride with a responsible rider 14+. (Official height chart says 30\"; the ride page says 38\". Using 38\".)",
+   "heightRequirement": 38,
+   "isClosed": false,
+   "name": "Kid Power Towers",
+   "park": "LEGOLAND Florida",
+   "rideType": "Drop Tower",
+   "slug": {
+    "_type": "slug",
+    "current": "ll-kid-power-towers"
+   },
+   "thrillLevel": 2
+  }
+ },
+ {
+  "createOrReplace": {
+   "_id": "drafts.ride-legoland-duplo-tractor",
+   "_type": "ride",
+   "accessibility": [],
+   "description": "A toddler tractor ride through DUPLO Valley; under 42\" ride with a responsible person 14+ and 48\"+. No handheld infants.",
+   "heightRequirement": 0,
+   "name": "DUPLO Tractor",
+   "park": "LEGOLAND Florida",
+   "rideType": "Kiddie Ride",
+   "slug": {
+    "_type": "slug",
+    "current": "ll-duplo-tractor"
+   },
+   "thrillLevel": 1,
+   "isClosed": true,
+   "closureNote": "Temporarily closed starting Nov 2, 2026, with no reopening date given, per LEGOLAND Florida's official temporary closures page (checked Nov 30, 2026)."
+  }
+ }
+]
