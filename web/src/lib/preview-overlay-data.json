@@ -1,0 +1,3415 @@
+{
+ "blogSlug": "how-many-rides-orlando-theme-parks",
+ "blog": {
+  "_id": "drafts.blogPost-how-many-rides-orlando-theme-parks",
+  "author": {
+   "_type": "author",
+   "name": "Plan Your Park"
+  },
+  "body": [
+   {
+    "_key": "2dc798073083",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "2365d48f44e3",
+      "_type": "span",
+      "marks": [],
+      "text": "Heads up: some ticket and gear links in this guide are affiliate links. If you book or buy through them, we may earn a commission at no extra cost to you. "
+     },
+     {
+      "_key": "00df0e258127",
+      "_type": "span",
+      "marks": [
+       "69466e3d9baf"
+      ],
+      "text": "See our affiliate disclosure"
+     },
+     {
+      "_key": "8dbdaa7792e8",
+      "_type": "span",
+      "marks": [],
+      "text": "."
+     }
+    ],
+    "markDefs": [
+     {
+      "_key": "69466e3d9baf",
+      "_type": "link",
+      "href": "/affiliate-disclosure/"
+     }
+    ],
+    "style": "normal"
+   },
+   {
+    "_key": "b61726c66dbe",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "bbfff5e4d969",
+      "_type": "span",
+      "marks": [],
+      "text": "Quick Answer: Ride Counts for 9 Orlando Theme Parks"
+     }
+    ],
+    "markDefs": [],
+    "style": "h2"
+   },
+   {
+    "_key": "21b37f2fd1fa",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "9d9688dbdb94",
+      "_type": "span",
+      "marks": [],
+      "text": "We counted every ride on each park's official attraction list on "
+     },
+     {
+      "_key": "ab4ea64215a8",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "November 30, 2026"
+     },
+     {
+      "_key": "fd372179ceb1",
+      "_type": "span",
+      "marks": [],
+      "text": ". Here's how many rides each park has, and how many your child can ride at each height:"
+     }
+    ],
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "ec2f818c3cbf",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "1fabf18dae41",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "Magic Kingdom:"
+     },
+     {
+      "_key": "333fdedfde34",
+      "_type": "span",
+      "marks": [],
+      "text": " 23 rides. 16 have no minimum height, and 20 are open to kids under 40 inches."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "3d36c2f029ea",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "ac80f059aa4b",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "EPCOT:"
+     },
+     {
+      "_key": "8622784701eb",
+      "_type": "span",
+      "marks": [],
+      "text": " 11 rides. 7 have no minimum height."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "777e470670ae",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "9a44855f9070",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "Hollywood Studios:"
+     },
+     {
+      "_key": "1a96623c6f0e",
+      "_type": "span",
+      "marks": [],
+      "text": " 9 rides. 2 have no minimum height, and 5 are open to kids under 40 inches."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "db7ba276881e",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "38e23eae7020",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "Animal Kingdom:"
+     },
+     {
+      "_key": "4a4c64b15bea",
+      "_type": "span",
+      "marks": [],
+      "text": " 6 rides. 3 have no minimum height."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "b10e8ca35851",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "1e5b93b3720a",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "Universal Studios Florida:"
+     },
+     {
+      "_key": "694378e78b62",
+      "_type": "span",
+      "marks": [],
+      "text": " 12 rides. 3 have no minimum height, and 5 are open to kids under 40 inches."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "043d9e8178f6",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "88694365a635",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "Universal Islands of Adventure:"
+     },
+     {
+      "_key": "e7dafcc88953",
+      "_type": "span",
+      "marks": [],
+      "text": " 18 rides. 4 have no minimum height, and 9 are open to kids under 40 inches."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "9f3deaa781fa",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "b05ee01e8b18",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "Universal Epic Universe:"
+     },
+     {
+      "_key": "44e466274031",
+      "_type": "span",
+      "marks": [],
+      "text": " 11 rides. 2 have no minimum height, and 8 are open once a child reaches 40 inches."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "8aa837e66bea",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "a112d2ba1c85",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "LEGOLAND Florida:"
+     },
+     {
+      "_key": "d73281dd750b",
+      "_type": "span",
+      "marks": [],
+      "text": " 25 rides. 18 are open to kids under 40 inches, and 5 of the 25 are closed right now."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "9e8b9073efbb",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "59b7724f9878",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "SeaWorld Orlando:"
+     },
+     {
+      "_key": "aecf59f5050b",
+      "_type": "span",
+      "marks": [],
+      "text": " 15 rides. 5 kid rides let smaller children ride with a supervising companion, and 5 coasters need 48 inches or more."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "198978d713f9",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "cfc192934868",
+      "_type": "span",
+      "marks": [],
+      "text": "That's "
+     },
+     {
+      "_key": "581ae39d02f2",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "130 rides"
+     },
+     {
+      "_key": "479dd9828d11",
+      "_type": "span",
+      "marks": [],
+      "text": " across the nine parks. Magic Kingdom and LEGOLAND Florida have the most rides for small kids. Islands of Adventure and SeaWorld have the most rides that need 48 inches or more (5 each). Want the list filtered to your child's height? Open our "
+     },
+     {
+      "_key": "489b5346dc5d",
+      "_type": "span",
+      "marks": [
+       "c04b8fd49bf5"
+      ],
+      "text": "ride finder"
+     },
+     {
+      "_key": "41f89b9406f4",
+      "_type": "span",
+      "marks": [],
+      "text": ", or start with "
+     },
+     {
+      "_key": "f4a9ed583daa",
+      "_type": "span",
+      "marks": [
+       "d2f775ebbd48"
+      ],
+      "text": "Disney World rides under 40 inches"
+     },
+     {
+      "_key": "2b7216c75a1e",
+      "_type": "span",
+      "marks": [],
+      "text": " and "
+     },
+     {
+      "_key": "fd3c83ec277a",
+      "_type": "span",
+      "marks": [
+       "2820a4b07fa2"
+      ],
+      "text": "Universal rides under 40 inches"
+     },
+     {
+      "_key": "de465c3bc8d5",
+      "_type": "span",
+      "marks": [],
+      "text": ". Still choosing a park? Try our "
+     },
+     {
+      "_key": "cad2a2ef68ac",
+      "_type": "span",
+      "marks": [
+       "c8fe28a09a5a"
+      ],
+      "text": "park chooser"
+     },
+     {
+      "_key": "c883166517fe",
+      "_type": "span",
+      "marks": [],
+      "text": "."
+     }
+    ],
+    "markDefs": [
+     {
+      "_key": "c04b8fd49bf5",
+      "_type": "link",
+      "href": "/rides/"
+     },
+     {
+      "_key": "d2f775ebbd48",
+      "_type": "link",
+      "href": "/rides/for/disney-world-under-40/"
+     },
+     {
+      "_key": "2820a4b07fa2",
+      "_type": "link",
+      "href": "/rides/for/universal-orlando-under-40/"
+     },
+     {
+      "_key": "c8fe28a09a5a",
+      "_type": "link",
+      "href": "/parks/"
+     }
+    ],
+    "style": "normal"
+   },
+   {
+    "_key": "2a3235b233fc",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "308bcdf051cd",
+      "_type": "span",
+      "marks": [],
+      "text": "How We Counted (and Why Other Sites Say Different Numbers)"
+     }
+    ],
+    "markDefs": [],
+    "style": "h2"
+   },
+   {
+    "_key": "a918b38692db",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "ffa72d7d56e8",
+      "_type": "span",
+      "marks": [],
+      "text": "There's no official \"ride count\" for most parks, so numbers online vary a lot. Here's our rule:"
+     }
+    ],
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "9e594734e7b7",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "0d65897e7971",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "A ride is anything you board:"
+     },
+     {
+      "_key": "d2c3197bb008",
+      "_type": "span",
+      "marks": [],
+      "text": " a vehicle, boat, train, seat or simulator."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "87c03850ae41",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "203bce05188b",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "Not counted:"
+     },
+     {
+      "_key": "b8cbe100a265",
+      "_type": "span",
+      "marks": [],
+      "text": " shows, films, play areas, splash pads, walk-through trails, character meets and extra-fee add-ons."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "2cbb069fd9e9",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "ecdf456fa09f",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "Counted once:"
+     },
+     {
+      "_key": "79a91a148de1",
+      "_type": "span",
+      "marks": [],
+      "text": " a train with several stations, a ride with two versions (like Mission: SPACE Green and Orange) and a ride with a holiday makeover (like Jingle Cruise)."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "e37d0e59317b",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "e41ef280cce7",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "Closed rides are included"
+     },
+     {
+      "_key": "0e47bf1adeba",
+      "_type": "span",
+      "marks": [],
+      "text": " if the park still has an official page for them, and they are marked below."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "f7ae936ff284",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "bba57cbe7ad6",
+      "_type": "span",
+      "marks": [],
+      "text": "That's why LEGOLAND's own FAQ says there are \"over 50 LEGOLAND Florida rides and attractions,\" while we count 25 rides. Both are right; they're counting different things."
+     }
+    ],
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "0167886b38de",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "83a66ac2b8c3",
+      "_type": "span",
+      "marks": [],
+      "text": "Heights come from each park's official ride pages and height charts, checked November 30, 2026. Parks change rules and schedules, so check the official app or the sign at each ride before you queue."
+     }
+    ],
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "a9a3c49ac860",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "fe3da5666ae8",
+      "_type": "span",
+      "marks": [],
+      "text": "Ride Counts by Height, Park by Park"
+     }
+    ],
+    "markDefs": [],
+    "style": "h2"
+   },
+   {
+    "_key": "06071dc474e0",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "f6f7d00aee3c",
+      "_type": "span",
+      "marks": [],
+      "text": "\"Under 40 inches\" includes rides with no minimum. \"Needs 48 inches\" means the ride's minimum is 48 inches or more. For SeaWorld, \"no minimum\" means SeaWorld's ride page lets smaller kids ride with a supervising companion."
+     }
+    ],
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "32c64d3d83e3",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "576da0767c60",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "Magic Kingdom:"
+     },
+     {
+      "_key": "e9e9849d9fe2",
+      "_type": "span",
+      "marks": [],
+      "text": " 23 rides. No minimum: 16. Under 40\": 20. At 40\": 21. At 44\": 22. Needs 48\"+: 1."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "9bac7cfc35eb",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "70b9642d3dab",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "EPCOT:"
+     },
+     {
+      "_key": "78e80fe93e1c",
+      "_type": "span",
+      "marks": [],
+      "text": " 11 rides. No minimum: 7. Under 40\": 7. At 40\": 10. At 44\": 11. Needs 48\"+: 0."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "ad5a149975de",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "03ea20288510",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "Hollywood Studios:"
+     },
+     {
+      "_key": "a2a78107edc1",
+      "_type": "span",
+      "marks": [],
+      "text": " 9 rides. No minimum: 2. Under 40\": 5. At 40\": 8. At 44\": 8. Needs 48\"+: 1."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "5d5e6f856bc1",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "5e619c7f68e1",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "Animal Kingdom:"
+     },
+     {
+      "_key": "8200c83b38da",
+      "_type": "span",
+      "marks": [],
+      "text": " 6 rides. No minimum: 3. Under 40\": 4. At 40\": 4. At 44\": 6. Needs 48\"+: 0."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "528ca2f59430",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "a2576d68198f",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "Universal Studios Florida:"
+     },
+     {
+      "_key": "78228a23511f",
+      "_type": "span",
+      "marks": [],
+      "text": " 12 rides. No minimum: 3. Under 40\": 5. At 40\": 9. At 44\": 11. Needs 48\"+: 1."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "cf5a19da9a14",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "63e951f8f7d8",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "Islands of Adventure:"
+     },
+     {
+      "_key": "9eeba19d612c",
+      "_type": "span",
+      "marks": [],
+      "text": " 18 rides. No minimum: 4. Under 40\": 9. At 40\": 10. At 44\": 13. Needs 48\"+: 5."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "75ac8c8f6eba",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "c8f6015c8f19",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "Epic Universe:"
+     },
+     {
+      "_key": "515dba55c1f5",
+      "_type": "span",
+      "marks": [],
+      "text": " 11 rides. No minimum: 2. Under 40\": 3. At 40\": 8. At 44\": 8. Needs 48\"+: 3."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "b722153b4b9c",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "d40cd9cf197d",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "LEGOLAND Florida:"
+     },
+     {
+      "_key": "9799b320234e",
+      "_type": "span",
+      "marks": [],
+      "text": " 25 rides. No minimum: 8. Under 40\": 18. At 40\": 22. At 44\": 24. Needs 48\"+: 1."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "45ec44d3f789",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "f7757581ffa1",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "SeaWorld Orlando:"
+     },
+     {
+      "_key": "9dc780f2dcae",
+      "_type": "span",
+      "marks": [],
+      "text": " 15 rides. No minimum: 5. Under 40\": 7. At 40\": 7. At 44\": 10. Needs 48\"+: 5."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "06857c92c4b5",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "c031b80cc34a",
+      "_type": "span",
+      "marks": [],
+      "text": "What the numbers show:"
+     }
+    ],
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "d1bc4cad75bd",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "316ee17a69cc",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "Under 40 inches,"
+     },
+     {
+      "_key": "177590fb37df",
+      "_type": "span",
+      "marks": [],
+      "text": " Magic Kingdom and LEGOLAND Florida give you the most to do."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "a6203a0fc628",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "a9fc7406a6ba",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "40 inches is the big jump"
+     },
+     {
+      "_key": "9dcc12f98bcf",
+      "_type": "span",
+      "marks": [],
+      "text": " at EPCOT, Hollywood Studios, Universal Studios Florida and Epic Universe, where 3 to 5 rides start at exactly 40 inches."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "ec7bd21d146c",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "b2c5c839d03b",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "44 inches"
+     },
+     {
+      "_key": "726def31c24a",
+      "_type": "span",
+      "marks": [],
+      "text": " opens every ride at EPCOT and Animal Kingdom."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "c29d97f556a0",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "1f3e97857467",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "48 inches"
+     },
+     {
+      "_key": "79f06abcddb6",
+      "_type": "span",
+      "marks": [],
+      "text": " matters most at Islands of Adventure and SeaWorld, where the biggest coasters need 48 to 54 inches."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "ab30ffb57730",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "76b239af393c",
+      "_type": "span",
+      "marks": [],
+      "text": "Heights are minimums, not readiness. A child can be tall enough and still not enjoy the dark, the noise or the drops."
+     }
+    ],
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "b644eb4527ae",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "f15abcccf69f",
+      "_type": "span",
+      "marks": [],
+      "text": "Closed or Changed in December 2026 (Checked November 30)"
+     }
+    ],
+    "markDefs": [],
+    "style": "h2"
+   },
+   {
+    "_key": "43db67ad03da",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "7ebaf51192d8",
+      "_type": "span",
+      "marks": [],
+      "text": "These are on each park's official pages as of November 30, 2026:"
+     }
+    ],
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "5df3ee5f1e26",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "44e130bf7de1",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "Tiana's Bayou Adventure (Magic Kingdom):"
+     },
+     {
+      "_key": "863ed57fa453",
+      "_type": "span",
+      "marks": [],
+      "text": " closed for routine refurbishment since November 2. Disney expects it to reopen in December 2026."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "86bae7daa103",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "bb10518e6893",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "Jurassic Park River Adventure (Islands of Adventure):"
+     },
+     {
+      "_key": "c0f713440346",
+      "_type": "span",
+      "marks": [],
+      "text": " closed for maintenance. Universal's ride page says it reopens on December 17, 2026."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "a76991c65493",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "9e0f98b093f7",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "Monsters Unchained: The Frankenstein Experiment (Epic Universe):"
+     },
+     {
+      "_key": "d02654930ff8",
+      "_type": "span",
+      "marks": [],
+      "text": " closed December 11 to 15, 2026."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "c91947f8ad9f",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "0b2f2ef89c99",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "LEGOLAND Florida:"
+     },
+     {
+      "_key": "9df35b64f903",
+      "_type": "span",
+      "marks": [],
+      "text": " LEGO NINJAGO The Ride and The Dragon are closed November 30 to December 18. Pirate River Quest, Battle of Bricksburg and DUPLO Tractor are temporarily closed with no reopening date listed."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "8984a661e38b",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "a15687fb44ce",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "SeaWorld Orlando:"
+     },
+     {
+      "_key": "16c7b62ea3d3",
+      "_type": "span",
+      "marks": [],
+      "text": " Infinity Falls and Abby's Flower Tower are closed for annual maintenance."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "4bda6d51bc07",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "dd179326ac16",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "Coming in 2027:"
+     },
+     {
+      "_key": "7ef144a59599",
+      "_type": "span",
+      "marks": [],
+      "text": " Disney says Pirates of the Caribbean will close for refurbishment starting January 11, 2027, and return near the end of the year. Universal lists Popeye & Bluto's Bilge-Rat Barges (January 9 to February 2), Fyre Drill (January 25 to February 4) and Harry Potter and the Forbidden Journey (February 8 to 19)."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "c042d1d11b05",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "fe89b6f5b3f5",
+      "_type": "span",
+      "marks": [],
+      "text": "Not counted above: Universal Volcano Bay and LEGOLAND Water Park are water parks. Both are closed right now; Universal says Volcano Bay plans to reopen on or before April 1, 2027."
+     }
+    ],
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "f4d3c7bf4459",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "d21f6e45c495",
+      "_type": "span",
+      "marks": [],
+      "text": "Holiday Versions of Rides This December"
+     }
+    ],
+    "markDefs": [],
+    "style": "h2"
+   },
+   {
+    "_key": "2ff81eacabd0",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "f811dabe40b6",
+      "_type": "span",
+      "marks": [],
+      "text": "A few Disney rides get a seasonal makeover. They're the same rides with the same heights, just dressed up for the holidays:"
+     }
+    ],
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "fd3b4eec16aa",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "63c94f2c658e",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "Jingle Cruise (Magic Kingdom):"
+     },
+     {
+      "_key": "4b0ef4de07f5",
+      "_type": "span",
+      "marks": [],
+      "text": " Jungle Cruise becomes the Jingle Cruise \"for a limited time,\" and Disney says Jungle Cruise returns early next year. No minimum height."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "7acc86306c83",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "f7fe3b1211c6",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "Living with the Land – Glimmering Greenhouses (EPCOT):"
+     },
+     {
+      "_key": "1378f55b95ff",
+      "_type": "span",
+      "marks": [],
+      "text": " a boat ride through greenhouses decorated with lights, offered November 27, 2026 to January 6, 2027. No minimum height."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "e00afbd9b8e1",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "e1785fa2189b",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "Guardians of the Galaxy: Cosmic Rewind (EPCOT):"
+     },
+     {
+      "_key": "a7f324e8fab2",
+      "_type": "span",
+      "marks": [],
+      "text": " seasonal songs from November 25, 2026 to January 6, 2027. 42 inches."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "42c77daaf6a2",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "92de35d09c23",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "Alien Swirling Saucers (Hollywood Studios):"
+     },
+     {
+      "_key": "4c6909475e02",
+      "_type": "span",
+      "marks": [],
+      "text": " new holiday tunes from November 4 to January 6. 32 inches."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "605c5faf6bf9",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "735af3027088",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "Rock 'n' Roller Coaster Starring The Muppets (Hollywood Studios):"
+     },
+     {
+      "_key": "35ce7061cf6b",
+      "_type": "span",
+      "marks": [],
+      "text": " four holiday tracks from November 4, 2026 to January 6, 2027. 48 inches."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "a2b9b03bce65",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "ad8bae000896",
+      "_type": "span",
+      "marks": [],
+      "text": "For Universal's holiday events, see our "
+     },
+     {
+      "_key": "63d1835434c9",
+      "_type": "span",
+      "marks": [
+       "4481602e2fc7"
+      ],
+      "text": "Universal Orlando parks with kids guide"
+     },
+     {
+      "_key": "7d9a208a2ad0",
+      "_type": "span",
+      "marks": [],
+      "text": "."
+     }
+    ],
+    "markDefs": [
+     {
+      "_key": "4481602e2fc7",
+      "_type": "link",
+      "href": "/blog/universal-orlando-parks-with-kids/"
+     }
+    ],
+    "style": "normal"
+   },
+   {
+    "_key": "2dfdd3a599b9",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "91c7eb71e1aa",
+      "_type": "span",
+      "marks": [],
+      "text": "Magic Kingdom: 23 Rides"
+     }
+    ],
+    "markDefs": [],
+    "style": "h2"
+   },
+   {
+    "_key": "086729137f4c",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "e2444fce0552",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "No minimum (16):"
+     },
+     {
+      "_key": "b8f1dc9d242c",
+      "_type": "span",
+      "marks": [],
+      "text": " Astro Orbiter, Buzz Lightyear's Space Ranger Spin, Dumbo the Flying Elephant, Haunted Mansion, \"it's a small world,\" Jungle Cruise (Jingle Cruise right now), Mad Tea Party, The Magic Carpets of Aladdin, Main Street Vehicles, The Many Adventures of Winnie the Pooh, Peter Pan's Flight, Pirates of the Caribbean, Prince Charming Regal Carrousel, Tomorrowland Transit Authority PeopleMover, Under the Sea ~ Journey of The Little Mermaid and the Walt Disney World Railroad."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "3a04ea8335b8",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "0827a3bfe321",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "32 inches:"
+     },
+     {
+      "_key": "da05d0bf0cc1",
+      "_type": "span",
+      "marks": [],
+      "text": " Tomorrowland Speedway. "
+     },
+     {
+      "_key": "ca3a8fbf56e9",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "35 inches:"
+     },
+     {
+      "_key": "82b0540ed3ef",
+      "_type": "span",
+      "marks": [],
+      "text": " The Barnstormer. "
+     },
+     {
+      "_key": "1962455ac233",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "38 inches:"
+     },
+     {
+      "_key": "e0f9d72f3151",
+      "_type": "span",
+      "marks": [],
+      "text": " Big Thunder Mountain Railroad and Seven Dwarfs Mine Train."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "bea7c03d00b5",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "dcfb0c2d0f88",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "40 inches:"
+     },
+     {
+      "_key": "ffba7e37a0a4",
+      "_type": "span",
+      "marks": [],
+      "text": " Tiana's Bayou Adventure (closed for refurbishment; expected back in December 2026). "
+     },
+     {
+      "_key": "d828c9acd4a6",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "44 inches:"
+     },
+     {
+      "_key": "a28cb8782968",
+      "_type": "span",
+      "marks": [],
+      "text": " Space Mountain. "
+     },
+     {
+      "_key": "fd89cb10afa8",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "48 inches:"
+     },
+     {
+      "_key": "b853ac744c1e",
+      "_type": "span",
+      "marks": [],
+      "text": " TRON Lightcycle / Run."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "42e1e7d01b05",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "48f09f362688",
+      "_type": "span",
+      "marks": [],
+      "text": "On the day we checked, Main Street Vehicles ran 9 AM to 4 PM, shorter than the park's hours, so check the app. Our "
+     },
+     {
+      "_key": "2f94bc714ddf",
+      "_type": "span",
+      "marks": [
+       "635ec7922684"
+      ],
+      "text": "Magic Kingdom with kids guide"
+     },
+     {
+      "_key": "f68b2cb01a5b",
+      "_type": "span",
+      "marks": [],
+      "text": " has a plan by height, or browse "
+     },
+     {
+      "_key": "b720af224bd6",
+      "_type": "span",
+      "marks": [
+       "24411210f88e"
+      ],
+      "text": "all Magic Kingdom rides"
+     },
+     {
+      "_key": "a04ba0a9e975",
+      "_type": "span",
+      "marks": [],
+      "text": "."
+     }
+    ],
+    "markDefs": [
+     {
+      "_key": "635ec7922684",
+      "_type": "link",
+      "href": "/blog/magic-kingdom-with-kids-rides-by-height/"
+     },
+     {
+      "_key": "24411210f88e",
+      "_type": "link",
+      "href": "/rides/for/magic-kingdom-all/"
+     }
+    ],
+    "style": "normal"
+   },
+   {
+    "_key": "b93526474ec6",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "a20dd86d4904",
+      "_type": "span",
+      "marks": [],
+      "text": "EPCOT: 11 Rides"
+     }
+    ],
+    "markDefs": [],
+    "style": "h2"
+   },
+   {
+    "_key": "1b58f6742a3b",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "7ce9011b80a2",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "No minimum (7):"
+     },
+     {
+      "_key": "b3f37f0262de",
+      "_type": "span",
+      "marks": [],
+      "text": " Frozen Ever After, Gran Fiesta Tour Starring The Three Caballeros, Journey Into Imagination With Figment, Living with the Land (Glimmering Greenhouses for the holidays), Remy's Ratatouille Adventure, The Seas with Nemo & Friends and Spaceship Earth."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "5a9e68c3221c",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "ef75bd2bb747",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "40 inches:"
+     },
+     {
+      "_key": "e54d93f60292",
+      "_type": "span",
+      "marks": [],
+      "text": " Mission: SPACE Green, Soarin' and Test Track. Disney lists two Soarin' films right now, Soarin' Across America and Soarin' Around the World, both at 40 inches."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "963cabd1ba2e",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "a5d4cd45f3fb",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "42 inches:"
+     },
+     {
+      "_key": "ad3353dfee15",
+      "_type": "span",
+      "marks": [],
+      "text": " Guardians of the Galaxy: Cosmic Rewind. "
+     },
+     {
+      "_key": "63790f5e603b",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "44 inches:"
+     },
+     {
+      "_key": "4601bbbf93ca",
+      "_type": "span",
+      "marks": [],
+      "text": " Mission: SPACE Orange."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "17d054c57dc6",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "bcb3616287b7",
+      "_type": "span",
+      "marks": [],
+      "text": "EPCOT has fewer rides than Magic Kingdom, but a lot of its best kid time is in shows, Journey of Water and the World Showcase, which we don't count as rides. See our "
+     },
+     {
+      "_key": "2dc2348119b2",
+      "_type": "span",
+      "marks": [
+       "15795d51b0d7"
+      ],
+      "text": "EPCOT with kids guide"
+     },
+     {
+      "_key": "4d5af47eb4c1",
+      "_type": "span",
+      "marks": [],
+      "text": " or "
+     },
+     {
+      "_key": "990ece3972e3",
+      "_type": "span",
+      "marks": [
+       "b96bed3b1fdd"
+      ],
+      "text": "all EPCOT rides"
+     },
+     {
+      "_key": "b5ccd50f5951",
+      "_type": "span",
+      "marks": [],
+      "text": "."
+     }
+    ],
+    "markDefs": [
+     {
+      "_key": "15795d51b0d7",
+      "_type": "link",
+      "href": "/blog/epcot-with-kids-rides-by-height/"
+     },
+     {
+      "_key": "b96bed3b1fdd",
+      "_type": "link",
+      "href": "/rides/for/epcot-all/"
+     }
+    ],
+    "style": "normal"
+   },
+   {
+    "_key": "f94546720f5c",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "8a8368c5a77c",
+      "_type": "span",
+      "marks": [],
+      "text": "Hollywood Studios: 9 Rides"
+     }
+    ],
+    "markDefs": [],
+    "style": "h2"
+   },
+   {
+    "_key": "f85886b90dd0",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "42d5be71c93c",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "No minimum (2):"
+     },
+     {
+      "_key": "6aa6edb5e40b",
+      "_type": "span",
+      "marks": [],
+      "text": " Mickey & Minnie's Runaway Railway and Toy Story Mania!"
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "cfedc58ed15c",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "37249024e76a",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "32 inches:"
+     },
+     {
+      "_key": "f5b1447f2901",
+      "_type": "span",
+      "marks": [],
+      "text": " Alien Swirling Saucers. "
+     },
+     {
+      "_key": "ef39e6e6d755",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "38 inches:"
+     },
+     {
+      "_key": "1e9c04b992fc",
+      "_type": "span",
+      "marks": [],
+      "text": " Millennium Falcon: Smugglers Run and Slinky Dog Dash."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "8146284d5ca2",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "108c9b1a5a69",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "40 inches:"
+     },
+     {
+      "_key": "af4b441ca329",
+      "_type": "span",
+      "marks": [],
+      "text": " Star Tours – The Adventures Continue, Star Wars: Rise of the Resistance and The Twilight Zone Tower of Terror."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "83904b82f217",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "66225806af68",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "48 inches:"
+     },
+     {
+      "_key": "e27fb652a560",
+      "_type": "span",
+      "marks": [],
+      "text": " Rock 'n' Roller Coaster Starring The Muppets."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "4de7daca12aa",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "6b671a70394f",
+      "_type": "span",
+      "marks": [],
+      "text": "Hollywood Studios has the fewest no-minimum rides at Disney World, so it works better once a child hits 38 to 40 inches. Browse "
+     },
+     {
+      "_key": "8fd28feff751",
+      "_type": "span",
+      "marks": [
+       "44cedef5d0c9"
+      ],
+      "text": "all Hollywood Studios rides"
+     },
+     {
+      "_key": "7460fb71be5d",
+      "_type": "span",
+      "marks": [],
+      "text": "."
+     }
+    ],
+    "markDefs": [
+     {
+      "_key": "44cedef5d0c9",
+      "_type": "link",
+      "href": "/rides/for/hollywood-studios-all/"
+     }
+    ],
+    "style": "normal"
+   },
+   {
+    "_key": "ce60731f1242",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "7275238730e9",
+      "_type": "span",
+      "marks": [],
+      "text": "Animal Kingdom: 6 Rides"
+     }
+    ],
+    "markDefs": [],
+    "style": "h2"
+   },
+   {
+    "_key": "5beeef602684",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "ce663a98f6d1",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "No minimum (3):"
+     },
+     {
+      "_key": "c3e74f66bb0d",
+      "_type": "span",
+      "marks": [],
+      "text": " Kilimanjaro Safaris, Na'vi River Journey and Wildlife Express Train."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "9c95e60eb940",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "39dded1e71e7",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "38 inches:"
+     },
+     {
+      "_key": "45dcf46154d1",
+      "_type": "span",
+      "marks": [],
+      "text": " Kali River Rapids. "
+     },
+     {
+      "_key": "5f11a0095a54",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "44 inches:"
+     },
+     {
+      "_key": "2f5acb66d49d",
+      "_type": "span",
+      "marks": [],
+      "text": " Avatar Flight of Passage and Expedition Everest."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "4472632f03e5",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "94ed5399fcd7",
+      "_type": "span",
+      "marks": [],
+      "text": "Six rides sounds small, but Animal Kingdom fills the day with animal trails and shows, which aren't in our count. Our "
+     },
+     {
+      "_key": "af66cd033c6d",
+      "_type": "span",
+      "marks": [
+       "c0ebbd380306"
+      ],
+      "text": "Animal Kingdom with kids guide"
+     },
+     {
+      "_key": "c2937e8401b7",
+      "_type": "span",
+      "marks": [],
+      "text": " covers both, or see "
+     },
+     {
+      "_key": "688fac7d47f9",
+      "_type": "span",
+      "marks": [
+       "d98880eb394b"
+      ],
+      "text": "all Animal Kingdom rides"
+     },
+     {
+      "_key": "8cff0df247f8",
+      "_type": "span",
+      "marks": [],
+      "text": "."
+     }
+    ],
+    "markDefs": [
+     {
+      "_key": "c0ebbd380306",
+      "_type": "link",
+      "href": "/blog/animal-kingdom-with-kids-rides-by-height/"
+     },
+     {
+      "_key": "d98880eb394b",
+      "_type": "link",
+      "href": "/rides/for/animal-kingdom-all/"
+     }
+    ],
+    "style": "normal"
+   },
+   {
+    "_key": "958eabc45655",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "77ad202c2309",
+      "_type": "span",
+      "marks": [],
+      "text": "Universal Studios Florida: 12 Rides"
+     }
+    ],
+    "markDefs": [],
+    "style": "h2"
+   },
+   {
+    "_key": "dd6f4b36e296",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "301b5b7dc12c",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "No minimum (3):"
+     },
+     {
+      "_key": "c08c6511222b",
+      "_type": "span",
+      "marks": [],
+      "text": " Hogwarts Express – King's Cross Station, Illumination's Villain-Con Minion Blast and Kang & Kodos' Twirl 'n' Hurl."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "cfb14e189036",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "ff396587658e",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "34 inches:"
+     },
+     {
+      "_key": "c44737383012",
+      "_type": "span",
+      "marks": [],
+      "text": " E.T. Adventure. "
+     },
+     {
+      "_key": "59d0ffbc54bd",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "36 inches:"
+     },
+     {
+      "_key": "989d9808e863",
+      "_type": "span",
+      "marks": [],
+      "text": " Trolls Trollercoaster."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "12659cf7ee74",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "627060952ef6",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "40 inches:"
+     },
+     {
+      "_key": "9b66481b5e42",
+      "_type": "span",
+      "marks": [],
+      "text": " Despicable Me Minion Mayhem, Race Through New York Starring Jimmy Fallon, The Simpsons Ride and TRANSFORMERS: The Ride-3D. Universal says kids under 40 inches can experience Minion Mayhem from a stationary seat."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "5f5e8d060d2c",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "84f44901676b",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "42 inches:"
+     },
+     {
+      "_key": "dd494c477138",
+      "_type": "span",
+      "marks": [],
+      "text": " Harry Potter and the Escape from Gringotts and MEN IN BLACK Alien Attack. "
+     },
+     {
+      "_key": "16e1c19bce5d",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "48 inches:"
+     },
+     {
+      "_key": "088f35904487",
+      "_type": "span",
+      "marks": [],
+      "text": " Revenge of the Mummy."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "d5d9c7a66a47",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "4cb9668b38f6",
+      "_type": "span",
+      "marks": [],
+      "text": "Universal says the Hogwarts Express needs a Park-to-Park ticket, since it runs between this park and Islands of Adventure. Browse "
+     },
+     {
+      "_key": "a5f7ec27c601",
+      "_type": "span",
+      "marks": [
+       "3ee3802c6495"
+      ],
+      "text": "all Universal Studios Florida rides"
+     },
+     {
+      "_key": "e6f2c92a65ed",
+      "_type": "span",
+      "marks": [],
+      "text": "."
+     }
+    ],
+    "markDefs": [
+     {
+      "_key": "3ee3802c6495",
+      "_type": "link",
+      "href": "/rides/for/universal-studios-all/"
+     }
+    ],
+    "style": "normal"
+   },
+   {
+    "_key": "07cedd3a3366",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "b997251fa2b1",
+      "_type": "span",
+      "marks": [],
+      "text": "Universal Islands of Adventure: 18 Rides"
+     }
+    ],
+    "markDefs": [],
+    "style": "h2"
+   },
+   {
+    "_key": "1c8448ae4580",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "ec8f364ec815",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "No minimum (4):"
+     },
+     {
+      "_key": "451a5ab8f9e9",
+      "_type": "span",
+      "marks": [],
+      "text": " Caro-Seuss-el; One Fish, Two Fish, Red Fish, Blue Fish; Storm Force Accelatron; and Hogwarts Express – Hogsmeade Station."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "8e3212d1965f",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "b5396e7c587f",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "36 inches:"
+     },
+     {
+      "_key": "77d2bac28324",
+      "_type": "span",
+      "marks": [],
+      "text": " The Cat in The Hat, Flight of the Hippogriff, Pteranodon Flyers, Skull Island: Reign of Kong and The High in the Sky Seuss Trolley Train Ride! Universal says Pteranodon Flyers is designed for children 36 to 56 inches tall, and guests over 56 inches must ride with a child who meets that range."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "d6730cd006fc",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "cb05cb32a07d",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "40 inches:"
+     },
+     {
+      "_key": "d7981e7661c5",
+      "_type": "span",
+      "marks": [],
+      "text": " The Amazing Adventures of Spider-Man. "
+     },
+     {
+      "_key": "78a1b799f4cc",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "42 inches:"
+     },
+     {
+      "_key": "04f19ea992a5",
+      "_type": "span",
+      "marks": [],
+      "text": " Jurassic Park River Adventure (reopens December 17) and Popeye & Bluto's Bilge-Rat Barges. "
+     },
+     {
+      "_key": "e8a5474d687b",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "44 inches:"
+     },
+     {
+      "_key": "b894ddb1e1ac",
+      "_type": "span",
+      "marks": [],
+      "text": " Dudley Do-Right's Ripsaw Falls."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "f83d06ce46e4",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "c7af2e3cb5dd",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "48 inches and up:"
+     },
+     {
+      "_key": "f4be416e8ac9",
+      "_type": "span",
+      "marks": [],
+      "text": " Hagrid's Magical Creatures Motorbike Adventure and Harry Potter and the Forbidden Journey (48), Jurassic World VelociCoaster (51), Doctor Doom's Fearfall (52) and The Incredible Hulk Coaster (54)."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "e9a5933294b3",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "474aa7c4a172",
+      "_type": "span",
+      "marks": [],
+      "text": "Browse "
+     },
+     {
+      "_key": "c9048fa638d5",
+      "_type": "span",
+      "marks": [
+       "62e0af505d9d"
+      ],
+      "text": "all Islands of Adventure rides"
+     },
+     {
+      "_key": "b5fffc6f6f7a",
+      "_type": "span",
+      "marks": [],
+      "text": ", or see our full "
+     },
+     {
+      "_key": "f6491215508e",
+      "_type": "span",
+      "marks": [
+       "3599f332cbf0"
+      ],
+      "text": "Universal height requirements chart"
+     },
+     {
+      "_key": "5c6fc2821036",
+      "_type": "span",
+      "marks": [],
+      "text": "."
+     }
+    ],
+    "markDefs": [
+     {
+      "_key": "62e0af505d9d",
+      "_type": "link",
+      "href": "/rides/for/islands-of-adventure-all/"
+     },
+     {
+      "_key": "3599f332cbf0",
+      "_type": "link",
+      "href": "/blog/universal-orlando-height-requirements/"
+     }
+    ],
+    "style": "normal"
+   },
+   {
+    "_key": "eee30f6c52b4",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "b2c7b5918c12",
+      "_type": "span",
+      "marks": [],
+      "text": "Universal Epic Universe: 11 Rides"
+     }
+    ],
+    "markDefs": [],
+    "style": "h2"
+   },
+   {
+    "_key": "16cec39a6f3c",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "9c0b000b8327",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "No minimum (2):"
+     },
+     {
+      "_key": "9270d9bc93c3",
+      "_type": "span",
+      "marks": [],
+      "text": " Constellation Carousel and Fyre Drill."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "e9f86edcc697",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "64889005a0f3",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "34 inches:"
+     },
+     {
+      "_key": "82ba6359ae5b",
+      "_type": "span",
+      "marks": [],
+      "text": " Yoshi's Adventure."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "8811ce2f6594",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "199d81803452",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "40 inches:"
+     },
+     {
+      "_key": "0e7cc93c20a8",
+      "_type": "span",
+      "marks": [],
+      "text": " Curse of the Werewolf, Harry Potter and the Battle at the Ministry, Hiccup's Wing Gliders, Mario Kart: Bowser's Challenge and Mine-Cart Madness."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "262709aa9b4e",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "47551417175f",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "48 inches:"
+     },
+     {
+      "_key": "82189961057e",
+      "_type": "span",
+      "marks": [],
+      "text": " Dragon Racer's Rally, Monsters Unchained: The Frankenstein Experiment (closed December 11 to 15) and Stardust Racers."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "59aabe1d999b",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "740d3914cbba",
+      "_type": "span",
+      "marks": [],
+      "text": "Epic Universe is a strong park for kids who are 40 inches and up. Our "
+     },
+     {
+      "_key": "c8913131dab1",
+      "_type": "span",
+      "marks": [
+       "f7d03f95b82c"
+      ],
+      "text": "Epic Universe rides ranked for kids"
+     },
+     {
+      "_key": "ad75904638cd",
+      "_type": "span",
+      "marks": [],
+      "text": " puts them in order, or browse "
+     },
+     {
+      "_key": "c5635fab4b44",
+      "_type": "span",
+      "marks": [
+       "29cb670d50d4"
+      ],
+      "text": "all Epic Universe rides"
+     },
+     {
+      "_key": "3d95e977b3ab",
+      "_type": "span",
+      "marks": [],
+      "text": "."
+     }
+    ],
+    "markDefs": [
+     {
+      "_key": "f7d03f95b82c",
+      "_type": "link",
+      "href": "/blog/epic-universe-rides-ranked-guide/"
+     },
+     {
+      "_key": "29cb670d50d4",
+      "_type": "link",
+      "href": "/rides/for/epic-universe-all/"
+     }
+    ],
+    "style": "normal"
+   },
+   {
+    "_key": "de46bfe7f2c5",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "ffdab2fe1ec0",
+      "_type": "span",
+      "marks": [],
+      "text": "LEGOLAND Florida: 25 Rides"
+     }
+    ],
+    "markDefs": [],
+    "style": "h2"
+   },
+   {
+    "_key": "9705c3a6da73",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "1edcff1cff25",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "No minimum (8):"
+     },
+     {
+      "_key": "64bff89cbdb8",
+      "_type": "span",
+      "marks": [],
+      "text": " DUPLO Train, The Grand Carousel, Driving School (ages 6 to 13), Jr. Driving School (ages 3 to 5), LEGO NINJAGO The Ride, Pirate River Quest, Battle of Bricksburg and DUPLO Tractor. The last four are closed right now (see above)."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "200f2df8fd82",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "5fa3e779ee68",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "30 inches:"
+     },
+     {
+      "_key": "236c319ca957",
+      "_type": "span",
+      "marks": [],
+      "text": " Lost Kingdom Adventure. "
+     },
+     {
+      "_key": "c94101706c5b",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "34 inches:"
+     },
+     {
+      "_key": "8e3359ea6232",
+      "_type": "span",
+      "marks": [],
+      "text": " Coast Guard Academy, Rescue Academy and Safari Trek."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "bde49435b280",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "7ae226b4721c",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "36 inches:"
+     },
+     {
+      "_key": "51fc0dcacc31",
+      "_type": "span",
+      "marks": [],
+      "text": " Beetle Bounce, Galacticoaster, Merlin's Challenge, Royal Joust (ages 4 to 12) and Technicycle."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "1f297fccd5b5",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "345b40627700",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "Kid Power Towers:"
+     },
+     {
+      "_key": "22aef00f5be4",
+      "_type": "span",
+      "marks": [],
+      "text": " LEGOLAND's height chart lists 30 inches and its ride page lists 38 inches, so check the sign. Either way, it's open to kids under 40 inches."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "725f42388483",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "ef7aac89f119",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "40 inches:"
+     },
+     {
+      "_key": "cf94f6156f65",
+      "_type": "span",
+      "marks": [],
+      "text": " AQUAZONE Wave Racers (with a responsible rider 14 or older until 52 inches), The Dragon (closed to December 18), THE LEGO MOVIE Masters of Flight and Unikitty's Disco Drop."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "a5c6a481bf34",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "606cf9b5c4b4",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "42 inches:"
+     },
+     {
+      "_key": "0d75afbe42bd",
+      "_type": "span",
+      "marks": [],
+      "text": " Coastersaurus and The Great LEGO Race. "
+     },
+     {
+      "_key": "75d317fc1ba0",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "48 inches:"
+     },
+     {
+      "_key": "d557dd985c14",
+      "_type": "span",
+      "marks": [],
+      "text": " Mia's Riding Adventure."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "a5e3e5ef4405",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "5ed329025445",
+      "_type": "span",
+      "marks": [],
+      "text": "LEGOLAND has more rides with a 30- to 38-inch minimum (10) than any other park here. Our "
+     },
+     {
+      "_key": "ad7f2bfa5075",
+      "_type": "span",
+      "marks": [
+       "53417f8490b0"
+      ],
+      "text": "LEGOLAND Florida ride heights guide"
+     },
+     {
+      "_key": "384dea26f3d7",
+      "_type": "span",
+      "marks": [],
+      "text": " has the details, or browse "
+     },
+     {
+      "_key": "c05e33437b17",
+      "_type": "span",
+      "marks": [
+       "e0b176ea0deb"
+      ],
+      "text": "all LEGOLAND rides"
+     },
+     {
+      "_key": "326baa3fd7e0",
+      "_type": "span",
+      "marks": [],
+      "text": "."
+     }
+    ],
+    "markDefs": [
+     {
+      "_key": "53417f8490b0",
+      "_type": "link",
+      "href": "/blog/legoland-florida-rides-by-height/"
+     },
+     {
+      "_key": "e0b176ea0deb",
+      "_type": "link",
+      "href": "/rides/for/legoland-all/"
+     }
+    ],
+    "style": "normal"
+   },
+   {
+    "_key": "085a410262c6",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "e26d5f3c7f9e",
+      "_type": "span",
+      "marks": [],
+      "text": "SeaWorld Orlando: 15 Rides"
+     }
+    ],
+    "markDefs": [],
+    "style": "h2"
+   },
+   {
+    "_key": "7e89319a216b",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "4d1dea039cc4",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "Ride with a supervising companion (5):"
+     },
+     {
+      "_key": "58b599f46939",
+      "_type": "span",
+      "marks": [],
+      "text": " Abby's Flower Tower (closed for annual maintenance), Cookie Drop!, Elmo's Choo Choo Train, Slimey's Slider and Sunny Day Carousel. SeaWorld's ride pages say kids under a posted height (36 to 48 inches, depending on the ride) can ride with a supervising companion."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "2a9234930a1a",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "9e7072d8b472",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "38 inches:"
+     },
+     {
+      "_key": "86c8f52205c7",
+      "_type": "span",
+      "marks": [],
+      "text": " Super Grover's Box Car Derby (38 to 41 inches with a supervising companion). "
+     },
+     {
+      "_key": "852b35daf1b5",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "39 inches:"
+     },
+     {
+      "_key": "405e03f124c9",
+      "_type": "span",
+      "marks": [],
+      "text": " Expedition Odyssey: Fire & Ice."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "13c4b78e5234",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "58d7852bc488",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "42 inches:"
+     },
+     {
+      "_key": "1ed2c7e17238",
+      "_type": "span",
+      "marks": [],
+      "text": " Infinity Falls (closed for annual maintenance), Journey to Atlantis and Penguin Trek."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "c4651502a6e0",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "09405badb0ea",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "48 inches and up:"
+     },
+     {
+      "_key": "ca6d3d7a573c",
+      "_type": "span",
+      "marks": [],
+      "text": " Ice Breaker (48), Kraken, Mako, Manta and Pipeline: The Surf Coaster (54)."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "c72087a34c49",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "a2f0515c4fb1",
+      "_type": "span",
+      "marks": [],
+      "text": "SeaWorld's rides page also lists SEAQuest: Legends of the Deep, which opens in 2027, so it isn't counted yet. Flamingo Paddle Boats and Sky Tower aren't counted either, since SeaWorld notes additional fees may apply, and its rides list currently marks Sky Tower as temporarily closed. Browse "
+     },
+     {
+      "_key": "ec5a07972073",
+      "_type": "span",
+      "marks": [
+       "663a767e0e4c"
+      ],
+      "text": "all SeaWorld rides"
+     },
+     {
+      "_key": "dd81df738d9d",
+      "_type": "span",
+      "marks": [],
+      "text": "."
+     }
+    ],
+    "markDefs": [
+     {
+      "_key": "663a767e0e4c",
+      "_type": "link",
+      "href": "/rides/for/seaworld-all/"
+     }
+    ],
+    "style": "normal"
+   },
+   {
+    "_key": "133ca99f160f",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "239ded3e13a5",
+      "_type": "span",
+      "marks": [],
+      "text": "Tips for Using These Counts"
+     }
+    ],
+    "markDefs": [],
+    "style": "h2"
+   },
+   {
+    "_key": "f270db196007",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "67223f7ccdf4",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "Count the rides your child can do, not the park total."
+     },
+     {
+      "_key": "cfec0bc53419",
+      "_type": "span",
+      "marks": [],
+      "text": " A 38-inch child can ride 20 of Magic Kingdom's 23 rides, but only 5 of Hollywood Studios' 9."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "6272a4eb2311",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "31041a524d4a",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "Use Rider Switch or Child Swap"
+     },
+     {
+      "_key": "e1ca20b3b051",
+      "_type": "span",
+      "marks": [],
+      "text": " when part of your group is too short. Disney says Rider Switch lets adults \"take turns\" while one party waits outside the queue, and it's available at most attractions. Universal's Child Swap lets one adult wait with kids who can't or won't ride, then trade places."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "9ee1b7e5bced",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "f8e95a2377e2",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "Check closures the night before."
+     },
+     {
+      "_key": "f8ffc62e5bca",
+      "_type": "span",
+      "marks": [],
+      "text": " December has several. LEGOLAND notes attractions may close without notice, and Universal says closure dates are subject to change."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "731ff2202eeb",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "14f14ed74b95",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "Pick one or two parks that fit your kids' heights"
+     },
+     {
+      "_key": "1b4b6433f1a7",
+      "_type": "span",
+      "marks": [],
+      "text": " instead of trying to see everything. Our "
+     },
+     {
+      "_key": "0bd1afe31435",
+      "_type": "span",
+      "marks": [
+       "12562ebbe1c9"
+      ],
+      "text": "park chooser"
+     },
+     {
+      "_key": "5f6dfe80157d",
+      "_type": "span",
+      "marks": [],
+      "text": " can help, and our "
+     },
+     {
+      "_key": "5c2da8f70957",
+      "_type": "span",
+      "marks": [
+       "90bdeb4d4202"
+      ],
+      "text": "toddler and preschooler rides guide"
+     },
+     {
+      "_key": "d0d5373fb786",
+      "_type": "span",
+      "marks": [],
+      "text": " covers the smallest riders."
+     }
+    ],
+    "level": 1,
+    "listItem": "bullet",
+    "markDefs": [
+     {
+      "_key": "12562ebbe1c9",
+      "_type": "link",
+      "href": "/parks/"
+     },
+     {
+      "_key": "90bdeb4d4202",
+      "_type": "link",
+      "href": "/blog/disney-world-rides-for-toddlers-and-preschoolers/"
+     }
+    ],
+    "style": "normal"
+   },
+   {
+    "_key": "012e6b868bbb",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "dc973fb1c636",
+      "_type": "span",
+      "marks": [],
+      "text": "Ready to book? Compare current ticket offers on our "
+     },
+     {
+      "_key": "1f83263f26ed",
+      "_type": "span",
+      "marks": [
+       "8148031bffb5"
+      ],
+      "text": "Orlando deals page"
+     },
+     {
+      "_key": "1d7890d0730e",
+      "_type": "span",
+      "marks": [],
+      "text": "."
+     }
+    ],
+    "markDefs": [
+     {
+      "_key": "8148031bffb5",
+      "_type": "link",
+      "href": "/deals/"
+     }
+    ],
+    "style": "normal"
+   },
+   {
+    "_key": "49b08365527f",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "85d07be53f5c",
+      "_type": "span",
+      "marks": [],
+      "text": "As an Amazon Associate I earn from qualifying purchases. Gear that helps on ride-heavy days: a "
+     },
+     {
+      "_key": "5910a1bd7004",
+      "_type": "span",
+      "marks": [
+       "c4669a8bb0ea"
+      ],
+      "text": "kids' rain poncho"
+     },
+     {
+      "_key": "f737b8a234bf",
+      "_type": "span",
+      "marks": [],
+      "text": " for water rides and showers, a "
+     },
+     {
+      "_key": "b19902dcd459",
+      "_type": "span",
+      "marks": [
+       "c450ced3e485"
+      ],
+      "text": "waterproof phone pouch"
+     },
+     {
+      "_key": "de9fdbeb4f3a",
+      "_type": "span",
+      "marks": [],
+      "text": " and a "
+     },
+     {
+      "_key": "e3eb81adcfd3",
+      "_type": "span",
+      "marks": [
+       "485f018fd14b"
+      ],
+      "text": "portable phone charger"
+     },
+     {
+      "_key": "5a358f840155",
+      "_type": "span",
+      "marks": [],
+      "text": " for a full day in the park apps."
+     }
+    ],
+    "markDefs": [
+     {
+      "_key": "c4669a8bb0ea",
+      "_type": "link",
+      "href": "https://www.amazon.com/dp/B0CP74JJ3Z?tag=pyp-heights-20"
+     },
+     {
+      "_key": "c450ced3e485",
+      "_type": "link",
+      "href": "https://www.amazon.com/dp/B0BTHVCV49?tag=pyp-heights-20"
+     },
+     {
+      "_key": "485f018fd14b",
+      "_type": "link",
+      "href": "https://www.amazon.com/dp/B0DT12DNVF?tag=pyp-heights-20"
+     }
+    ],
+    "style": "normal"
+   },
+   {
+    "_key": "4cd7ce34fd8d",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "8e464044b8d0",
+      "_type": "span",
+      "marks": [],
+      "text": "FAQ"
+     }
+    ],
+    "markDefs": [],
+    "style": "h2"
+   },
+   {
+    "_key": "59a2b7cff5f3",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "8ff038d8cc17",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "How many rides are at Magic Kingdom?"
+     },
+     {
+      "_key": "633c9ed6d42f",
+      "_type": "span",
+      "marks": [],
+      "text": " We count 23 rides at Magic Kingdom as of November 30, 2026, including Tiana's Bayou Adventure, which is closed for refurbishment and expected back in December 2026. 16 have no minimum height."
+     }
+    ],
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "d19355949342",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "3467b70d63e4",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "How many rides are at EPCOT?"
+     },
+     {
+      "_key": "b5ad60f83592",
+      "_type": "span",
+      "marks": [],
+      "text": " 11 rides, with Mission: SPACE and Soarin' each counted once. 7 have no minimum height. EPCOT also has many shows, films and walk-through attractions that aren't rides."
+     }
+    ],
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "db8c840e6096",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "de8d10afd4cc",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "How many rides are at Animal Kingdom?"
+     },
+     {
+      "_key": "1eddd3949c6d",
+      "_type": "span",
+      "marks": [],
+      "text": " 6 rides: Kilimanjaro Safaris, Na'vi River Journey, Wildlife Express Train, Kali River Rapids, Avatar Flight of Passage and Expedition Everest."
+     }
+    ],
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "681989351dff",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "28360a64d236",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "How many rides are at Hollywood Studios?"
+     },
+     {
+      "_key": "72043abb0554",
+      "_type": "span",
+      "marks": [],
+      "text": " 9 rides. Only 2 have no minimum height: Mickey & Minnie's Runaway Railway and Toy Story Mania!"
+     }
+    ],
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "25b8b4d6cbcf",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "f97be4ebeeaf",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "How many rides are at Epic Universe?"
+     },
+     {
+      "_key": "a077f4a79562",
+      "_type": "span",
+      "marks": [],
+      "text": " 11 rides. Constellation Carousel and Fyre Drill have no minimum height, Yoshi's Adventure starts at 34 inches, and five rides start at 40 inches."
+     }
+    ],
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "32d1eb474180",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "da336d42576e",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "How many rides are at LEGOLAND Florida?"
+     },
+     {
+      "_key": "8d82edd5fc52",
+      "_type": "span",
+      "marks": [],
+      "text": " We count 25 rides on LEGOLAND's official list. LEGOLAND's FAQ says \"over 50\" rides and attractions, because that number includes shows and play areas. Five of the 25 are closed right now."
+     }
+    ],
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "d5d3236684b3",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "153656273128",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "How many rides are at Universal Studios Florida and Islands of Adventure?"
+     },
+     {
+      "_key": "c74ff947ade3",
+      "_type": "span",
+      "marks": [],
+      "text": " 12 at Universal Studios Florida and 18 at Islands of Adventure, including Jurassic Park River Adventure, which reopens December 17, 2026."
+     }
+    ],
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "da6833dbe4c3",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "4019dd3641c1",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "Which Orlando park has the most rides for kids under 40 inches?"
+     },
+     {
+      "_key": "706314fbbbbc",
+      "_type": "span",
+      "marks": [],
+      "text": " Magic Kingdom, with 20, then LEGOLAND Florida with 18 (though 5 LEGOLAND rides are closed right now)."
+     }
+    ],
+    "markDefs": [],
+    "style": "normal"
+   },
+   {
+    "_key": "dd2f52329fa7",
+    "_type": "block",
+    "children": [
+     {
+      "_key": "df1f74318454",
+      "_type": "span",
+      "marks": [
+       "strong"
+      ],
+      "text": "Why do other sites list different ride counts?"
+     },
+     {
+      "_key": "cba161315cca",
+      "_type": "span",
+      "marks": [],
+      "text": " Most count shows, play areas or walk-throughs as rides, or haven't removed rides that closed. We count only rides you board, from each park's official list, checked November 30, 2026."
+     }
+    ],
+    "markDefs": [],
+    "style": "normal"
+   }
+  ],
+  "categories": [
+   {
+    "slug": null,
+    "title": null
+   }
+  ],
+  "excerpt": "How many rides are at each Orlando theme park? Counts for 9 parks, how many have no height minimum, and what's closed in December 2026. Checked November 30, 2026.",
+  "heroImage": {
+   "alt": "A family of four seen from behind at a brick plaza railing, a child on dad's shoulders, looks out over a theme-park valley with a striped carousel, a turquoise river with boats, a looping coaster, a swing tower, a steam train on a trestle, a bronze globe fountain and a sandstone castle with teal turrets at sunset.",
+   "asset": {
+    "url": "https://cdn.sanity.io/images/hd7qwtcq/production/9820c977dff950557a123ce5c5c9055d0d65009e-1376x768.jpg"
+   }
+  },
+  "publishedAt": "2026-11-30T15:00:00Z",
+  "readTime": 12,
+  "slug": {
+   "_type": "slug",
+   "current": "how-many-rides-orlando-theme-parks"
+  },
+  "tags": [
+   "Orlando theme park rides",
+   "how many rides",
+   "Disney World rides",
+   "Universal Orlando rides",
+   "LEGOLAND Florida rides",
+   "SeaWorld Orlando rides",
+   "Orlando with kids"
+  ],
+  "title": "How Many Rides Are at Each Orlando Theme Park? 2026 Counts by Height"
+ },
+ "rides": [
+  {
+   "_id": "UzjbPEJ4gI65TQn8dT7z98",
+   "accessibility": [
+    "wheelchair-accessible",
+    "dark-ride",
+    "fog-effects",
+    "sudden-movements"
+   ],
+   "closedNote": null,
+   "closureNote": "No longer on SeaWorld Orlando's official rides list (checked November 30, 2026). The park's current rides page promotes Penguin Trek and does not list Antarctica: Empire of the Penguin.",
+   "description": "A trackless ride to the South Pole with live penguins",
+   "duration": null,
+   "heightNotes": null,
+   "heightRequirement": 0,
+   "image": null,
+   "isClosed": true,
+   "land": null,
+   "name": "Antarctica: Empire of the Penguin",
+   "park": "SeaWorld Orlando",
+   "rideDuration": "5 min",
+   "rideType": "Trackless Dark Ride",
+   "slug": "sw-antarctica",
+   "thrillLevel": 1
+  },
+  {
+   "_id": "ride-legoland-duplo-tractor",
+   "accessibility": [],
+   "closedNote": null,
+   "closureNote": "Temporarily closed starting Nov 2, 2026, with no reopening date given, per LEGOLAND Florida's official temporary closures page (checked Nov 30, 2026).",
+   "description": "A toddler tractor ride through DUPLO Valley; under 42\" ride with a responsible person 14+ and 48\"+. No handheld infants.",
+   "duration": null,
+   "heightNotes": null,
+   "heightRequirement": 0,
+   "image": null,
+   "isClosed": true,
+   "land": null,
+   "name": "DUPLO Tractor",
+   "park": "LEGOLAND Florida",
+   "rideDuration": null,
+   "rideType": "Kiddie Ride",
+   "slug": "ll-duplo-tractor",
+   "thrillLevel": 1
+  },
+  {
+   "_id": "ride-legoland-kid-power-towers",
+   "accessibility": [],
+   "closedNote": null,
+   "closureNote": null,
+   "description": "Pull yourself up the tower, then float back down. Under 48\" ride with a responsible rider 14+. (Official height chart says 30\"; the ride page says 38\". Using 38\".)",
+   "duration": null,
+   "heightNotes": null,
+   "heightRequirement": 38,
+   "image": null,
+   "isClosed": false,
+   "land": null,
+   "name": "Kid Power Towers",
+   "park": "LEGOLAND Florida",
+   "rideDuration": null,
+   "rideType": "Drop Tower",
+   "slug": "ll-kid-power-towers",
+   "thrillLevel": 2
+  }
+ ]
+}
