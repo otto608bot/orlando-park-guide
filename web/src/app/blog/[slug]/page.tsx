@@ -251,7 +251,16 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
 
   // Continue <ol> numbering across heading-split list groups within this post render.
   let nextOrderedListStart = 1;
-  const firstAffiliateBlockKey = findFirstAffiliateBlockKey(post.body, slug);
+  const bodyAlreadyHasAmazonDisclosure = Array.isArray(post.body) && post.body.some((block) => {
+    if (!block || typeof block !== "object") return false;
+    const text = ((block as { children?: { text?: string }[] }).children || [])
+      .map((child) => child.text || "")
+      .join("");
+    return text.includes(AMAZON_DISCLOSURE);
+  });
+  const firstAffiliateBlockKey = bodyAlreadyHasAmazonDisclosure
+    ? null
+    : findFirstAffiliateBlockKey(post.body, slug);
   const disclosure = { shown: false };
   let pendingHeading: string | null = null;
 
@@ -285,6 +294,9 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
     const text = portableBlockText(value) || plainReactText(children);
     const flushed = flushPendingModule();
     pendingHeading = text;
+    if (Tag === "h2") {
+      nextOrderedListStart = 1;
+    }
     return (
       <>
         {flushed}
