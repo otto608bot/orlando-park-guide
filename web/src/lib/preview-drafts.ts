@@ -11,7 +11,12 @@
  */
 import overlay from "./preview-overlay-data.json";
 
-export const PREVIEW_BLOG_SLUG = "how-many-rides-orlando-theme-parks";
+type BlogOverlay = Record<string, unknown>;
+
+const previewBlogs = (overlay as { blogs: Record<string, BlogOverlay> }).blogs;
+const previewRides = (overlay as { rides: Array<Record<string, unknown>> }).rides;
+
+export const PREVIEW_BLOG_SLUGS = Object.keys(previewBlogs);
 
 export function isSanityDraftPreviewBuild(): boolean {
   return process.env.CONTEXT === "deploy-preview";
@@ -29,9 +34,6 @@ function slugOf(value: unknown): string {
   }
   return "";
 }
-
-const previewBlog = overlay.blog as Record<string, unknown>;
-const previewRides = overlay.rides as Array<Record<string, unknown>>;
 
 function overlayRideList(rides: unknown): unknown {
   if (!Array.isArray(rides)) return rides;
@@ -53,8 +55,8 @@ export async function applyPreviewDrafts<T>(
   const q = String(query);
   const slug = typeof params?.slug === "string" ? params.slug : "";
 
-  if (slug === PREVIEW_BLOG_SLUG && q.includes("blogPost")) {
-    return previewBlog as T;
+  if (slug && previewBlogs[slug] && q.includes("blogPost")) {
+    return previewBlogs[slug] as T;
   }
 
   if (q.includes('_type == "ride"') || q.includes("_type == 'ride'")) {
@@ -62,19 +64,24 @@ export async function applyPreviewDrafts<T>(
   }
 
   if (q.includes("blogPost") && Array.isArray(result)) {
-    const hasSlug = (result as unknown[]).some((item) => {
-      if (typeof item === "string") return item === PREVIEW_BLOG_SLUG;
-      if (item && typeof item === "object") {
-        return slugOf((item as { slug?: unknown }).slug) === PREVIEW_BLOG_SLUG;
-      }
-      return false;
-    });
-    if (!hasSlug) {
-      if ((result as unknown[]).every((item) => typeof item === "string")) {
-        return [PREVIEW_BLOG_SLUG, ...(result as unknown as string[])] as T;
-      }
-      return [previewBlog, ...(result as unknown as object[])] as T;
+    const items = result as unknown[];
+    if (items.every((item) => typeof item === "string")) {
+      const missing = PREVIEW_BLOG_SLUGS.filter((s) => !items.includes(s));
+      return (missing.length ? [...missing, ...items] : items) as T;
     }
+
+    const used = new Set<string>();
+    const mapped = items.map((item) => {
+      if (!item || typeof item !== "object") return item;
+      const itemSlug = slugOf((item as { slug?: unknown }).slug);
+      if (itemSlug && previewBlogs[itemSlug]) {
+        used.add(itemSlug);
+        return previewBlogs[itemSlug];
+      }
+      return item;
+    });
+    const missingDocs = PREVIEW_BLOG_SLUGS.filter((s) => !used.has(s)).map((s) => previewBlogs[s]);
+    return (missingDocs.length ? [...missingDocs, ...mapped] : mapped) as T;
   }
 
   return result;
