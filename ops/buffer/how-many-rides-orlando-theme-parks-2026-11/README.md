@@ -1,5 +1,5 @@
 # Image specs + prompts: How Many Rides Are at Each Orlando Theme Park? 2026 Counts by Height
-Slug: `how-many-rides-orlando-theme-parks` · Pack written 2026-11-30 · Status: **images generated 2026-11-30** (new, original; parent bot generated, checked for no text/logos/characters). Hero set on the Sanity draft only (asset `image-9820c977dff950557a123ce5c5c9055d0d65009e-1376x768-jpg`).
+Slug: `how-many-rides-orlando-theme-parks` · Pack written 2026-11-30 · Status: **images generated 2026-11-30** (new, original). Pinterest pin regenerated later on 2026-11-30 during CEO review so it matches the photo-like style of the hero and Instagram images; the first pin was too cartoonish. Hero set on the Sanity draft only (asset `image-9820c977dff950557a123ce5c5c9055d0d65009e-1376x768-jpg`).
 All art must be **new and original for this post**: never reused or cropped from another post's art (Bennett, Nov 2). Follow `ops/hero-image-style.md`.
 
 ## Exact target files (worktree `/workspace/pyp-wt-2026-11-30`)
@@ -48,7 +48,7 @@ Below and behind: a winding turquoise river with a small boat ride, pink and pur
 Keep the coaster car and kids in the center two-thirds so a 2:3 center-crop loses nothing important; leave the top 15% as calm sky.
 No text, no signs, no numbers, no logos, no brand marks, no cartoon or costumed characters, no readable words.
 ```
-**Alt text (final):** "Two kids with hands up and a grinning parent ride a teal-and-coral family coaster car past palm trees, with a sandstone tower, a ring-globe sculpture and a turquoise river with a boat behind them."
+**Alt text (final):** "Two kids and a grinning parent ride a teal-and-coral family coaster car with hands up, passing palm trees, a turquoise river with a boat, a sandstone tower with a teal roof, and a bronze ring-globe sculpture."
 
 ## After generating (parent resumes the executor)
 1. Save the three files at the exact paths above (hero resized to 1376×768; pin center-cropped to 1000×1500).

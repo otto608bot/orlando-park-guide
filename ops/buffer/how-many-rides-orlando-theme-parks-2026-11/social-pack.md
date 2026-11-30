@@ -48,7 +48,8 @@ Counted from each park's official pages Nov 30, 2026. Full list by height for al
 - **Description:** Ride counts for 9 Orlando theme parks: Magic Kingdom, EPCOT, Hollywood Studios, Animal Kingdom, Universal Studios Florida, Islands of Adventure, Epic Universe, LEGOLAND Florida and SeaWorld Orlando. See how many rides have no height minimum, how many open at 40 and 44 inches, every ride listed by height, and what's closed in December 2026. Checked on official park pages November 30, 2026.
 - **Board:** **Orlando Theme Parks** (boardServiceId `1106900483355706576`), the existing board used in prior packs. Not re-checked in Buffer (no Buffer API used).
 - **Image:** `images/pin-1000x1500.jpg` (1000×1500, center-cropped to 2:3)
-- **Alt text:** Two kids with hands up and a grinning parent ride a teal-and-coral family coaster car past palm trees, with a sandstone tower, a ring-globe sculpture and a turquoise river with a boat behind them.
+- **Image note:** Pinterest pin regenerated 2026-11-30 during CEO review to a photo-like illustration (the first pin looked cartoonish / Pixar-like). Instagram and hero images were already photo-like and were kept. Not queued.
+- **Alt text:** Two kids and a grinning parent ride a teal-and-coral family coaster car with hands up, passing palm trees, a turquoise river with a boat, a sandstone tower with a teal roof, and a bronze ring-globe sculpture.
 - **Destination URL:** https://planyourpark.com/blog/how-many-rides-orlando-theme-parks/?utm_source=pinterest&utm_medium=social&utm_campaign=evergreen-2026-11&utm_content=how-many-rides-orlando-theme-parks
 
 ## Checks

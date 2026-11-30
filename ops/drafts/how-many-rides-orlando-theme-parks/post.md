@@ -162,7 +162,7 @@ LEGOLAND has more rides with a 30- to 38-inch minimum (10) than any other park h
 - **42 inches:** Infinity Falls (closed for annual maintenance), Journey to Atlantis and Penguin Trek.
 - **48 inches and up:** Ice Breaker (48), Kraken, Mako, Manta and Pipeline: The Surf Coaster (54).
 
-SeaWorld's rides page also lists SEAQuest: Legends of the Deep, which opens in 2027, so it isn't counted yet. Flamingo Paddle Boats and Sky Tower aren't counted either, since SeaWorld notes additional fees may apply. Browse [all SeaWorld rides](/rides/for/seaworld-all/).
+SeaWorld's rides page also lists SEAQuest: Legends of the Deep, which opens in 2027, so it isn't counted yet. Flamingo Paddle Boats and Sky Tower aren't counted either, since SeaWorld notes additional fees may apply, and its rides list currently marks Sky Tower as temporarily closed. Browse [all SeaWorld rides](/rides/for/seaworld-all/).
 
 ## Tips for Using These Counts
 
@@ -173,7 +173,7 @@ SeaWorld's rides page also lists SEAQuest: Legends of the Deep, which opens in 2
 
 Ready to book? Compare current ticket offers on our [Orlando deals page](/deals/).
 
-Gear that helps on ride-heavy days (affiliate links may apply): a [kids' rain poncho](https://www.amazon.com/s?k=kids+rain+poncho&tag=planyourpar0a-20) for water rides and showers, a [waterproof phone pouch](https://www.amazon.com/s?k=waterproof+phone+pouch&tag=planyourpar0a-20) and a [portable phone charger](https://www.amazon.com/s?k=portable+phone+charger&tag=planyourpar0a-20) for a full day in the park apps.
+As an Amazon Associate I earn from qualifying purchases. Gear that helps on ride-heavy days: a [kids' rain poncho](https://www.amazon.com/dp/B0CP74JJ3Z?tag=pyp-heights-20) for water rides and showers, a [waterproof phone pouch](https://www.amazon.com/dp/B0BTHVCV49?tag=pyp-heights-20) and a [portable phone charger](https://www.amazon.com/dp/B0DT12DNVF?tag=pyp-heights-20) for a full day in the park apps.
 
 ## FAQ
 
