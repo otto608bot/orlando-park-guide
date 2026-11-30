@@ -17,8 +17,10 @@ const publishedClient = createClient({
 
 /** Published content in production; allowlisted drafts on Netlify deploy previews only. */
 export const sanityClient = {
-  fetch: async <T>(query: string, params?: Record<string, unknown>): Promise<T> => {
-    const result = await publishedClient.fetch<T>(query, params);
+  fetch: async <T = any>(query: string, params?: Record<string, unknown>): Promise<T> => {
+    const result = params
+      ? await publishedClient.fetch<T>(query, params as any)
+      : await publishedClient.fetch<T>(query);
     return applyPreviewDrafts(query, params, result);
   },
 };
