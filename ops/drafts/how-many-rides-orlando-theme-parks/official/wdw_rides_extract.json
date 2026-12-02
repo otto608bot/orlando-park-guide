@@ -1,0 +1,647 @@
+[
+ {
+  "park": "magic-kingdom",
+  "slug": "astro-orbiter",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/magic-kingdom/astro-orbiter/",
+  "title": "Astro Orbiter | Magic Kingdom Attractions | Walt Disney World Resort",
+  "height": [
+   "Any Height"
+  ],
+  "closure": []
+ },
+ {
+  "park": "magic-kingdom",
+  "slug": "barnstormer",
+  "http": "404",
+  "final": "https://disneyworld.disney.go.com/attractions/magic-kingdom/barnstormer/",
+  "title": "Someone Ate the Page!",
+  "height": [],
+  "closure": []
+ },
+ {
+  "park": "magic-kingdom",
+  "slug": "big-thunder-mountain-railroad",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/magic-kingdom/big-thunder-mountain-railroad/",
+  "title": "Big Thunder Mountain Railroad | Walt Disney World Resort",
+  "height": [
+   "38\" (97 cm) or Taller"
+  ],
+  "closure": [
+   "The iconic rumblin\u2019, rollin\u2019 Big Thunder Mountain Railroad has recently undergone a mountaintop-to-cavern refurbishment to keep the classic attraction in terrific shape, delivering thrills around every bend in the track. In addition to the action and adventure we know and love, Big Thunder Mountain Railroad features new magic for fans to discover, including a journey through the spectacular natural phenomena of the Rainbow Caverns\u2014which may not be as welcoming as they first appear."
+  ]
+ },
+ {
+  "park": "magic-kingdom",
+  "slug": "buzz-lightyear-space-ranger-spin",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/magic-kingdom/buzz-lightyear-space-ranger-spin/",
+  "title": "Buzz Lightyear\u2019s Space Ranger Spin | Walt Disney World Resort",
+  "height": [
+   "Any Height"
+  ],
+  "closure": []
+ },
+ {
+  "park": "magic-kingdom",
+  "slug": "dumbo-the-flying-elephant",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/magic-kingdom/dumbo-the-flying-elephant/",
+  "title": "Dumbo The Flying Elephant | Walt Disney World Resort",
+  "height": [
+   "Any Height"
+  ],
+  "closure": []
+ },
+ {
+  "park": "magic-kingdom",
+  "slug": "haunted-mansion",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/magic-kingdom/haunted-mansion/",
+  "title": "The Haunted Mansion | Magic Kingdom Attractions | Walt Disney World Re",
+  "height": [
+   "Any Height"
+  ],
+  "closure": []
+ },
+ {
+  "park": "magic-kingdom",
+  "slug": "its-a-small-world",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/magic-kingdom/its-a-small-world/",
+  "title": "\"it's a small world\" | Magic Kingdom Attractions | Walt Disney World R",
+  "height": [
+   "Any Height"
+  ],
+  "closure": []
+ },
+ {
+  "park": "magic-kingdom",
+  "slug": "jungle-cruise",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/magic-kingdom/jungle-cruise/",
+  "title": "Jungle Cruise | Magic Kingdom Attractions | Walt Disney World Resort",
+  "height": [
+   "Any Height"
+  ],
+  "closure": [
+   "for a limited time. Jungle Cruise will return early next year."
+  ]
+ },
+ {
+  "park": "magic-kingdom",
+  "slug": "jingle-cruise",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/magic-kingdom/jingle-cruise/",
+  "title": "Jingle Cruise | Walt Disney World Resort",
+  "height": [
+   "Any Height"
+  ],
+  "closure": [
+   "will return early next year."
+  ]
+ },
+ {
+  "park": "magic-kingdom",
+  "slug": "mad-tea-party",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/magic-kingdom/mad-tea-party/",
+  "title": "Mad Tea Party | Magic Kingdom Attractions | Walt Disney World Resort",
+  "height": [
+   "Any Height"
+  ],
+  "closure": []
+ },
+ {
+  "park": "magic-kingdom",
+  "slug": "magic-carpets-of-aladdin",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/magic-kingdom/magic-carpets-of-aladdin/",
+  "title": "The Magic Carpets of Aladdin | Magic Kingdom Attractions | Walt Disney",
+  "height": [
+   "Any Height"
+  ],
+  "closure": []
+ },
+ {
+  "park": "magic-kingdom",
+  "slug": "main-street-vehicles",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/magic-kingdom/main-street-vehicles/",
+  "title": "Main Street Vehicles | Magic Kingdom Attractions | Walt Disney World R",
+  "height": [
+   "Any Height"
+  ],
+  "closure": []
+ },
+ {
+  "park": "magic-kingdom",
+  "slug": "many-adventures-of-winnie-the-pooh",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/magic-kingdom/many-adventures-of-winnie-the-pooh/",
+  "title": "The Many Adventures of Winnie the Pooh | Magic Kingdom Attractions | W",
+  "height": [
+   "Any Height"
+  ],
+  "closure": []
+ },
+ {
+  "park": "magic-kingdom",
+  "slug": "peter-pan-flight",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/magic-kingdom/peter-pan-flight/",
+  "title": "Peter Pan's Flight  | Walt Disney World Resort",
+  "height": [
+   "Any Height"
+  ],
+  "closure": []
+ },
+ {
+  "park": "magic-kingdom",
+  "slug": "pirates-of-the-caribbean",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/magic-kingdom/pirates-of-the-caribbean/",
+  "title": "Pirates of the Caribbean Ride | Walt Disney World Resort",
+  "height": [
+   "Any Height"
+  ],
+  "closure": [
+   "Pirates of the Caribbean will be closed for refurbishment beginning January 11, 2027, and will return near the end of the year with a little bit of new magic."
+  ]
+ },
+ {
+  "park": "magic-kingdom",
+  "slug": "prince-charming-regal-carrousel",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/magic-kingdom/prince-charming-regal-carrousel/",
+  "title": "Prince Charming Regal Carrousel | Walt Disney World Resort",
+  "height": [
+   "Any Height"
+  ],
+  "closure": [
+   ", reopening approximately 10 minutes after the performance ends."
+  ]
+ },
+ {
+  "park": "magic-kingdom",
+  "slug": "seven-dwarfs-mine-train",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/magic-kingdom/seven-dwarfs-mine-train/",
+  "title": "Seven Dwarfs Mine Train | Walt Disney World Resort",
+  "height": [
+   "38in (97cm) or taller"
+  ],
+  "closure": []
+ },
+ {
+  "park": "magic-kingdom",
+  "slug": "space-mountain",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/magic-kingdom/space-mountain/",
+  "title": "Space Mountain | Walt Disney World Resort",
+  "height": [
+   "44in (112cm) or taller"
+  ],
+  "closure": []
+ },
+ {
+  "park": "magic-kingdom",
+  "slug": "tomorrowland-speedway",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/magic-kingdom/tomorrowland-speedway/",
+  "title": "Tomorrowland Speedway | Magic Kingdom Attractions | Walt Disney World ",
+  "height": [
+   "32in (81cm) or taller"
+  ],
+  "closure": []
+ },
+ {
+  "park": "magic-kingdom",
+  "slug": "tomorrowland-transit-authority-peoplemover",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/magic-kingdom/tomorrowland-transit-authority-peoplemover/",
+  "title": "Tomorrowland Transit Authority PeopleMover | Magic Kingdom Attractions",
+  "height": [
+   "Any Height"
+  ],
+  "closure": []
+ },
+ {
+  "park": "magic-kingdom",
+  "slug": "tron-lightcycle-run",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/magic-kingdom/tron-lightcycle-run/",
+  "title": "Tron Lightcycle Run | Walt Disney World Resort",
+  "height": [
+   "48in (122cm) or taller"
+  ],
+  "closure": []
+ },
+ {
+  "park": "magic-kingdom",
+  "slug": "under-the-sea-journey-of-the-little-mermaid",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/magic-kingdom/under-the-sea-journey-of-the-little-mermaid/",
+  "title": "Under The Sea - Journey of the Little Mermaid | Magic Kingdom Attracti",
+  "height": [
+   "Any Height"
+  ],
+  "closure": []
+ },
+ {
+  "park": "magic-kingdom",
+  "slug": "walt-disney-world-railroad",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/magic-kingdom/walt-disney-world-railroad/",
+  "title": "Walt Disney World Railroad | Magic Kingdom Attractions | Walt Disney W",
+  "height": [
+   "Any Height"
+  ],
+  "closure": [
+   "Take your seat on a meticulously restored, vintage narrow-gauge steam train\u2014originally built between 1916 and 1928. It\u2019s a nostalgic way to temporarily get between Main Street, U.S.A. and Fantasyland."
+  ]
+ },
+ {
+  "park": "magic-kingdom",
+  "slug": "tianas-bayou-adventure",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/magic-kingdom/tianas-bayou-adventure/",
+  "title": "Tiana's Bayou Adventure | Walt Disney World Resort",
+  "height": [
+   "40in (102cm) or taller"
+  ],
+  "closure": [
+   "Tiana\u2019s Bayou Adventure will temporarily close for routine refurbishment on November 2 and is expected to reopen in December 2026."
+  ]
+ },
+ {
+  "park": "magic-kingdom",
+  "slug": "liberty-square-riverboat",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/magic-kingdom/",
+  "title": "Walt Disney World Rides & Entertainment",
+  "height": [
+   "All Ages, Any Height, Classics, Must Transfer from Wheelchair/ECV",
+   "35\" (89cm) or taller, Kids, Mickey & Friends, Must Transfer from Wheelchair/ECV..."
+  ],
+  "closure": []
+ },
+ {
+  "park": "magic-kingdom",
+  "slug": "swiss-family-treehouse",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/magic-kingdom/swiss-family-treehouse/",
+  "title": "Swiss Family Treehouse | Walt Disney World Resort",
+  "height": [
+   "Any Height"
+  ],
+  "closure": []
+ },
+ {
+  "park": "epcot",
+  "slug": "frozen-ever-after",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/epcot/frozen-ever-after/",
+  "title": "Frozen Ever After Ride at EPCOT | Walt Disney World Resort",
+  "height": [
+   "Any Height"
+  ],
+  "closure": []
+ },
+ {
+  "park": "epcot",
+  "slug": "gran-fiesta-tour-starring-three-caballeros",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/epcot/gran-fiesta-tour-starring-three-caballeros/",
+  "title": "Gran Fiesta Tour Starring The Three Caballeros | EPCOT Attractions | W",
+  "height": [
+   "Any Height"
+  ],
+  "closure": []
+ },
+ {
+  "park": "epcot",
+  "slug": "guardians-of-the-galaxy-cosmic-rewind",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/epcot/guardians-of-the-galaxy-cosmic-rewind/",
+  "title": "Guardians of the Galaxy: Cosmic Rewind - World Discovery - EPCOT | Wal",
+  "height": [
+   "42in (107cm) or taller"
+  ],
+  "closure": [
+   "This family-thrill attraction features the first ever reverse-launch on a Disney coaster and is one of the largest fully-enclosed coasters in the world! An innovation from Walt Disney Imagineering\u2014this coaster rotates 360 degrees so you can focus on the action!"
+  ]
+ },
+ {
+  "park": "epcot",
+  "slug": "journey-into-imagination-with-figment",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/epcot/journey-into-imagination-with-figment/",
+  "title": "Journey Into Imagination With Figment | EPCOT Attractions | Walt Disne",
+  "height": [
+   "Any Height"
+  ],
+  "closure": []
+ },
+ {
+  "park": "epcot",
+  "slug": "living-with-the-land",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/epcot/living-with-the-land/",
+  "title": "Living with the Land | EPCOT Attractions | Walt Disney World Resort",
+  "height": [
+   "Any Height"
+  ],
+  "closure": []
+ },
+ {
+  "park": "epcot",
+  "slug": "mission-space",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/epcot/mission-space/",
+  "title": "World Discovery | Epcot Attractions | Walt Disney World Resort",
+  "height": [
+   "40in (102cm) or taller"
+  ],
+  "closure": []
+ },
+ {
+  "park": "epcot",
+  "slug": "remys-ratatouille-adventure",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/epcot/remys-ratatouille-adventure/",
+  "title": "Remy\u2019s Ratatouille Adventure at EPCOT | Walt Disney World Resort",
+  "height": [
+   "Any Height"
+  ],
+  "closure": []
+ },
+ {
+  "park": "epcot",
+  "slug": "seas-with-nemo-and-friends",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/epcot/seas-with-nemo-and-friends/",
+  "title": "The Seas with Nemo & Friends | EPCOT Attractions | Walt Disney World R",
+  "height": [
+   "Any Height"
+  ],
+  "closure": []
+ },
+ {
+  "park": "epcot",
+  "slug": "soarin-across-america",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/epcot/soarin-across-america/",
+  "title": "Soarin' Across America at EPCOT | Walt Disney World Resort",
+  "height": [
+   "40in (102cm) or taller"
+  ],
+  "closure": []
+ },
+ {
+  "park": "epcot",
+  "slug": "soarin-around-world",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/epcot/soarin-around-world/",
+  "title": "Soarin' Around the World at EPCOT | Walt Disney World Resort",
+  "height": [
+   "40in (102cm) or taller"
+  ],
+  "closure": []
+ },
+ {
+  "park": "epcot",
+  "slug": "spaceship-earth",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/epcot/spaceship-earth/",
+  "title": "Spaceship Earth - EPCOT Ride | Walt Disney World Resort",
+  "height": [
+   "Any Height"
+  ],
+  "closure": []
+ },
+ {
+  "park": "epcot",
+  "slug": "test-track",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/epcot/test-track/",
+  "title": "Test Track | EPCOT Attractions | Walt Disney World Resort",
+  "height": [
+   "40in (102cm) or taller"
+  ],
+  "closure": []
+ },
+ {
+  "park": "epcot",
+  "slug": "journey-of-water",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/epcot/journey-of-water/",
+  "title": "Journey of Water, Inspired by Moana | Walt Disney World Resort",
+  "height": [
+   "Any Height"
+  ],
+  "closure": []
+ },
+ {
+  "park": "hollywood-studios",
+  "slug": "alien-swirling-saucers",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/hollywood-studios/alien-swirling-saucers/",
+  "title": "Alien Swirling Saucers at Toy Story Land | Walt Disney World Resort",
+  "height": [
+   "32in (81cm) or taller"
+  ],
+  "closure": []
+ },
+ {
+  "park": "hollywood-studios",
+  "slug": "mickey-minnies-runaway-railway",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/hollywood-studios/mickey-minnies-runaway-railway/",
+  "title": "Mickey & Minnie\u2019s Runaway Railway | Walt Disney World Resort",
+  "height": [
+   "Any Height"
+  ],
+  "closure": []
+ },
+ {
+  "park": "hollywood-studios",
+  "slug": "millennium-falcon-smugglers-run",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/hollywood-studios/millennium-falcon-smugglers-run/",
+  "title": "Millennium Falcon: Smugglers Run | Walt Disney World Resort",
+  "height": [
+   "38in (97cm) or taller"
+  ],
+  "closure": []
+ },
+ {
+  "park": "hollywood-studios",
+  "slug": "rock-and-roller-coaster-starring-muppets",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/hollywood-studios/rock-and-roller-coaster-starring-muppets/",
+  "title": "Rock 'n' Roller Coaster Starring The Muppets | Walt Disney World Resor",
+  "height": [
+   "48in (122cm) or taller"
+  ],
+  "closure": []
+ },
+ {
+  "park": "hollywood-studios",
+  "slug": "slinky-dog-dash",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/hollywood-studios/slinky-dog-dash/",
+  "title": "Slinky Dog Dash Roller Coaster at Toy Story Land | Walt Disney World R",
+  "height": [
+   "38in (97cm) or taller"
+  ],
+  "closure": []
+ },
+ {
+  "park": "hollywood-studios",
+  "slug": "star-tours",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/hollywood-studios/star-tours/",
+  "title": "Star Tours\u00ae - The Adventures Continue | Hollywood Studios Attractions ",
+  "height": [
+   "40in (102cm) or taller"
+  ],
+  "closure": []
+ },
+ {
+  "park": "hollywood-studios",
+  "slug": "star-wars-rise-of-the-resistance",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/hollywood-studios/star-wars-rise-of-the-resistance/",
+  "title": "Star Wars: Rise of the Resistance at Disney's Hollywood Studios | Walt",
+  "height": [
+   "40in (102cm) or taller"
+  ],
+  "closure": []
+ },
+ {
+  "park": "hollywood-studios",
+  "slug": "twilight-zone-tower-of-terror",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/hollywood-studios/twilight-zone-tower-of-terror/",
+  "title": "The Twilight Zone\u2122 Tower of Terror | Walt Disney World Resort",
+  "height": [
+   "40in (102cm) or taller"
+  ],
+  "closure": [
+   "Suddenly a television set springs to life and Rod Serling welcomes you on a journey into the Twilight Zone. He reveals that on a gloomy Halloween night in 1939, some hotel patrons were riding the elevator when a violent storm struck the building\u2026 and they were never seen again. The hotel closed down and has stood empty ever since.",
+   "This attraction includes sudden, fast drops in a dark, enclosed space which may be frightening to some Guests."
+  ]
+ },
+ {
+  "park": "hollywood-studios",
+  "slug": "toy-story-mania",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/hollywood-studios/toy-story-mania/",
+  "title": "Toy Story Mania | Walt Disney World Resort",
+  "height": [
+   "Any Height"
+  ],
+  "closure": []
+ },
+ {
+  "park": "hollywood-studios",
+  "slug": "muppet-vision-3d",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/hollywood-studios/",
+  "title": "Walt Disney World Rides & Entertainment",
+  "height": [
+   "32\" (81cm) or taller, All Ages, Must Transfer from Wheelchair/ECV, Pixar Pals...",
+   "All Ages, Any Height, May Remain in Wheelchair/ECV, Pixar Pals"
+  ],
+  "closure": []
+ },
+ {
+  "park": "animal-kingdom",
+  "slug": "avatar-flight-of-passage",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/animal-kingdom/avatar-flight-of-passage/",
+  "title": "Avatar Flight of Passage: Fly A Banshee in Pandora | Walt Disney World",
+  "height": [
+   "44in (112cm) or taller"
+  ],
+  "closure": []
+ },
+ {
+  "park": "animal-kingdom",
+  "slug": "expedition-everest",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/animal-kingdom/expedition-everest/",
+  "title": "Expedition Everest | Animal Kingdom Attractions | Walt Disney World Re",
+  "height": [
+   "44in (112cm) or taller"
+  ],
+  "closure": []
+ },
+ {
+  "park": "animal-kingdom",
+  "slug": "kali-river-rapids",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/animal-kingdom/kali-river-rapids/",
+  "title": "Kali River Rapids | Animal Kingdom Attractions | Walt Disney World Res",
+  "height": [
+   "38in (97cm) or taller"
+  ],
+  "closure": []
+ },
+ {
+  "park": "animal-kingdom",
+  "slug": "kilimanjaro-safaris",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/animal-kingdom/kilimanjaro-safaris/",
+  "title": "Kilimanjaro Safaris | Animal Kingdom Attractions | Walt Disney World R",
+  "height": [
+   "Any Height"
+  ],
+  "closure": []
+ },
+ {
+  "park": "animal-kingdom",
+  "slug": "navi-river-journey",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/animal-kingdom/navi-river-journey/",
+  "title": "Na\u2019vi River Journey: Discover Shaman of Songs in Pandora | Walt Disney",
+  "height": [
+   "Any Height"
+  ],
+  "closure": []
+ },
+ {
+  "park": "animal-kingdom",
+  "slug": "wildlife-express-train",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/animal-kingdom/wildlife-express-train/",
+  "title": "Wildlife Express Train | Animal Kingdom Attractions | Walt Disney Worl",
+  "height": [
+   "Any Height"
+  ],
+  "closure": []
+ },
+ {
+  "park": "animal-kingdom",
+  "slug": "dinosaur",
+  "http": "200",
+  "final": "https://disneyworld.disney.go.com/attractions/animal-kingdom/#/sort=alpha/",
+  "title": "Walt Disney World Rides & Entertainment",
+  "height": [
+   "All Ages, Animal Encounters, Any Height, May Remain in Wheelchair/ECV",
+   "All Ages, Animal Encounters, Any Height, Must Transfer to Wheelchair"
+  ],
+  "closure": []
+ },
+ {
+  "park": "animal-kingdom",
+  "slug": "triceratop-spin",
+  "http": "404",
+  "final": "https://disneyworld.disney.go.com/attractions/animal-kingdom/triceratop-spin/",
+  "title": "Someone Ate the Page!",
+  "height": [],
+  "closure": []
+ }
+]

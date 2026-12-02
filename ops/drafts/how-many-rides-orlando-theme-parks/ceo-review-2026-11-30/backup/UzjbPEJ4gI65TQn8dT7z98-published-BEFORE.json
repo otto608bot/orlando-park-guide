@@ -1,0 +1,24 @@
+{
+ "_createdAt": "2026-03-31T14:00:23Z",
+ "_id": "UzjbPEJ4gI65TQn8dT7z98",
+ "_rev": "UzjbPEJ4gI65TQn8dUTyX8",
+ "_type": "ride",
+ "_updatedAt": "2026-03-31T17:41:34Z",
+ "accessibility": [
+  "wheelchair-accessible",
+  "dark-ride",
+  "fog-effects",
+  "sudden-movements"
+ ],
+ "description": "A trackless ride to the South Pole with live penguins",
+ "heightRequirement": 0,
+ "image": null,
+ "name": "Antarctica: Empire of the Penguin",
+ "park": "SeaWorld Orlando",
+ "rideDuration": "5 min",
+ "rideType": "Trackless Dark Ride",
+ "slug": {
+  "current": "sw-antarctica"
+ },
+ "thrillLevel": 1
+}

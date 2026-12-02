@@ -1,0 +1,8 @@
+{
+ "skyTower": {
+  "id": "UzjbPEJ4gI65TQn8dT7zNC",
+  "decision": "No draft. Official sources disagree, so nothing is 'clearly wrong.' Ride page (https://seaworld.com/orlando/rides/sky-tower/) says Height Requirement: No Limit and does not say it is closed. The rides list (https://seaworld.com/orlando/rides/, rechecked Nov 30, 2026) says Temporarily Closed and 48\" Min. Height. Sanity already has heightRequirement 0 (matches the ride page) and isClosed true (matches the rides list). The blog bot's 'SeaWorld says 42\"' was a misread of other ride cards on the same pages. Left as-is."
+ },
+ "kidPowerTowers": "Existing draft drafts.ride-legoland-kid-power-towers (reopen, height left at 38) confirmed: official chart 30\", ride page 38\", not on the closures list.",
+ "duploTractor": "Existing draft drafts.ride-legoland-duplo-tractor (closed starting Nov 2, no end date) confirmed on official temporary closures page, rechecked Nov 30, 2026."
+}
