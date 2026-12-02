@@ -44,7 +44,64 @@ export type AmazonProductId =
   | "bandaid-proheal"
   | "autograph-castle"
   | "prohear-032-kids"
-  | "bagsmart-cubes-6";
+  | "bagsmart-cubes-6"
+  | "anker-cables-2pk"
+  | "ugreen-car-charger"
+  | "anker-323-wall"
+  | "anker-nano-5k"
+  | "fire-kids-tablet-8"
+  | "soundcore-q20i"
+  | "jisulife-handheld-fan"
+  | "sunday-adventure-hat"
+  | "sunbum-lip-spf30"
+  | "pedialyte-packets"
+  | "tylenol-kids-chewables"
+  | "zyrtec-kids-syrup"
+  | "seaband-kids"
+  | "purell-travel"
+  | "jj-travel-firstaid"
+  | "aquaphor-baby-travel"
+  | "osprey-daylite-cinch"
+  | "ziploc-gallon"
+  | "travel-inspira-scale"
+  | "nature-valley-variety"
+  | "kind-minis"
+  | "simple-modern-kids-14oz"
+  | "sungait-polarized"
+  | "baleaf-upf-shirt"
+  | "nb-608"
+  | "refresh-tears"
+  | "imodium-ad"
+  | "dramamine-kids"
+  | "nite-ize-sbiner"
+  | "yogasleep-rohm"
+  | "mission-cooling-gaiter"
+  | "foe-aloe-gel"
+  | "hanes-socks-14pk"
+  | "columbia-watertight"
+  | "baleaf-rash-guard"
+  | "bemece-stroller-cover"
+  | "sbsox-compression"
+  | "polecasa-laundry"
+  | "bagsmart-toiletry"
+  | "stasher-4pk"
+  | "sahale-trail-mix"
+  | "justins-packets"
+  | "annies-bunny-snacks"
+  | "stretch-island"
+  | "dove-dark-chocolate"
+  | "extra-gum"
+  | "arctic-zone-16can"
+  | "aden-anais-swaddle"
+  | "easylunchboxes"
+  | "sunx-towelettes"
+  | "pampers-swaddlers"
+  | "pampers-wipes-travel"
+  | "hudson-burp"
+  | "herschel-charlie"
+  | "cruise-lanyard"
+  | "momcozy-diaper-bag"
+  | "simple-modern-kids-pack";
 
 export type AmazonProduct = {
   id: AmazonProductId;
@@ -145,7 +202,350 @@ export const AMAZON_PRODUCTS: Record<AmazonProductId, AmazonProduct> = {
     why: "Compression cubes that keep clothes organized in a suitcase and free up space for a park week.",
     asin: "B08Z7SLGMF",
   },
+  "anker-cables-2pk": {
+    id: "anker-cables-2pk",
+    name: "Anker USB-C Charging Cables (6 ft, 2-Pack)",
+    why: "A 2-pack of 6-foot USB-C cables covers the family at the resort and in the car.",
+    asin: "B09LCJPZ1P",
+  },
+  "ugreen-car-charger": {
+    id: "ugreen-car-charger",
+    name: "UGREEN 130W 3-Port Car Charger",
+    why: "A 3-port car charger keeps everyone's phones ready between parks on a driving day.",
+    asin: "B0B3D9XW8X",
+  },
+  "anker-323-wall": {
+    id: "anker-323-wall",
+    name: "Anker 323 33W Dual-Port Wall Charger",
+    why: "A compact dual-port cube charges two devices from one resort-room outlet.",
+    asin: "B0B2MMYZPL",
+  },
+  "anker-nano-5k": {
+    id: "anker-nano-5k",
+    name: "Anker Nano 5,000mAh Power Bank",
+    why: "A slim 5,000mAh backup fits in a pocket when the big battery bank is in the stroller.",
+    asin: "B0F8J4WK57",
+  },
+  "fire-kids-tablet-8": {
+    id: "fire-kids-tablet-8",
+    name: "Amazon Kids Tablet 8",
+    why: "A kid-friendly tablet with a case keeps phones free for Lightning Lane during long waits.",
+    asin: "B0FLB3D1M9",
+  },
+  "soundcore-q20i": {
+    id: "soundcore-q20i",
+    name: "Soundcore Q20i Noise-Canceling Headphones",
+    why: "Over-ear ANC headphones turn a long wait into a quieter movie or music break for kids.",
+    asin: "B0CQXMXJC5",
+  },
+  "jisulife-handheld-fan": {
+    id: "jisulife-handheld-fan",
+    name: "JISULIFE Handheld Turbo Fan",
+    why: "A USB-rechargeable handheld fan is a big help in hot afternoon lines.",
+    asin: "B09YCQTTTG",
+  },
+  "sunday-adventure-hat": {
+    id: "sunday-adventure-hat",
+    name: "Sunday Afternoons Adventure Hat",
+    why: "A wide-brim UPF hat shades faces and necks and leaves hands free for the stroller.",
+    asin: "B00EADQQU6",
+  },
+  "sunbum-lip-spf30": {
+    id: "sunbum-lip-spf30",
+    name: "Sun Bum SPF 30 Lip Balm (3-Pack)",
+    why: "SPF 30 lip balm is easy to toss in the park bag and easy for kids to forget without it.",
+    asin: "B072KGPLX6",
+  },
+  "pedialyte-packets": {
+    id: "pedialyte-packets",
+    name: "Pedialyte Electrolyte Powder Packets",
+    why: "A few packets are a compact way to add electrolytes on a hot day, if your pediatrician agrees.",
+    asin: "B0C3863JBY",
+  },
+  "tylenol-kids-chewables": {
+    id: "tylenol-kids-chewables",
+    name: "Children's Tylenol Chewables",
+    why: "Chewable acetaminophen is easier to pack than a liquid bottle for a park-day bag.",
+    asin: "B01M09CQYM",
+  },
+  "zyrtec-kids-syrup": {
+    id: "zyrtec-kids-syrup",
+    name: "Children's Zyrtec Allergy Syrup",
+    why: "Children's cetirizine covers seasonal allergy days, dosed as the label or your pediatrician directs.",
+    asin: "B002DPUTRO",
+  },
+  "seaband-kids": {
+    id: "seaband-kids",
+    name: "Sea-Band Children's Motion Sickness Wristbands",
+    why: "Drug-free acupressure bands are a reusable option for kids who get queasy on buses or rides.",
+    asin: "B07GP7DCY3",
+  },
+  "purell-travel": {
+    id: "purell-travel",
+    name: "PURELL Advanced Hand Sanitizer (Travel Size)",
+    why: "A small sanitizer bottle belongs in the park bag after snacks, rides, and restroom stops.",
+    asin: "B00LUTZ474",
+  },
+  "jj-travel-firstaid": {
+    id: "jj-travel-firstaid",
+    name: "Johnson & Johnson Travel First Aid Kit",
+    why: "A compact kit covers scrapes and cuts so you are not walking to First Aid for every little thing.",
+    asin: "B01MRBI63M",
+  },
+  "aquaphor-baby-travel": {
+    id: "aquaphor-baby-travel",
+    name: "Aquaphor Baby Healing Ointment (Travel Tubes)",
+    why: "Travel-size Aquaphor covers diaper rash and dry skin without packing a large jar.",
+    asin: "B005FNR9ZG",
+  },
+  "osprey-daylite-cinch": {
+    id: "osprey-daylite-cinch",
+    name: "Osprey Daylite Cinch Backpack",
+    why: "A compact daypack carries water, snacks, and ponchos without turning into an oversized bag.",
+    asin: "B0CN1J2XBT",
+  },
+  "ziploc-gallon": {
+    id: "ziploc-gallon",
+    name: "Ziploc Gallon Freezer Bags",
+    why: "Gallon bags keep wet clothes, snacks, and sandy shoes from soaking the rest of the park bag.",
+    asin: "B0DGN9C8QF",
+  },
+  "travel-inspira-scale": {
+    id: "travel-inspira-scale",
+    name: "Travel Inspira Digital Luggage Scale",
+    why: "A hanging scale helps you check bags before you leave the resort.",
+    asin: "B01CNGXR6C",
+  },
+  "nature-valley-variety": {
+    id: "nature-valley-variety",
+    name: "Nature Valley Sweet and Salty Granola Bars",
+    why: "Portable bars keep energy up between counter-service meals.",
+    asin: "B08NGF28ZL",
+  },
+  "kind-minis": {
+    id: "kind-minis",
+    name: "KIND Minis Nut Bars Variety",
+    why: "Small nut bars are an easy backup snack when a kid is hungry between meals.",
+    asin: "B085WTJFFD",
+  },
+  "simple-modern-kids-14oz": {
+    id: "simple-modern-kids-14oz",
+    name: "Simple Modern Kids Water Bottle (14 oz)",
+    why: "A leakproof 14-ounce kids bottle is easier to carry than a bulky adult flask.",
+    asin: "B0B5YHCPJ6",
+  },
+  "sungait-polarized": {
+    id: "sungait-polarized",
+    name: "SUNGAIT Polarized Sunglasses",
+    why: "Polarized lenses cut glare on bright park days, which matters when kids are in direct sun for hours.",
+    asin: "B00E4NYQK4",
+  },
+  "baleaf-upf-shirt": {
+    id: "baleaf-upf-shirt",
+    name: "BALEAF UPF 50+ Long-Sleeve Sun Shirt",
+    why: "A lightweight UPF long-sleeve shirt weighs almost nothing and cuts down on sunburn.",
+    asin: "B07QYTRDLH",
+  },
+  "nb-608": {
+    id: "nb-608",
+    name: "New Balance 608 Walking Shoes",
+    why: "A supportive walking shoe is easier on feet after miles of park walking. Pick your family's size.",
+    asin: "B000P6GQ2C",
+  },
+  "refresh-tears": {
+    id: "refresh-tears",
+    name: "Refresh Plus Lubricating Eye Drops",
+    why: "Single-use lubricating drops help with dry, tired eyes after a windy or air-conditioned park day.",
+    asin: "B000052YPM",
+  },
+  "imodium-ad": {
+    id: "imodium-ad",
+    name: "Imodium A-D Caplets",
+    why: "An over-the-counter anti-diarrheal is worth packing in a family first-aid kit, used as the label directs.",
+    asin: "B000GCCO5O",
+  },
+  "dramamine-kids": {
+    id: "dramamine-kids",
+    name: "Dramamine for Kids",
+    why: "Kids' Dramamine is an OTC option for motion sickness, dosed as the label or your pediatrician directs.",
+    asin: "B000GG7H4A",
+  },
+  "nite-ize-sbiner": {
+    id: "nite-ize-sbiner",
+    name: "Nite Ize S-Biner Dual Carabiner",
+    why: "A dual-carabiner keeps car keys clipped to a bag so they are harder to drop in a crowded park.",
+    asin: "B001E8XJ66",
+  },
+  "yogasleep-rohm": {
+    id: "yogasleep-rohm",
+    name: "Yogasleep Rohm Portable Sound Machine",
+    why: "A compact white-noise machine helps little kids sleep in a bright or noisy resort room.",
+    asin: "B07PNR99L3",
+  },
+  "mission-cooling-gaiter": {
+    id: "mission-cooling-gaiter",
+    name: "MISSION Cooling Neck Gaiter",
+    why: "A UPF cooling gaiter stays wet and cool around the neck in hot afternoon lines.",
+    asin: "B088TXW27T",
+  },
+  "foe-aloe-gel": {
+    id: "foe-aloe-gel",
+    name: "Fruit of the Earth Aloe Vera Gel",
+    why: "A simple aloe gel soothes sun-exposed skin back at the resort after a long park day.",
+    asin: "B0009VNI40",
+  },
+  "hanes-socks-14pk": {
+    id: "hanes-socks-14pk",
+    name: "Hanes Moisture-Wicking Athletic Socks (14-Pack)",
+    why: "Extra moisture-wicking socks matter after miles of walking. Pick the size pack that fits your family.",
+    asin: "B0BXT5G47Z",
+  },
+  "columbia-watertight": {
+    id: "columbia-watertight",
+    name: "Columbia Watertight II Rain Jacket",
+    why: "A packable rain jacket is more comfortable than a poncho if a storm lasts more than a few minutes. Pick your size.",
+    asin: "B0FYHVSZF4",
+  },
+  "baleaf-rash-guard": {
+    id: "baleaf-rash-guard",
+    name: "BALEAF UPF 50+ Rash Guard",
+    why: "A lightweight rash guard works as a swim shirt or cover-up and adds sun protection in the water.",
+    asin: "B085NTKMT9",
+  },
+  "bemece-stroller-cover": {
+    id: "bemece-stroller-cover",
+    name: "Universal Stroller Rain Cover",
+    why: "A lightweight clear cover keeps a stroller dry in a sudden shower without adding much bag weight.",
+    asin: "B07CNXQ65H",
+  },
+  "sbsox-compression": {
+    id: "sbsox-compression",
+    name: "SB SOX Compression Socks",
+    why: "Compression socks can help tired legs on travel days and long park walks. Check the size chart.",
+    asin: "B01LA8QK68",
+  },
+  "polecasa-laundry": {
+    id: "polecasa-laundry",
+    name: "Polecasa Mesh Laundry Bag",
+    why: "A mesh laundry bag keeps wet or dirty clothes separate from clean packing cubes at the resort.",
+    asin: "B07CVS6LVP",
+  },
+  "bagsmart-toiletry": {
+    id: "bagsmart-toiletry",
+    name: "BAGSMART Clear TSA Toiletry Bag (2-Pack)",
+    why: "A quart-size clear bag makes airport security faster and keeps resort toiletries contained.",
+    asin: "B0BFR2C7Y1",
+  },
+  "stasher-4pk": {
+    id: "stasher-4pk",
+    name: "Stasher Reusable Silicone Bags (4-Pack)",
+    why: "Reusable silicone bags hold snacks and wet items and pack flatter than hard containers.",
+    asin: "B0CZ4N56D1",
+  },
+  "sahale-trail-mix": {
+    id: "sahale-trail-mix",
+    name: "Sahale Snacks Classic Fruit and Nut Trail Mix",
+    why: "Single-serve trail mix pouches are an easy protein-and-fruit snack between meals.",
+    asin: "B00D8VGDA4",
+  },
+  "justins-packets": {
+    id: "justins-packets",
+    name: "Justin's Peanut Butter Squeeze Packs",
+    why: "Individual squeeze packs travel well and pair with fruit, crackers, or a rice cake.",
+    asin: "B00E1XPY3A",
+  },
+  "annies-bunny-snacks": {
+    id: "annies-bunny-snacks",
+    name: "Annie's Organic Bunny Snack Packs",
+    why: "Individually wrapped cheddar crackers and grahams are a familiar kid snack for the park bag.",
+    asin: "B0BQTL31PR",
+  },
+  "stretch-island": {
+    id: "stretch-island",
+    name: "Stretch Island Fruit Strips Variety",
+    why: "Fruit strips are a no-mess dried-fruit snack that holds up in a hot park bag.",
+    asin: "B08JG2W24S",
+  },
+  "dove-dark-chocolate": {
+    id: "dove-dark-chocolate",
+    name: "DOVE Promises Dark Chocolate",
+    why: "Individually wrapped dark chocolate squares are an easy treat or blood-sugar backup.",
+    asin: "B07BMJVQSQ",
+  },
+  "extra-gum": {
+    id: "extra-gum",
+    name: "EXTRA Spearmint Sugar-Free Gum",
+    why: "A few packs of gum help with dry mouths, lines, and motion on buses or boats.",
+    asin: "B001NI0MQ0",
+  },
+  "arctic-zone-16can": {
+    id: "arctic-zone-16can",
+    name: "Titan by Arctic Zone Soft-Sided Cooler",
+    why: "A soft cooler keeps fruit, drinks, and leftovers cold on a travel day or in a resort fridge overflow.",
+    asin: "B0BLM3MK31",
+  },
+  "aden-anais-swaddle": {
+    id: "aden-anais-swaddle",
+    name: "aden + anais Muslin Swaddle Blankets (4-Pack)",
+    why: "A lightweight muslin blanket works as a stroller cover, nursing cover, or nap blanket.",
+    asin: "B08L6XBG9R",
+  },
+  "easylunchboxes": {
+    id: "easylunchboxes",
+    name: "Bentgo Easyboxes Snack Containers (4-Pack)",
+    why: "Compartment containers keep crackers, fruit, and cheese from getting crushed in the park bag.",
+    asin: "B004S129AQ",
+  },
+  "sunx-towelettes": {
+    id: "sunx-towelettes",
+    name: "Sun X SPF 30 Sunscreen Towelettes",
+    why: "Single-use sunscreen wipes are easier to use on squirmy kids than another bottle of lotion.",
+    asin: "B003SPMZFW",
+  },
+  "pampers-swaddlers": {
+    id: "pampers-swaddlers",
+    name: "Pampers Swaddlers Diapers",
+    why: "Pack the size your child already wears, plus a few extras, so you are not hunting a store mid-day.",
+    asin: "B07FDNPK7K",
+  },
+  "pampers-wipes-travel": {
+    id: "pampers-wipes-travel",
+    name: "Pampers Sensitive Wipes Travel Packs",
+    why: "Travel-size wipes packs are easier to stash in a park bag than a bulky home dispenser.",
+    asin: "B076ZWXX7C",
+  },
+  "hudson-burp": {
+    id: "hudson-burp",
+    name: "Hudson Baby Cotton Burp Cloths",
+    why: "A few extra burp cloths double as bibs and cleanup rags after snacks or a sticky ride.",
+    asin: "B01NCUNV8Z",
+  },
+  "herschel-charlie": {
+    id: "herschel-charlie",
+    name: "Herschel Charlie Cardholder Wallet",
+    why: "A slim cardholder keeps a child's spending money and a park ticket in one small pouch.",
+    asin: "B0C3B1YFMR",
+  },
+  "cruise-lanyard": {
+    id: "cruise-lanyard",
+    name: "Cruise On Lanyard with ID Holder (2-Pack)",
+    why: "A lanyard with a waterproof badge holder keeps tickets, a room key, or a little cash on a child.",
+    asin: "B074TSGTY2",
+  },
+  "momcozy-diaper-bag": {
+    id: "momcozy-diaper-bag",
+    name: "Momcozy Diaper Bag Backpack",
+    why: "A backpack-style diaper bag with a changing pad keeps baby gear organized without a huge tote.",
+    asin: "B0GVYGPSN7",
+  },
+  "simple-modern-kids-pack": {
+    id: "simple-modern-kids-pack",
+    name: "Simple Modern Kids Backpack",
+    why: "A small kids backpack lets a school-age child carry their own water, snacks, and a poncho.",
+    asin: "B08FFNRVRH",
+  },
 };
+
 
 export const FAMILY_PACK_IDS: AmazonProductId[] = [
   "stroller-3dlite",
