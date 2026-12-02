@@ -1,0 +1,679 @@
+{
+  "disney-world-packing-list": {
+    "linked": [
+      {
+        "section": "Electronics and Chargers",
+        "title": "Portable Phone Charger (20,000mAh+)",
+        "product": "anker-zolo-20k"
+      },
+      {
+        "section": "Electronics and Chargers",
+        "title": "USB Charging Cables",
+        "product": "anker-cables-2pk"
+      },
+      {
+        "section": "Electronics and Chargers",
+        "title": "Car Charger",
+        "product": "ugreen-car-charger"
+      },
+      {
+        "section": "Electronics and Chargers",
+        "title": "USB Charging Cube (Dual-Port Wall Adapter)",
+        "product": "anker-323-wall"
+      },
+      {
+        "section": "Electronics and Chargers",
+        "title": "Portable Power Bank (Small, Pocket Size)",
+        "product": "anker-nano-5k"
+      },
+      {
+        "section": "Electronics and Chargers",
+        "title": "E-Reader or Tablet",
+        "product": "fire-kids-tablet-8"
+      },
+      {
+        "section": "Electronics and Chargers",
+        "title": "Over-Ear, Noise-Canceling Headphones",
+        "product": "soundcore-q20i"
+      },
+      {
+        "section": "Sun Protection and Hydration",
+        "title": "Insulated Water Bottle (32 oz)",
+        "product": "hydroflask-32oz"
+      },
+      {
+        "section": "Sun Protection and Hydration",
+        "title": "Sunscreen Lotion (SPF 50+)",
+        "product": "thinkbaby-spf50"
+      },
+      {
+        "section": "Sun Protection and Hydration",
+        "title": "Cooling Towel",
+        "product": "frogg-toggs-chilly-pad"
+      },
+      {
+        "section": "Sun Protection and Hydration",
+        "title": "Handheld Fan (USB Rechargeable)",
+        "product": "jisulife-handheld-fan"
+      },
+      {
+        "section": "Sun Protection and Hydration",
+        "title": "UV Protective Sunglasses",
+        "product": "sungait-polarized"
+      },
+      {
+        "section": "Sun Protection and Hydration",
+        "title": "Wide-Brim Hat or Visor (per person)",
+        "product": "sunday-adventure-hat"
+      },
+      {
+        "section": "Sun Protection and Hydration",
+        "title": "Lip Balm with SPF 30+",
+        "product": "sunbum-lip-spf30"
+      },
+      {
+        "section": "Sun Protection and Hydration",
+        "title": "Cooling Neck Gaiter",
+        "product": "mission-cooling-gaiter"
+      },
+      {
+        "section": "Sun Protection and Hydration",
+        "title": "Electrolyte Packets",
+        "product": "pedialyte-packets"
+      },
+      {
+        "section": "Sun Protection and Hydration",
+        "title": "Aloe Vera Gel (Travel Size)",
+        "product": "foe-aloe-gel"
+      },
+      {
+        "section": "Clothing and Footwear",
+        "title": "Comfortable Walking Shoes",
+        "product": "nb-608"
+      },
+      {
+        "section": "Clothing and Footwear",
+        "title": "Extra Pairs of Socks (2–3 per person)",
+        "product": "hanes-socks-14pk"
+      },
+      {
+        "section": "Clothing and Footwear",
+        "title": "Lightweight Long-Sleeve Shirt",
+        "product": "baleaf-upf-shirt"
+      },
+      {
+        "section": "Clothing and Footwear",
+        "title": "Packable Rain Jacket (Per Person)",
+        "product": "columbia-watertight"
+      },
+      {
+        "section": "Clothing and Footwear",
+        "title": "Rain Ponchos (Family Pack)",
+        "product": "cloudten-ponchos-4pk"
+      },
+      {
+        "section": "Clothing and Footwear",
+        "title": "Swim Trunks / Cover-Up",
+        "product": "baleaf-rash-guard"
+      },
+      {
+        "section": "Clothing and Footwear",
+        "title": "Stroller Rain Cover",
+        "product": "bemece-stroller-cover"
+      },
+      {
+        "section": "Clothing and Footwear",
+        "title": "Compression Socks",
+        "product": "sbsox-compression"
+      },
+      {
+        "section": "Clothing and Footwear",
+        "title": "Stroller Fan with Clip",
+        "product": "stroller-fan-amacool"
+      },
+      {
+        "section": "Health and First Aid",
+        "title": "Pain Relievers (Ibuprofen/Acetaminophen)",
+        "product": "tylenol-kids-chewables"
+      },
+      {
+        "section": "Health and First Aid",
+        "title": "Allergy Medication",
+        "product": "zyrtec-kids-syrup"
+      },
+      {
+        "section": "Health and First Aid",
+        "title": "Motion Sickness Bands",
+        "product": "seaband-kids"
+      },
+      {
+        "section": "Health and First Aid",
+        "title": "Hand Sanitizer (Travel Size)",
+        "product": "purell-travel"
+      },
+      {
+        "section": "Health and First Aid",
+        "title": "Blister Band-Aids / Moleskin",
+        "product": "bandaid-proheal"
+      },
+      {
+        "section": "Health and First Aid",
+        "title": "Anti-Nausea Medication",
+        "product": "dramamine-kids"
+      },
+      {
+        "section": "Health and First Aid",
+        "title": "Wound Care Kit (Band-Aids, Antiseptic Wipes, Neosporin)",
+        "product": "jj-travel-firstaid"
+      },
+      {
+        "section": "Health and First Aid",
+        "title": "Imodium or Anti-Diarrheal Medication",
+        "product": "imodium-ad"
+      },
+      {
+        "section": "Health and First Aid",
+        "title": "Eye Drops (Lubricating)",
+        "product": "refresh-tears"
+      },
+      {
+        "section": "Organization and Packing",
+        "title": "Packing Cubes (6-Pack)",
+        "product": "bagsmart-cubes-6"
+      },
+      {
+        "section": "Organization and Packing",
+        "title": "Waterproof Phone Pouch (2-Pack)",
+        "product": "hiearcool-pouch-2pk"
+      },
+      {
+        "section": "Organization and Packing",
+        "title": "Small Backpack or Daypack",
+        "product": "osprey-daylite-cinch"
+      },
+      {
+        "section": "Organization and Packing",
+        "title": "Ziplock Bags (Various Sizes)",
+        "product": "ziploc-gallon"
+      },
+      {
+        "section": "Organization and Packing",
+        "title": "Laundry Bag or Garment Pouch",
+        "product": "polecasa-laundry"
+      },
+      {
+        "section": "Organization and Packing",
+        "title": "Luggage Scale",
+        "product": "travel-inspira-scale"
+      },
+      {
+        "section": "Organization and Packing",
+        "title": "TSA-Approved Toiletry Bag",
+        "product": "bagsmart-toiletry"
+      },
+      {
+        "section": "Organization and Packing",
+        "title": "Reusable Snack Bags",
+        "product": "stasher-4pk"
+      },
+      {
+        "section": "Snacks and Food",
+        "title": "Granola Bars / Protein Bars",
+        "product": "nature-valley-variety"
+      },
+      {
+        "section": "Snacks and Food",
+        "title": "Trail Mix / Nut Packs",
+        "product": "sahale-trail-mix"
+      },
+      {
+        "section": "Snacks and Food",
+        "title": "Individual Nut Butter Packets",
+        "product": "justins-packets"
+      },
+      {
+        "section": "Snacks and Food",
+        "title": "Crackers or Rice Cakes",
+        "product": "annies-bunny-snacks"
+      },
+      {
+        "section": "Snacks and Food",
+        "title": "Dried Fruit or Fruit Leathers",
+        "product": "stretch-island"
+      },
+      {
+        "section": "Snacks and Food",
+        "title": "Dark Chocolate or Candy",
+        "product": "dove-dark-chocolate"
+      },
+      {
+        "section": "Snacks and Food",
+        "title": "Gum",
+        "product": "extra-gum"
+      },
+      {
+        "section": "Snacks and Food",
+        "title": "Small Soft-Sided Cooler",
+        "product": "arctic-zone-16can"
+      },
+      {
+        "section": "Documents and Money",
+        "title": "Car Keys on a Carabiner Clip",
+        "product": "nite-ize-sbiner"
+      },
+      {
+        "section": "Essentials for Babies and Toddlers",
+        "title": "Stroller Fan with Clip",
+        "product": "stroller-fan-amacool"
+      },
+      {
+        "section": "Essentials for Babies and Toddlers",
+        "title": "Stroller Blanket",
+        "product": "aden-anais-swaddle"
+      },
+      {
+        "section": "Essentials for Babies and Toddlers",
+        "title": "Autograph Book and Pen",
+        "product": "autograph-castle"
+      },
+      {
+        "section": "Essentials for Babies and Toddlers",
+        "title": "Diaper Cream and Wet Wipes",
+        "product": "aquaphor-baby-travel"
+      },
+      {
+        "section": "Essentials for Babies and Toddlers",
+        "title": "Portable White Noise Machine or App",
+        "product": "yogasleep-rohm"
+      },
+      {
+        "section": "Essentials for Babies and Toddlers",
+        "title": "Snack Containers with Lids",
+        "product": "easylunchboxes"
+      },
+      {
+        "section": "Essentials for Babies and Toddlers",
+        "title": "Sunscreen Wipes for Kids",
+        "product": "sunx-towelettes"
+      },
+      {
+        "section": "Essentials for Babies and Toddlers",
+        "title": "Diapers and Pull-Ups (as needed)",
+        "product": "pampers-swaddlers"
+      },
+      {
+        "section": "Essentials for Babies and Toddlers",
+        "title": "Bibs and Burp Cloths",
+        "product": "hudson-burp"
+      },
+      {
+        "section": "Essentials for School-Age Kids",
+        "title": "Autograph Book and Pen",
+        "product": "autograph-castle"
+      },
+      {
+        "section": "Essentials for School-Age Kids",
+        "title": "Disposable Rain Ponchos",
+        "product": "cloudten-ponchos-4pk"
+      },
+      {
+        "section": "Essentials for School-Age Kids",
+        "title": "Small Cash Pouch or Wallet",
+        "product": "herschel-charlie"
+      },
+      {
+        "section": "Essentials for School-Age Kids",
+        "title": "Charged Tablet or Handheld Game",
+        "product": "fire-kids-tablet-8"
+      },
+      {
+        "section": "Essentials for School-Age Kids",
+        "title": "Reusable Water Bottle with Carrying Strap",
+        "product": "simple-modern-kids-14oz"
+      }
+    ],
+    "unlinked": [
+      {
+        "section": "What's New in 2026",
+        "title": "My Disney Experience App",
+        "reason": "App and ticket access, not a product to buy."
+      },
+      {
+        "section": "What's New in 2026",
+        "title": "Date-Based Tickets",
+        "reason": "Ticketing rule, not a product."
+      },
+      {
+        "section": "What's New in 2026",
+        "title": "Lightning Lane in the App",
+        "reason": "App feature, not a product."
+      },
+      {
+        "section": "What's New in 2026",
+        "title": "Mobile Food Ordering",
+        "reason": "App feature, not a product."
+      },
+      {
+        "section": "What's New in 2026",
+        "title": "Smaller Bags for Lockers",
+        "reason": "A park rule. The daypack itself is linked in Organization."
+      },
+      {
+        "section": "What's New in 2026",
+        "title": "Stroller Size Limits",
+        "reason": "A park rule, not a product."
+      },
+      {
+        "section": "Electronics and Chargers",
+        "title": "My Disney Experience App",
+        "reason": "App and ticket access, not a product to buy."
+      },
+      {
+        "section": "Clothing and Footwear",
+        "title": "Change of Clothes (per person, for travel day)",
+        "reason": "Clothes the family already owns, not a specific product to buy."
+      },
+      {
+        "section": "Health and First Aid",
+        "title": "Melatonin (10mg)",
+        "reason": "Dose-sensitive sleep aid; this should be set with a pediatrician, not a specific product link."
+      },
+      {
+        "section": "Snacks and Food",
+        "title": "Apples, Bananas, Oranges",
+        "reason": "Fresh grocery produce, not a stable Amazon product."
+      },
+      {
+        "section": "Documents and Money",
+        "title": "Park Tickets (Digital or Physical)",
+        "reason": "Tickets are not an Amazon product."
+      },
+      {
+        "section": "Documents and Money",
+        "title": "Hotel Confirmation",
+        "reason": "A reservation record, not a product."
+      },
+      {
+        "section": "Documents and Money",
+        "title": "ID (Driver's License or Passport)",
+        "reason": "Government ID, not a product."
+      },
+      {
+        "section": "Documents and Money",
+        "title": "Credit Card Linked to Disney Account",
+        "reason": "A payment method, not a product."
+      },
+      {
+        "section": "Documents and Money",
+        "title": "Cash (Small Bills)",
+        "reason": "Cash, not a product."
+      },
+      {
+        "section": "Documents and Money",
+        "title": "Disney Gift Cards",
+        "reason": "Gift cards are excluded from typical Associates commissions."
+      },
+      {
+        "section": "Essentials for Babies and Toddlers",
+        "title": "Child's Favorite Stuffed Animal or Comfort Item",
+        "reason": "A comfort item from home, not a new product."
+      },
+      {
+        "section": "Essentials for School-Age Kids",
+        "title": "Sibling Trading Pins",
+        "reason": "Official trading-pin starter sets change often, and a current in-stock official set was not cleanly verified."
+      },
+      {
+        "section": "What Not to Pack",
+        "title": "Oversized Strollers",
+        "reason": "Leave-home item; not a product we recommend buying."
+      },
+      {
+        "section": "What Not to Pack",
+        "title": "Selfie Sticks, Tripods, and Drones",
+        "reason": "Leave-home item; not a product we recommend buying."
+      },
+      {
+        "section": "What Not to Pack",
+        "title": "Aerosol Spray Sunscreen",
+        "reason": "Leave-home item; not a product we recommend buying."
+      },
+      {
+        "section": "What Not to Pack",
+        "title": "Glass Containers",
+        "reason": "Leave-home item; not a product we recommend buying."
+      },
+      {
+        "section": "What Not to Pack",
+        "title": "Outside Alcohol",
+        "reason": "Leave-home item; not a product we recommend buying."
+      },
+      {
+        "section": "What Not to Pack",
+        "title": "Heavy Stroller Rain Covers",
+        "reason": "Leave-home item; not a product we recommend buying."
+      },
+      {
+        "section": "What Not to Pack",
+        "title": "Oversized Backpacks",
+        "reason": "Leave-home item; not a product we recommend buying."
+      },
+      {
+        "section": "What Not to Pack",
+        "title": "Valuable Jewelry",
+        "reason": "Leave-home item; not a product we recommend buying."
+      },
+      {
+        "section": "What Not to Pack",
+        "title": "Too Many Changes of Clothes",
+        "reason": "Leave-home item; not a product we recommend buying."
+      }
+    ]
+  },
+  "disney-world-packing-list-kids": {
+    "linked": [
+      {
+        "section": "The 25 Essentials",
+        "title": "Sunscreen Lotion (SPF 50+)",
+        "product": "thinkbaby-spf50"
+      },
+      {
+        "section": "The 25 Essentials",
+        "title": "Insulated Water Bottle (32 oz)",
+        "product": "hydroflask-32oz"
+      },
+      {
+        "section": "The 25 Essentials",
+        "title": "Comfortable Walking Shoes",
+        "product": "nb-608"
+      },
+      {
+        "section": "The 25 Essentials",
+        "title": "Portable Phone Charger (20,000mAh+)",
+        "product": "anker-zolo-20k"
+      },
+      {
+        "section": "The 25 Essentials",
+        "title": "Cooling Towel or Evaporative Wristband",
+        "product": "frogg-toggs-chilly-pad"
+      },
+      {
+        "section": "The 25 Essentials",
+        "title": "Rain Poncho (Per Person)",
+        "product": "cloudten-ponchos-4pk"
+      },
+      {
+        "section": "The 25 Essentials",
+        "title": "Small Backpack or Diaper Bag",
+        "product": "momcozy-diaper-bag"
+      },
+      {
+        "section": "The 25 Essentials",
+        "title": "Two Snacks per Child per Park Day",
+        "product": "kind-minis"
+      },
+      {
+        "section": "The 25 Essentials",
+        "title": "Waterproof Phone Pouch or Dry Bag",
+        "product": "hiearcool-pouch-2pk"
+      },
+      {
+        "section": "The 25 Essentials",
+        "title": "Mini First-Aid Kit",
+        "product": "jj-travel-firstaid"
+      },
+      {
+        "section": "The 25 Essentials",
+        "title": "Character Autograph Book or Laminated Card",
+        "product": "autograph-castle"
+      },
+      {
+        "section": "The 25 Essentials",
+        "title": "Packing Cubes or Compression Sacks",
+        "product": "bagsmart-cubes-6"
+      },
+      {
+        "section": "The 25 Essentials",
+        "title": "Stroller Fan with Clip",
+        "product": "stroller-fan-amacool"
+      },
+      {
+        "section": "The 25 Essentials",
+        "title": "Stroller (Rent or Bring)",
+        "product": "stroller-3dlite"
+      },
+      {
+        "section": "The 25 Essentials",
+        "title": "Diapers, Wipes, and Changing Supplies",
+        "product": "pampers-wipes-travel"
+      },
+      {
+        "section": "The 25 Essentials",
+        "title": "Full-Coverage Rain Poncho",
+        "product": "cloudten-ponchos-4pk"
+      },
+      {
+        "section": "The 25 Essentials",
+        "title": "Favorite Comfort Snacks on Standby",
+        "product": "kind-minis"
+      },
+      {
+        "section": "The 25 Essentials",
+        "title": "Their Own Small Backpack",
+        "product": "simple-modern-kids-pack"
+      },
+      {
+        "section": "The 25 Essentials",
+        "title": "Motion Sickness Prevention",
+        "product": "seaband-kids"
+      },
+      {
+        "section": "The 25 Essentials",
+        "title": "Emergency Contact Lanyard or Card",
+        "product": "cruise-lanyard"
+      },
+      {
+        "section": "The 25 Essentials",
+        "title": "Spending Money in a Lanyard Pouch",
+        "product": "cruise-lanyard"
+      },
+      {
+        "section": "Packing Tips",
+        "title": "Ship Packing Cubes to Your Hotel",
+        "product": "bagsmart-cubes-6"
+      },
+      {
+        "section": "Packing Tips",
+        "title": "Pack Cubes by Family Member",
+        "product": "bagsmart-cubes-6"
+      },
+      {
+        "section": "Packing Tips",
+        "title": "Pre-Pack One Park Bag",
+        "product": "osprey-daylite-cinch"
+      },
+      {
+        "section": "Packing Tips",
+        "title": "Freeze Water Bottles for Travel",
+        "product": "hydroflask-32oz"
+      },
+      {
+        "section": "Packing Tips",
+        "title": "Use a Lanyard for Tickets",
+        "product": "cruise-lanyard"
+      }
+    ],
+    "unlinked": [
+      {
+        "section": "The 25 Essentials",
+        "title": "Change of Clothes",
+        "reason": "Clothes the family already owns, not a specific product to buy."
+      },
+      {
+        "section": "The 25 Essentials",
+        "title": "A Comfort Item from Home (small)",
+        "reason": "A comfort item from home, not a new product."
+      },
+      {
+        "section": "The 25 Essentials",
+        "title": "Rider Switch Planning",
+        "reason": "A planning step, not a product."
+      },
+      {
+        "section": "The 25 Essentials",
+        "title": "A Plan B Conversation",
+        "reason": "A planning conversation, not a product."
+      },
+      {
+        "section": "What Not to Pack",
+        "title": "Diaper Genies and Large Diaper Bags",
+        "reason": "Leave-home item; not a product we recommend buying."
+      },
+      {
+        "section": "What Not to Pack",
+        "title": "Pre-Portioned Daily Food Portions",
+        "reason": "Leave-home item; not a product we recommend buying."
+      },
+      {
+        "section": "What Not to Pack",
+        "title": "Formal Clothing or Nice Shoes",
+        "reason": "Leave-home item; not a product we recommend buying."
+      },
+      {
+        "section": "What Not to Pack",
+        "title": "More Than 2 Pairs of Shoes per Person",
+        "reason": "Leave-home item; not a product we recommend buying."
+      },
+      {
+        "section": "What Not to Pack",
+        "title": "Expensive Cameras",
+        "reason": "Leave-home item; not a product we recommend buying."
+      },
+      {
+        "section": "Before You Pack",
+        "title": "Kids Under 3 Enter Free",
+        "reason": "A ticketing rule."
+      },
+      {
+        "section": "Before You Pack",
+        "title": "Park Tickets in 2026",
+        "reason": "Ticketing information, not a product."
+      },
+      {
+        "section": "Before You Pack",
+        "title": "Lightning Lane Access",
+        "reason": "A paid ticket add-on, not an Amazon product."
+      },
+      {
+        "section": "Before You Pack",
+        "title": "Stroller Sizes at Disney World",
+        "reason": "A park rule."
+      },
+      {
+        "section": "Before You Pack",
+        "title": "Outside Food Policy",
+        "reason": "A park rule."
+      }
+    ]
+  }
+}

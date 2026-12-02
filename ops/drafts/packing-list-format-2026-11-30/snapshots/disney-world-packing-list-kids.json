@@ -1,0 +1,1616 @@
+{
+ "_createdAt": "2026-11-30T23:35:03Z",
+ "_id": "drafts.disney-world-packing-list-kids",
+ "_rev": "LUYvFH0Ft9GNGUSOGXKIG1",
+ "_type": "blogPost",
+ "_updatedAt": "2026-11-30T23:35:03Z",
+ "body": [
+  {
+   "_key": "p9e60aec098bf",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "sedbb5634b6ad",
+     "_type": "span",
+     "marks": [],
+     "text": "As an Amazon Associate I earn from qualifying purchases."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "a6aabbf93c5a",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "ee0765f0f263",
+     "_type": "span",
+     "marks": [],
+     "text": "Disney World with kids ages 2 through 8 is one of the most magical — and most logistically demanding — trips you'll ever take. The parks are enormous. The Florida sun is relentless. And if your kid needs something you forgot to pack, you're looking at a 20-minute trek back to the stroller or worse, a full meltdown in the middle of Main Street."
+    }
+   ],
+   "level": null,
+   "listItem": null,
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "86642c220973",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "e531a32a974e",
+     "_type": "span",
+     "marks": [],
+     "text": "This isn't a generic 100-item packing list. It's 25 practical items for Disney World with young kids, chosen for the heat, crowds, and long days of a typical park visit. It's organized by what matters most, with age-specific guidance for toddlers through early elementary."
+    }
+   ],
+   "level": null,
+   "listItem": null,
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "c543c7af6901",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "6ce76fb82cb7",
+     "_type": "span",
+     "marks": [],
+     "text": "The 25 Essentials"
+    }
+   ],
+   "level": null,
+   "listItem": null,
+   "markDefs": [],
+   "style": "h2"
+  },
+  {
+   "_key": "p23c9c292399f",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "s82cf48728fb6",
+     "_type": "span",
+     "marks": [],
+     "text": "Start with the items every kid needs, then add the extras for toddlers or early-elementary kids."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "334f4cf20a25",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "809902e25e8b",
+     "_type": "span",
+     "marks": [],
+     "text": "For Every Kid"
+    }
+   ],
+   "level": null,
+   "listItem": null,
+   "markDefs": [],
+   "style": "h3"
+  },
+  {
+   "_key": "fdbf3d4b377a",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "aa36a9812ad8",
+     "_type": "span",
+     "marks": [],
+     "text": "Start here with items 1–15 — these apply to every child ages 2–8. Then add the age-specific items (16–25) below."
+    }
+   ],
+   "level": null,
+   "listItem": null,
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "44524c9cc4cd",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "8babd877ad6b",
+     "_type": "span",
+     "marks": [
+      "strong",
+      "lnf5747d939644"
+     ],
+     "text": "Sunscreen Lotion (SPF 50+)"
+    },
+    {
+     "_key": "6da411bf8a25",
+     "_type": "span",
+     "marks": [
+      "description"
+     ],
+     "text": "\nPack a lotion-based sunscreen at SPF 50+. Reapply through the day, especially after water rides and afternoon storms."
+    }
+   ],
+   "level": 1,
+   "listItem": "number",
+   "markDefs": [
+    {
+     "_key": "lnf5747d939644",
+     "_type": "link",
+     "href": "https://www.amazon.com/dp/B004CDQ73K?tag=planyourpar0a-20"
+    }
+   ],
+   "style": "normal"
+  },
+  {
+   "_key": "c5ea5147885d",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "2f4aeb4711f0",
+     "_type": "span",
+     "marks": [
+      "strong",
+      "lna6825d8c777e"
+     ],
+     "text": "Insulated Water Bottle (32 oz)"
+    },
+    {
+     "_key": "9318dabb0d4f",
+     "_type": "span",
+     "marks": [
+      "description"
+     ],
+     "text": "\nDisney lets you bring reusable bottles, and you can fill them for free at any quick-service restaurant."
+    }
+   ],
+   "level": 1,
+   "listItem": "number",
+   "markDefs": [
+    {
+     "_key": "lna6825d8c777e",
+     "_type": "link",
+     "href": "https://www.amazon.com/dp/B0BG6NRL86?tag=planyourpar0a-20"
+    }
+   ],
+   "style": "normal"
+  },
+  {
+   "_key": "db042ccda51c",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "2b24c8b1ea56",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Comfortable Walking Shoes"
+    },
+    {
+     "_key": "fd2572c00f56",
+     "_type": "span",
+     "marks": [
+      "description"
+     ],
+     "text": "\nAthletic shoes or supportive sandals are non-negotiable. Pack a pair that's already broken in."
+    }
+   ],
+   "level": 1,
+   "listItem": "number",
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "09e12f57ab5f",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "0d3351afe3ac",
+     "_type": "span",
+     "marks": [
+      "strong",
+      "ln3a2799c3758a"
+     ],
+     "text": "Portable Phone Charger (20,000mAh+)"
+    },
+    {
+     "_key": "2a83542e50b3",
+     "_type": "span",
+     "marks": [
+      "description"
+     ],
+     "text": "\nLightning Lane, maps, photos, and mobile ordering drain a phone fast. A 20,000mAh bank covers a full park day."
+    }
+   ],
+   "level": 1,
+   "listItem": "number",
+   "markDefs": [
+    {
+     "_key": "ln3a2799c3758a",
+     "_type": "link",
+     "href": "https://www.amazon.com/dp/B0DT12DNVF?tag=planyourpar0a-20"
+    }
+   ],
+   "style": "normal"
+  },
+  {
+   "_key": "b39c434970ca",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "41dd644d35ce",
+     "_type": "span",
+     "marks": [
+      "strong",
+      "ln1e598e01a17a"
+     ],
+     "text": "Cooling Towel or Evaporative Wristband"
+    },
+    {
+     "_key": "93ba542451d8",
+     "_type": "span",
+     "marks": [
+      "description"
+     ],
+     "text": "\nOrlando summer days are hot and humid, and young kids can't always tell you they're too hot."
+    }
+   ],
+   "level": 1,
+   "listItem": "number",
+   "markDefs": [
+    {
+     "_key": "ln1e598e01a17a",
+     "_type": "link",
+     "href": "https://www.amazon.com/dp/B08L5LXKGW?tag=planyourpar0a-20"
+    }
+   ],
+   "style": "normal"
+  },
+  {
+   "_key": "73dcc1060c23",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "52272549d29a",
+     "_type": "span",
+     "marks": [
+      "strong",
+      "lnd7a7eb351c51"
+     ],
+     "text": "Rain Poncho (Per Person)"
+    },
+    {
+     "_key": "e8dfb2abae09",
+     "_type": "span",
+     "marks": [
+      "description"
+     ],
+     "text": "\nAfternoon storms are common from May through September. Keep a poncho in the bag you carry, not only in the stroller."
+    }
+   ],
+   "level": 1,
+   "listItem": "number",
+   "markDefs": [
+    {
+     "_key": "lnd7a7eb351c51",
+     "_type": "link",
+     "href": "https://www.amazon.com/dp/B0CP74JJ3Z?tag=planyourpar0a-20"
+    }
+   ],
+   "style": "normal"
+  },
+  {
+   "_key": "5198ca387055",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "0e3e416d17f5",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Small Backpack or Diaper Bag"
+    },
+    {
+     "_key": "1f678e61cf7a",
+     "_type": "span",
+     "marks": [
+      "description"
+     ],
+     "text": "\nYou'll carry this for hours. Look for a wet-clothes pocket and a quick-access spot for snacks."
+    }
+   ],
+   "level": 1,
+   "listItem": "number",
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "81d3d8254362",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "35c9c8bc3a50",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Two Snacks per Child per Park Day"
+    },
+    {
+     "_key": "79e5980d9ed3",
+     "_type": "span",
+     "marks": [
+      "description"
+     ],
+     "text": "\nQuick-service meals are pricey and the lines are long, so pack two snacks per child for each park day."
+    }
+   ],
+   "level": 1,
+   "listItem": "number",
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "12448ef89d3e",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "edd029503331",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Change of Clothes"
+    },
+    {
+     "_key": "b183fbff623f",
+     "_type": "span",
+     "marks": [
+      "description"
+     ],
+     "text": "\nOne water ride, spilled drink, or potty accident is enough. Leave a full set in the stroller or a locker."
+    }
+   ],
+   "level": 1,
+   "listItem": "number",
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "5d9f8324ea4f",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "a050be28c05c",
+     "_type": "span",
+     "marks": [
+      "strong",
+      "lnfdd62649f5c0"
+     ],
+     "text": "Waterproof Phone Pouch or Dry Bag"
+    },
+    {
+     "_key": "f0df131bff84",
+     "_type": "span",
+     "marks": [
+      "description"
+     ],
+     "text": "\nRequired for Avatar Flight of Passage, Kali River Rapids, and any splash pad area."
+    }
+   ],
+   "level": 1,
+   "listItem": "number",
+   "markDefs": [
+    {
+     "_key": "lnfdd62649f5c0",
+     "_type": "link",
+     "href": "https://www.amazon.com/dp/B0BTHVCV49?tag=planyourpar0a-20"
+    }
+   ],
+   "style": "normal"
+  },
+  {
+   "_key": "25a2cd0e2dc5",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "60d248474cc8",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Mini First-Aid Kit"
+    },
+    {
+     "_key": "3680972cb153",
+     "_type": "span",
+     "marks": [
+      "description"
+     ],
+     "text": "\nDisney has first-aid stations, but walking there takes time. Pack bandages, children's pain reliever, and anti-itch gel."
+    }
+   ],
+   "level": 1,
+   "listItem": "number",
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "1d54fe2a82c7",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "a4f93c2ee2d4",
+     "_type": "span",
+     "marks": [
+      "strong",
+      "ln7f8d7dc519b9"
+     ],
+     "text": "Character Autograph Book or Laminated Card"
+    },
+    {
+     "_key": "597c99a2b06b",
+     "_type": "span",
+     "marks": [
+      "description"
+     ],
+     "text": "\nSome kids connect with characters through autographs more than rides. A hardcover book and a pen are enough."
+    }
+   ],
+   "level": 1,
+   "listItem": "number",
+   "markDefs": [
+    {
+     "_key": "ln7f8d7dc519b9",
+     "_type": "link",
+     "href": "https://www.amazon.com/dp/B0FZYMW236?tag=planyourpar0a-20"
+    }
+   ],
+   "style": "normal"
+  },
+  {
+   "_key": "3c0ed559ccc9",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "7f0e11c79d56",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "A Comfort Item from Home (small)"
+    },
+    {
+     "_key": "f06591b6080c",
+     "_type": "span",
+     "marks": [
+      "description"
+     ],
+     "text": "\nWhether it's a stuffed animal, a small blanket, or a pacifier — bring it."
+    }
+   ],
+   "level": 1,
+   "listItem": "number",
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "0d61fb9cb69c",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "3c472b96dad0",
+     "_type": "span",
+     "marks": [
+      "strong",
+      "lnbe94cb808f4a"
+     ],
+     "text": "Packing Cubes or Compression Sacks"
+    },
+    {
+     "_key": "fc3e9ec9210f",
+     "_type": "span",
+     "marks": [
+      "description"
+     ],
+     "text": "\nCubes keep the suitcase organized by person and make the trip home much easier to pack."
+    }
+   ],
+   "level": 1,
+   "listItem": "number",
+   "markDefs": [
+    {
+     "_key": "lnbe94cb808f4a",
+     "_type": "link",
+     "href": "https://www.amazon.com/dp/B08Z7SLGMF?tag=planyourpar0a-20"
+    }
+   ],
+   "style": "normal"
+  },
+  {
+   "_key": "3617679e59a6",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "638c8a162037",
+     "_type": "span",
+     "marks": [
+      "strong",
+      "lnf93f8da40ef5"
+     ],
+     "text": "Stroller Fan with Clip"
+    },
+    {
+     "_key": "3aee82b2d791",
+     "_type": "span",
+     "marks": [
+      "description"
+     ],
+     "text": "\nClip one on in summer. Moving air on a parked stroller makes a hot afternoon much easier on little kids."
+    }
+   ],
+   "level": 1,
+   "listItem": "number",
+   "markDefs": [
+    {
+     "_key": "lnf93f8da40ef5",
+     "_type": "link",
+     "href": "https://www.amazon.com/dp/B085L71L9R?tag=planyourpar0a-20"
+    }
+   ],
+   "style": "normal"
+  },
+  {
+   "_key": "79389e665288",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "4f23955ff92d",
+     "_type": "span",
+     "marks": [],
+     "text": "Ages 2 to 4"
+    }
+   ],
+   "level": null,
+   "listItem": null,
+   "markDefs": [],
+   "style": "h3"
+  },
+  {
+   "_key": "dff6f64a032e",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "cc137617a746",
+     "_type": "span",
+     "marks": [],
+     "text": "This age group has the most specific needs — and the least ability to tell you when something is wrong. These 5 additions complete the set as items 16–20 of the 25 essentials:"
+    }
+   ],
+   "level": null,
+   "listItem": null,
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "0d716fa1bc57",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "f28c506a4151",
+     "_type": "span",
+     "marks": [
+      "strong",
+      "ln0c013b3595ab"
+     ],
+     "text": "Stroller (Rent or Bring)"
+    },
+    {
+     "_key": "3405c180100d",
+     "_type": "span",
+     "marks": [
+      "description"
+     ],
+     "text": "\nEven if your 4-year-old usually walks, a stroller under the 31-by-52-inch limit is a relief by mid-afternoon."
+    }
+   ],
+   "level": 1,
+   "listItem": "number",
+   "markDefs": [
+    {
+     "_key": "ln0c013b3595ab",
+     "_type": "link",
+     "href": "https://www.amazon.com/dp/B00O20OCVC?tag=planyourpar0a-20"
+    }
+   ],
+   "style": "normal"
+  },
+  {
+   "_key": "bd65d8d036b1",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "d1dc6b9895d6",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Diapers, Wipes, and Changing Supplies"
+    },
+    {
+     "_key": "544ac7c364cc",
+     "_type": "span",
+     "marks": [
+      "description"
+     ],
+     "text": "\nDisney has changing stations in every restroom, but you do not want to run out in the middle of Fantasyland."
+    }
+   ],
+   "level": 1,
+   "listItem": "number",
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "e78436eea7c1",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "e766237603b8",
+     "_type": "span",
+     "marks": [
+      "strong",
+      "ln2c0d64ce9305"
+     ],
+     "text": "Full-Coverage Rain Poncho"
+    },
+    {
+     "_key": "a57850ccfc1c",
+     "_type": "span",
+     "marks": [
+      "description"
+     ],
+     "text": "\nKids in this range are often in splash pad areas without full rain protection."
+    }
+   ],
+   "level": 1,
+   "listItem": "number",
+   "markDefs": [
+    {
+     "_key": "ln2c0d64ce9305",
+     "_type": "link",
+     "href": "https://www.amazon.com/dp/B0CP74JJ3Z?tag=planyourpar0a-20"
+    }
+   ],
+   "style": "normal"
+  },
+  {
+   "_key": "8d5d591bf6cc",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "s69738e9babc3",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Rider Switch Planning"
+    },
+    {
+     "_key": "s16ff86fa97ad",
+     "_type": "span",
+     "marks": [
+      "description"
+     ],
+     "text": "\nKids under 40 inches can't ride many headliners, so plan Rider Switch with another adult before you get in line."
+    }
+   ],
+   "level": 1,
+   "listItem": "number",
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "c8492c058d48",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "2dba4a912a41",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Favorite Comfort Snacks on Standby"
+    },
+    {
+     "_key": "45f47e7ea59b",
+     "_type": "span",
+     "marks": [
+      "description"
+     ],
+     "text": "\nToddlers are inconsistent eaters. Bring more of their trusted snacks than you think you'll need."
+    }
+   ],
+   "level": 1,
+   "listItem": "number",
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "380215a431ef",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "472850a31846",
+     "_type": "span",
+     "marks": [],
+     "text": "Ages 5 to 8"
+    }
+   ],
+   "level": null,
+   "listItem": null,
+   "markDefs": [],
+   "style": "h3"
+  },
+  {
+   "_key": "6eabb5d2dc0b",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "8f98a3b0c946",
+     "_type": "span",
+     "marks": [],
+     "text": "This age group can walk more, wait in lines better, and handle more of the park — but they have their own needs. Add these 5 as items 21–25 of the 25 essentials:"
+    }
+   ],
+   "level": null,
+   "listItem": null,
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "a92fdfeb6ab7",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "2f98628e00d1",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Their Own Small Backpack"
+    },
+    {
+     "_key": "f94f79027b40",
+     "_type": "span",
+     "marks": [
+      "description"
+     ],
+     "text": "\nLet them carry their own water bottle, autograph book, and one snack stash."
+    }
+   ],
+   "level": 1,
+   "listItem": "number",
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "978380997239",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "ff1b0c7c5a47",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Motion Sickness Prevention"
+    },
+    {
+     "_key": "a1c15bfa0227",
+     "_type": "span",
+     "marks": [
+      "description"
+     ],
+     "text": "\nIf your child gets motion sickness, ask your pediatrician about options before the trip, not in the park."
+    }
+   ],
+   "level": 1,
+   "listItem": "number",
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "9f637a18ffa3",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "fefca6d9c452",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Emergency Contact Lanyard or Card"
+    },
+    {
+     "_key": "c39e7654fb6b",
+     "_type": "span",
+     "marks": [
+      "description"
+     ],
+     "text": "\nIf you get separated, your child needs to be able to tell a cast member your name and phone number."
+    }
+   ],
+   "level": 1,
+   "listItem": "number",
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "2776cf345c80",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "7c5e841870b2",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "A Plan B Conversation"
+    },
+    {
+     "_key": "156781fbd08d",
+     "_type": "span",
+     "marks": [
+      "description"
+     ],
+     "text": "\nTalk through a backup plan before you go, so a closed ride or long wait does not catch them off guard."
+    }
+   ],
+   "level": 1,
+   "listItem": "number",
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "dcdce5c9b698",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "028ffded39cd",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Spending Money in a Lanyard Pouch"
+    },
+    {
+     "_key": "910a7c442d5b",
+     "_type": "span",
+     "marks": [
+      "description"
+     ],
+     "text": "\nA little cash in a lanyard pouch lets kids pick a souvenir without you holding the money all day."
+    }
+   ],
+   "level": 1,
+   "listItem": "number",
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "c3e2251ddf79",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "65b154ef6d21",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "💡 Parent Tip:"
+    },
+    {
+     "_key": "55ac9a685d74",
+     "_type": "span",
+     "marks": [],
+     "text": " Label everything. Disney's lost-and-found handles thousands of items per week. Use a permanent marker on water bottles and add a luggage tag with your hotel name to the stroller. At minimum, put your phone number on your kid's autograph book and their bag."
+    }
+   ],
+   "level": null,
+   "listItem": null,
+   "markDefs": [],
+   "style": "blockquote"
+  },
+  {
+   "_key": "fd70bc02704f",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "ceb7e5c3c0f2",
+     "_type": "span",
+     "marks": [],
+     "text": "Packing Tips"
+    }
+   ],
+   "level": null,
+   "listItem": null,
+   "markDefs": [],
+   "style": "h2"
+  },
+  {
+   "_key": "pc17d21ea92c0",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "sb6b19a49eebd",
+     "_type": "span",
+     "marks": [],
+     "text": "These are the habits that make the packing list easier to live with once you're actually on the trip."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "95e947fe8d20",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "sc818b1261f93",
+     "_type": "span",
+     "marks": [
+      "strong",
+      "lnedc5ec817de2"
+     ],
+     "text": "Ship Packing Cubes to Your Hotel"
+    },
+    {
+     "_key": "s6ca8e78e8f73",
+     "_type": "span",
+     "marks": [
+      "description"
+     ],
+     "text": "\nMost retailers will ship to a Disney resort if you address the package to your name, resort, and reservation number."
+    }
+   ],
+   "level": 1,
+   "listItem": "bullet",
+   "markDefs": [
+    {
+     "_key": "lnedc5ec817de2",
+     "_type": "link",
+     "href": "https://www.amazon.com/dp/B08Z7SLGMF?tag=planyourpar0a-20"
+    }
+   ],
+   "style": "normal"
+  },
+  {
+   "_key": "d3538f977f99",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "48522ba280dc",
+     "_type": "span",
+     "marks": [
+      "strong",
+      "lna02401d6e18b"
+     ],
+     "text": "Pack Cubes by Family Member"
+    },
+    {
+     "_key": "fe14f07b9ac6",
+     "_type": "span",
+     "marks": [
+      "description"
+     ],
+     "text": "\nGive every kid a named cube so dirty clothes roll into one bag on the last day."
+    }
+   ],
+   "level": 1,
+   "listItem": "bullet",
+   "markDefs": [
+    {
+     "_key": "lna02401d6e18b",
+     "_type": "link",
+     "href": "https://www.amazon.com/dp/B08Z7SLGMF?tag=planyourpar0a-20"
+    }
+   ],
+   "style": "normal"
+  },
+  {
+   "_key": "97420d4653d3",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "a542fd0d0985",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Pre-Pack One Park Bag"
+    },
+    {
+     "_key": "e79d57f0322f",
+     "_type": "span",
+     "marks": [
+      "description"
+     ],
+     "text": "\nLoad sunscreen, ponchos, a small first-aid kit, and water bottles before you leave home so the bag is ready each morning."
+    }
+   ],
+   "level": 1,
+   "listItem": "bullet",
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "ed060f2081c0",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "5a8f58bcb1e8",
+     "_type": "span",
+     "marks": [
+      "strong",
+      "lnf0c3a2d30b38"
+     ],
+     "text": "Freeze Water Bottles for Travel"
+    },
+    {
+     "_key": "0e47173321ee",
+     "_type": "span",
+     "marks": [
+      "description"
+     ],
+     "text": "\nFrozen bottles thaw by arrival and give you cold water in the Orlando heat."
+    }
+   ],
+   "level": 1,
+   "listItem": "bullet",
+   "markDefs": [
+    {
+     "_key": "lnf0c3a2d30b38",
+     "_type": "link",
+     "href": "https://www.amazon.com/dp/B0BG6NRL86?tag=planyourpar0a-20"
+    }
+   ],
+   "style": "normal"
+  },
+  {
+   "_key": "cf456786a3f1",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "9b89b68da231",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Use a Lanyard for Tickets"
+    },
+    {
+     "_key": "dfe334429a13",
+     "_type": "span",
+     "marks": [
+      "description"
+     ],
+     "text": "\nA lanyard keeps tickets readable and harder for little kids to crumple or lose."
+    }
+   ],
+   "level": 1,
+   "listItem": "bullet",
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "4a3e4393d24f",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "f0099b0fa9ac",
+     "_type": "span",
+     "marks": [],
+     "text": "What Not to Pack"
+    }
+   ],
+   "level": null,
+   "listItem": null,
+   "markDefs": [],
+   "style": "h2"
+  },
+  {
+   "_key": "p1cfc4d49f713",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "s2c2662d07783",
+     "_type": "span",
+     "marks": [],
+     "text": "Just as important as knowing what to bring is knowing what to leave at home."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "333f7e3eb84d",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "361b35b0faae",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Diaper Genies and Large Diaper Bags"
+    },
+    {
+     "_key": "a83b0668a0fc",
+     "_type": "span",
+     "marks": [
+      "description"
+     ],
+     "text": "\nA regular-size diaper backpack is enough in the parks. Leave the oversized changing setup at home."
+    }
+   ],
+   "level": 1,
+   "listItem": "bullet",
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "759d336c95d2",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "3c0d14fee171",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Pre-Portioned Daily Food Portions"
+    },
+    {
+     "_key": "db601d6d3e6f",
+     "_type": "span",
+     "marks": [
+      "description"
+     ],
+     "text": "\nYou'll over-pack. Every park entrance has a store, and a grocery stop is a short drive from most resorts."
+    }
+   ],
+   "level": 1,
+   "listItem": "bullet",
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "d8c134bfb172",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "b2e89c7f55c5",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Formal Clothing or Nice Shoes"
+    },
+    {
+     "_key": "5099f621bc23",
+     "_type": "span",
+     "marks": [
+      "description"
+     ],
+     "text": "\nYou will be sweating, and kids will get dirty. Save nice clothes for a meal outside the parks, if at all."
+    }
+   ],
+   "level": 1,
+   "listItem": "bullet",
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "e308f871e2cf",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "381bbfb77690",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "More Than 2 Pairs of Shoes per Person"
+    },
+    {
+     "_key": "bff2b40c459b",
+     "_type": "span",
+     "marks": [
+      "description"
+     ],
+     "text": "\nOne pair of comfortable walking shoes, one pair of sandals or water shoes (optional for summer), and flip-flops for the hotel."
+    }
+   ],
+   "level": 1,
+   "listItem": "bullet",
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "4793c4454a30",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "9c031d56f720",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Expensive Cameras"
+    },
+    {
+     "_key": "1be66f613c15",
+     "_type": "span",
+     "marks": [
+      "description"
+     ],
+     "text": "\nA smartphone is enough, and you'll spend the day with your kids instead of managing a camera."
+    }
+   ],
+   "level": 1,
+   "listItem": "bullet",
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "1af09ccf9c0e",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "6656107ffeea",
+     "_type": "span",
+     "marks": [],
+     "text": "Before You Pack"
+    }
+   ],
+   "level": null,
+   "listItem": null,
+   "markDefs": [],
+   "style": "h2"
+  },
+  {
+   "_key": "pce1689ae6b45",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "s8de83c7c1528",
+     "_type": "span",
+     "marks": [],
+     "text": "A few 2026 park rules are worth checking before you start filling the suitcase."
+    }
+   ],
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "28d8f73e6aaa",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "sd1aca3319907",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Kids Under 3 Enter Free"
+    },
+    {
+     "_key": "n62f5aae29bba",
+     "_type": "span",
+     "marks": [
+      "description"
+     ],
+     "text": "\nChildren ages 2 and under do not need a ticket, but they still need to be with a ticketed adult."
+    }
+   ],
+   "level": 1,
+   "listItem": "bullet",
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "3692d66ff3c0",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "c786b7e7238f",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Park Tickets in 2026"
+    },
+    {
+     "_key": "c3845fb121ef",
+     "_type": "span",
+     "marks": [
+      "description"
+     ],
+     "text": "\nStart at $109/adult/day for base tickets, with Dynamic Surge Pricing pushing peak dates to $169–$189/day."
+    }
+   ],
+   "level": 1,
+   "listItem": "bullet",
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "5f5cd7f78c89",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "s1199e34f36e5",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Lightning Lane Access"
+    },
+    {
+     "_key": "n1768d1fdc9f0",
+     "_type": "span",
+     "marks": [
+      "description"
+     ],
+     "text": "\nLightning Lane Multi Pass (multi-attraction) and Lightning Lane Single Pass (individual premium rides) are optional paid add-ons."
+    }
+   ],
+   "level": 1,
+   "listItem": "bullet",
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "6841af2a6104",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "136a407298d7",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Stroller Sizes at Disney World"
+    },
+    {
+     "_key": "103596f8ffcc",
+     "_type": "span",
+     "marks": [
+      "description"
+     ],
+     "text": "\nMaximum stroller dimensions are 31\" x 52\". Any stroller larger than this is not permitted in the parks."
+    }
+   ],
+   "level": 1,
+   "listItem": "bullet",
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "93128db80462",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "s136a2ef8adaf",
+     "_type": "span",
+     "marks": [
+      "strong"
+     ],
+     "text": "Outside Food Policy"
+    },
+    {
+     "_key": "s90bb52888c89",
+     "_type": "span",
+     "marks": [
+      "description"
+     ],
+     "text": "\nDisney allows outside snacks and drinks (no alcohol, no glass containers, no loose ice)."
+    }
+   ],
+   "level": 1,
+   "listItem": "bullet",
+   "markDefs": [
+    {
+     "_key": "lnk7d3d02ed8d21",
+     "_type": "link",
+     "href": "/deals/"
+    }
+   ],
+   "style": "normal"
+  },
+  {
+   "_key": "4e65db1288e0",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "fd0423197a17",
+     "_type": "span",
+     "marks": [],
+     "text": "Frequently Asked Questions"
+    }
+   ],
+   "level": null,
+   "listItem": null,
+   "markDefs": [],
+   "style": "h2"
+  },
+  {
+   "_key": "23912b08b4d9",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "85e65b097322",
+     "_type": "span",
+     "marks": [],
+     "text": "What age is hardest to pack for at Disney World?"
+    }
+   ],
+   "level": null,
+   "listItem": null,
+   "markDefs": [],
+   "style": "h3"
+  },
+  {
+   "_key": "d52579d7f760",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "e5424899d91a",
+     "_type": "span",
+     "marks": [],
+     "text": "Ages 2–4 are the hardest to pack for because they can't articulate discomfort — hunger, heat, tiredness — until they're already in crisis. Proactive snack and water management, plus a stroller for naps, makes or breaks the day. The kids who meltdown most often are the ones whose parents didn't bring enough basics."
+    }
+   ],
+   "level": null,
+   "listItem": null,
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "581d3e615c97",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "f94d77747864",
+     "_type": "span",
+     "marks": [],
+     "text": "How many days do you need at Disney World with young kids?"
+    }
+   ],
+   "level": null,
+   "listItem": null,
+   "markDefs": [],
+   "style": "h3"
+  },
+  {
+   "_key": "e389113f1d3b",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "0919b6f7f63a",
+     "_type": "span",
+     "marks": [],
+     "text": "Four to five days is the sweet spot for families with kids under 8. Two days minimum. This gives you one \"slow\" park day, one Lightning Lane optimization day, and recovery time for everyone. Rushing Disney with young kids is a mistake — the park is big enough that you'll miss half of it if you try to do too much."
+    }
+   ],
+   "level": null,
+   "listItem": null,
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "dc11e82fb3ba",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "93e0e255184a",
+     "_type": "span",
+     "marks": [],
+     "text": "Can I bring a stroller to Disney World?"
+    }
+   ],
+   "level": null,
+   "listItem": null,
+   "markDefs": [],
+   "style": "h3"
+  },
+  {
+   "_key": "2c726a8ee670",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "fe26a3a33047",
+     "_type": "span",
+     "marks": [],
+     "text": "Yes. Strollers are permitted and widely used. Rent one in advance through an authorized Disney vendor or bring your own. The maximum size is 31\" x 52\". Even if your child \"doesn't need\" a stroller, bring one for children under 6 — the park is large enough that afternoon crashes are almost guaranteed."
+    }
+   ],
+   "level": null,
+   "listItem": null,
+   "markDefs": [],
+   "style": "normal"
+  },
+  {
+   "_key": "7cf7516f0f2f",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "4ddf55cf73d6",
+     "_type": "span",
+     "marks": [],
+     "text": "What do I do if my child gets hurt or sick at the park?"
+    }
+   ],
+   "level": null,
+   "listItem": null,
+   "markDefs": [],
+   "style": "h3"
+  },
+  {
+   "_key": "361ec0c52bdd",
+   "_type": "block",
+   "children": [
+    {
+     "_key": "e84dc79687f5",
+     "_type": "span",
+     "marks": [],
+     "text": "Every Walt Disney World theme park has First Aid (Disney's official First Aid page, accessed Oct 16, 2026), staffed by medical professionals. For emergencies, dial 911 or alert any cast member. First Aid locations are marked on park maps."
+    }
+   ],
+   "level": null,
+   "listItem": null,
+   "markDefs": [],
+   "style": "normal"
+  }
+ ],
+ "categories": [
+  {
+   "_ref": "q5bQv6QFqWcAZeLNacathw",
+   "_type": "reference"
+  }
+ ],
+ "excerpt": "Pack only what kids ages 2–8 actually need at Disney: 25 essentials, what to skip, stroller-day musts, and heat-proof gear parents rebuy.",
+ "heroImage": {
+  "_type": "image",
+  "alt": "Disney World packing essentials for kids ages 2–8 on a park bench near Magic Kingdom",
+  "asset": {
+   "_ref": "image-050d1ef32c08a9a3c10d3a7787b4b7aca8e5019d-1280x720-jpg",
+   "_type": "reference"
+  }
+ },
+ "mainImage": "https://planyourpark.com/images/blog/disney-world-packing-list-kids/hero.jpg",
+ "metaDescription": "Stress-free Disney packing for families with kids ages 2–8. This 25-item checklist covers exactly what to pack, what to skip, and age-specific must-haves for 2026.",
+ "publishedAt": "2026-05-08T16:44:00Z",
+ "readTime": 14,
+ "seoTitle": "What to Pack for Disney World With Kids 2026 — 25 Essentials (Ages 2–8)",
+ "slug": {
+  "_type": "slug",
+  "current": "disney-world-packing-list-kids"
+ },
+ "tags": [
+  "Disney World",
+  "packing list",
+  "family travel",
+  "essentials",
+  "faq",
+  "faq"
+ ],
+ "title": "Disney World Kids Packing List (2026) — 25 Essentials"
+}
