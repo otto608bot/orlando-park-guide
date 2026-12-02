@@ -507,3 +507,13 @@ Bennett rejected generated ride-card art as not showing the real ride. These 50 
 - License: CC BY 2.0
 - Date: 2012-03-03
 - Source: [File:Men in Black Alien Attack facade.jpg](https://commons.wikimedia.org/wiki/File:Men_in_Black_Alien_Attack_facade.jpg)
+
+## Correction (2 December 2026)
+
+### mk-philharmagic.jpg
+- Ride: Mickey's PhilharMagic, Magic Kingdom
+- Author: clydeorama
+- License: CC BY-NC 2.0
+- Date: 11 July 2009
+- Source: [Mickey's PhilharMagic on Flickr](https://www.flickr.com/photos/clydeorama/3818901433/)
+- Note: Replaces a Hong Kong Disneyland photo (Chinese text on the wait-time boards). This 2009 photo shows the gold marquee before the November 2021 blue repaint. Cinderella Castle in the frame confirms Magic Kingdom.
