@@ -198,3 +198,312 @@ These are used only where a sharp, current, correctly themed CC or public-domain
 - Official Coast Guard Academy hero `boating_school_1400x800.jpg` (older boat theming)
 - Unikitty's Disco Drop (Legoland California)
 - Woody Woodpecker / Nuthouse Coaster photos for Trolls Trollercoaster
+
+## Round 2: sitewide replacement of generated, wrong-ride, and off-subject images (2 December 2026, America/Chicago)
+
+Bennett rejected generated ride-card art as not showing the real ride. These 50 files replace AI-generated, wrong-ride, or sign/crowd-only images. Same 800×600 JPEG treatment (quality 85, progressive); cover-cropped except `ll-merlin` (CC BY-ND, resize only).
+
+### ak-bug.jpg
+- Author: Jeremy Thompson
+- License: CC BY 2.0
+- Date: 2024-11-23
+- Source: [File:Disney's Animal Kingdom - 54164750959.jpg](https://commons.wikimedia.org/wiki/File:Disney%27s_Animal_Kingdom_-_54164750959.jpg)
+
+### ak-dinosaur.jpg
+- Author: ThrillZing
+- License: CC BY 4.0
+- Date: 2006-06-27
+- Source: [File:DINOSAUR attraction building facade, The Dino Institute, Disney's Animal Kingdom, June 2006 - ThrillZing.jpg](https://commons.wikimedia.org/wiki/File:DINOSAUR_attraction_building_facade,_The_Dino_Institute,_Disney%27s_Animal_Kingdom,_June_2006_-_ThrillZing.jpg)
+
+### epcot-figment.jpg
+- Author: HAL333
+- License: CC BY-SA 4.0
+- Date: 2019-09-01
+- Source: [File:Journey into Imagination.jpg](https://commons.wikimedia.org/wiki/File:Journey_into_Imagination.jpg)
+
+### epcot-film-festival.jpg
+- Author: Esposimi at en.wikipedia
+- License: CC BY-SA 3.0
+- Date: 2007-06
+- Source: [File:Disney World Imagination Pavilion.jpg](https://commons.wikimedia.org/wiki/File:Disney_World_Imagination_Pavilion.jpg)
+
+### epcot-gran-fiesta.jpg
+- Author: Freddo
+- License: CC BY-SA 4.0
+- Date: 2018-12-12
+- Source: [File:Gran Fiesta Tour Starring The Three Caballeros.jpg](https://commons.wikimedia.org/wiki/File:Gran_Fiesta_Tour_Starring_The_Three_Caballeros.jpg)
+
+### epcot-living-land.jpg
+- Author: Time93
+- License: cc-by-sa-4.0
+- Date: 2023-12-16
+- Source: [File:Living with The Land (Epcot) 2023 02.jpg](https://coasterpedia.net/wiki/File:Living_with_The_Land_(Epcot)_2023_02.jpg)
+
+### epcot-turtle-talk.jpg
+- Author: Althea Hernandez
+- License: CC BY 2.5
+- Date: 2012-07-12
+- Source: [File:Turtle Talk with Crush, Epcot.jpg](https://commons.wikimedia.org/wiki/File:Turtle_Talk_with_Crush,_Epcot.jpg)
+
+### eu-battle-ministry.jpg
+- Author: Martin Lewison
+- License: CC BY 2.0
+- Date: 2025-05-31
+- Source: [File:Ministry of Magic Metrofloo, The Wizarding World of Harry Potter.jpg](https://commons.wikimedia.org/wiki/File:Ministry_of_Magic_Metrofloo,_The_Wizarding_World_of_Harry_Potter.jpg)
+- Note: Ministry of Magic facade only.
+
+### eu-constellation.jpg
+- Author: Gfgbeach
+- License: CC0
+- Date: 2025-04-16
+- Source: [File:Constellation Carousel.jpg](https://commons.wikimedia.org/wiki/File:Constellation_Carousel.jpg)
+
+### eu-fyre-drill.jpg
+- Author: Time93
+- License: cc-by-sa-4.0
+- Date: 2025-04-15
+- Source: [File:Fyre Drill (Universal Epic Universe) 2025 02.jpg](https://coasterpedia.net/wiki/File:Fyre_Drill_(Universal_Epic_Universe)_2025_02.jpg)
+
+### eu-hiccup.jpg
+- Author: Time93
+- License: cc-by-sa-4.0
+- Date: 2025-04-15
+- Source: [File:Hiccup's Wing Gliders (Universal Epic Universe) 2025 03.jpg](https://coasterpedia.net/wiki/File:Hiccup%27s_Wing_Gliders_(Universal_Epic_Universe)_2025_03.jpg)
+
+### eu-mario-kart.jpg
+- Author: WDW News Today
+- License: News photo
+- Date: 2025-04-18
+- Source: [Mario Kart Bowser's Challenge (Epic Universe) Bowser statue](https://wdwnt.com/2025/04/photos-video-mario-kart-bowsers-challenge-queue-walkthrough-and-ride-pov-at-super-nintendo-world-in-epic-universe/) (file: https://r2-media.wdwnt.com/2025/04/uor-ueu-snw-mario-kart-bowsers-challenge-6950.jpg)
+- Note: Queue Bowser statue; no sharp ride-vehicle shot found at Epic Universe.
+
+### eu-mine-cart.jpg
+- Author: Time93
+- License: cc-by-sa-4.0
+- Date: 2025-04-12
+- Source: [File:Mine-Cart Madness (Universal Epic Universe) 2025 01.jpg](https://coasterpedia.net/wiki/File:Mine-Cart_Madness_(Universal_Epic_Universe)_2025_01.jpg)
+
+### eu-monsters.jpg
+- Author: Time93
+- License: cc-by-sa-4.0
+- Date: 2026-04-19
+- Source: [File:Monsters Unchained- The Frankenstein Experiment (Universal Epic Universe).jpg](https://coasterpedia.net/wiki/File:Monsters_Unchained-_The_Frankenstein_Experiment_(Universal_Epic_Universe).jpg)
+
+### eu-stardust.jpg
+- Author: Jeremy Thompson
+- License: CC BY 4.0
+- Date: 2026-03-02
+- Source: [File:Stardust Racers 3.jpg](https://commons.wikimedia.org/wiki/File:Stardust_Racers_3.jpg)
+
+### eu-werewolf.jpg
+- Author: Joel
+- License: cc-by-nd-2.0
+- Date: 2025-05-23
+- Source: [File:Curse of the Werewolf (Universal Epic Universe) 2025 01.jpg](https://coasterpedia.net/wiki/File:Curse_of_the_Werewolf_(Universal_Epic_Universe)_2025_01.jpg)
+
+### eu-yoshi.jpg
+- Author: WDW News Today
+- License: News photo
+- Date: 2025-04-18
+- Source: [Yoshi's Adventure (Epic Universe)](https://wdwnt.com/2025/04/photos-video-yoshis-adventure-pov-at-super-nintendo-world-in-epic-universe/) (file: https://r2-media.wdwnt.com/2025/04/UOR-EU-SNW-Yoshis-Adventure-35.jpg)
+
+### hs-muppet-vision.jpg
+- Author: Jedi94
+- License: CC BY-SA 4.0
+- Date: 2019-04-08
+- Source: [File:MuppetVision 3D 2019.jpg](https://commons.wikimedia.org/wiki/File:MuppetVision_3D_2019.jpg)
+
+### hs-rise-resistance.jpg
+- Author: elisfkc from Orlando, FL, United States
+- License: CC BY-SA 2.0
+- Date: Taken on 1
+- Source: [File:Rise of the Resistance Entrance (48512193227).jpg](https://commons.wikimedia.org/wiki/File:Rise_of_the_Resistance_Entrance_(48512193227).jpg)
+- Note: Entrance only.
+
+### hs-rock-roller.jpg
+- Author: ThrillZing
+- License: CC BY 4.0
+- Date: 2006-06-29
+- Source: [File:Rock 'n' Roller Coaster arch and track, closer angle, Rock 'n' Roller Coaster, June 2006 - ThrillZing.jpg](https://commons.wikimedia.org/wiki/File:Rock_%27n%27_Roller_Coaster_arch_and_track,_closer_angle,_Rock_%27n%27_Roller_Coaster,_June_2006_-_ThrillZing.jpg)
+
+### hs-runaway-railway.jpg
+- Author: Benoît Prieur
+- License: CC0
+- Date: 2023-05-17
+- Source: [File:Mickey & Minnie's Runaway Railway (Disney's Hollywood Studios) May 2023.JPG](https://commons.wikimedia.org/wiki/File:Mickey_%26_Minnie%27s_Runaway_Railway_(Disney%27s_Hollywood_Studios)_May_2023.JPG)
+
+### hs-star-tours.jpg
+- Author: Jedi94
+- License: CC BY-SA 3.0
+- Date: 2012-08-04
+- Source: [File:Star Tours, The Adventures Continue - DHS.jpg](https://commons.wikimedia.org/wiki/File:Star_Tours,_The_Adventures_Continue_-_DHS.jpg)
+
+### hs-tower-terror.jpg
+- Author: Jedi94
+- License: CC BY-SA 4.0
+- Date: 2024-12-01
+- Source: [File:The Twilight Zone Tower of Terror, 2024.jpg](https://commons.wikimedia.org/wiki/File:The_Twilight_Zone_Tower_of_Terror,_2024.jpg)
+
+### ioa-doom.jpg
+- Author: Jeremy Thompson from United States of America
+- License: CC BY 2.0
+- Date: 2012-03-01
+- Source: [File:Marvel Super Hero Island 23.jpg](https://commons.wikimedia.org/wiki/File:Marvel_Super_Hero_Island_23.jpg)
+
+### ioa-hagrid.jpg
+- Author: Benoît Prieur
+- License: CC0
+- Date: 2023-05-15
+- Source: [File:Hagrid's Magical Creatures Motorbike Adventure May 2023 (5).JPG](https://commons.wikimedia.org/wiki/File:Hagrid%27s_Magical_Creatures_Motorbike_Adventure_May_2023_(5).JPG)
+
+### ioa-kong.jpg
+- Author: Benoît Prieur
+- License: CC0
+- Date: 2023-05-15
+- Source: [File:Skull Island- Reign of Kong May 2023.jpg](https://commons.wikimedia.org/wiki/File:Skull_Island-_Reign_of_Kong_May_2023.jpg)
+
+### ioa-seuss-trolley.jpg
+- Author: Snowman Guy ( talk )
+- License: Public domain
+- Date: 2010-06-27
+- Source: [File:TheHighInTheSkySeussTrolleyTrainRide.JPG](https://commons.wikimedia.org/wiki/File:TheHighInTheSkySeussTrolleyTrainRide.JPG)
+
+### ioa-storm.jpg
+- Author: Snowman Guy ( talk )
+- License: Public domain
+- Date: 2010-06-15
+- Source: [File:StormForce.JPG](https://commons.wikimedia.org/wiki/File:StormForce.JPG)
+
+### ll-beetle-bounce.jpg
+- Author: LEGOLAND Florida Resort (official press/media photo)
+- License: Official park photo
+- Date: 2026-12-02
+- Source: [zicdgpgh/beetlebounce_1800x900.jpg](https://www.legoland.com/florida/) (file: https://www.legoland.com/florida/media/zicdgpgh/beetlebounce_1800x900.jpg)
+
+### ll-boating.jpg
+- Author: Jared from Clermont
+- License: CC BY 2.0
+- Date: 2013-06-23
+- Source: [File:Winter Haven - Legoland Florida - Lego City - Boating School (9424230120).jpg](https://commons.wikimedia.org/wiki/File:Winter_Haven_-_Legoland_Florida_-_Lego_City_-_Boating_School_(9424230120).jpg)
+
+### ll-dragon.jpg
+- Author: LEGOLAND Florida Resort (official press/media photo)
+- License: Official park photo
+- Date: 2026-12-02
+- Source: [r0qkkkdb/dragon_ride_4443.jpg](https://www.legoland.com/florida/) (file: https://www.legoland.com/florida/media/r0qkkkdb/dragon_ride_4443.jpg)
+
+### ll-drivingschool.jpg
+- Author: LEGOLAND Florida Resort (official press/media photo)
+- License: Official park photo
+- Date: 2026-12-02
+- Source: [d1gocshs/legoland-florida-driving-school-3x2.jpg](https://www.legoland.com/florida/) (file: https://www.legoland.com/florida/media/d1gocshs/legoland-florida-driving-school-3x2.jpg)
+
+### ll-duplo-express.jpg
+- Author: LEGOLAND Florida Resort (official press/media photo)
+- License: Official park photo
+- Date: 2026-12-02
+- Source: [fxslcx4s/duplo-train.jpg](https://www.legoland.com/florida/) (file: https://www.legoland.com/florida/media/fxslcx4s/duplo-train.jpg)
+
+### ll-fairy-tale-brook.jpg
+- Author: Jeremy Thompson
+- License: cc-by-2.0
+- Date: 2023-04-30
+- Source: [File:Fairy Tale Brook (Legoland California).jpg](https://coasterpedia.net/wiki/File:Fairy_Tale_Brook_(Legoland_California).jpg)
+- Note: Sister-park stand-in (LEGOLAND California, same ride). No Florida photo found.
+
+### ll-flying-school.jpg
+- Author: Joshua
+- License: cc-by-2.0
+- Date: 2011-08-28
+- Source: [File:Flying School (Legoland Florida) 01.jpg](https://coasterpedia.net/wiki/File:Flying_School_(Legoland_Florida)_01.jpg)
+
+### ll-juniordriving.jpg
+- Author: LEGOLAND Florida Resort (official press/media photo)
+- License: Official park photo
+- Date: 2026-12-02
+- Source: [b3rfcjzs/legoland-jr-driving-school.jpg](https://www.legoland.com/florida/) (file: https://www.legoland.com/florida/media/b3rfcjzs/legoland-jr-driving-school.jpg)
+
+### ll-lost-kingdom.jpg
+- Author: LEGOLAND Florida Resort (official press/media photo)
+- License: Official park photo
+- Date: 2026-12-02
+- Source: [1l4nicht/lost-kingdom-adventure.jpg](https://www.legoland.com/florida/) (file: https://www.legoland.com/florida/media/1l4nicht/lost-kingdom-adventure.jpg)
+
+### ll-merlin.jpg
+- Author: minnemom
+- License: CC BY-ND 2.0
+- Date: 2011-10-15
+- Source: [Merlin's Challenge (Legoland Florida) 2011 01.jpg](https://coasterpedia.net/wiki/File:Merlin%27s_Challenge_(Legoland_Florida)_2011_01.jpg)
+- Note: Wizard under the wooden pavilion; 2011 car theming (brown). Current white castle-car refurbishment photo not found under a usable source.
+
+### mk-buzz.jpg
+- Author: rickpilot_2000 from Hooksett, USA
+- License: CC BY 2.0
+- Date: 2004-08-19
+- Source: [File:Buzz Lightyear's Space Ranger Spin Entrance (4730826024).jpg](https://commons.wikimedia.org/wiki/File:Buzz_Lightyear%27s_Space_Ranger_Spin_Entrance_(4730826024).jpg)
+
+### mk-jungle-cruise.jpg
+- Author: Josh Hallett
+- License: cc-by-sa-2.0
+- Date: 2007-06-08
+- Source: [File:Jungle Cruise (Magic Kingdom).jpg](https://coasterpedia.net/wiki/File:Jungle_Cruise_(Magic_Kingdom).jpg)
+
+### mk-magic-carpets.jpg
+- Author: Time93
+- License: cc-by-sa-4.0
+- Date: 2023-11-26
+- Source: [File:The Magic Carpets of Aladdin (Magic Kingdom) 2023 01.jpg](https://coasterpedia.net/wiki/File:The_Magic_Carpets_of_Aladdin_(Magic_Kingdom)_2023_01.jpg)
+
+### mk-pooh.jpg
+- Author: Romulan248
+- License: CC BY 3.0
+- Date: 12/21/11
+- Source: [File:The Many Adventures of Winnie the Pooh MK.JPG](https://commons.wikimedia.org/wiki/File:The_Many_Adventures_of_Winnie_the_Pooh_MK.JPG)
+
+### mk-small-world.jpg
+- Author: Benjamin19551966
+- License: CC0
+- Date: 2024-09-11
+- Source: [File:The loading area of it's a small world at Walt Disney World.jpg](https://commons.wikimedia.org/wiki/File:The_loading_area_of_it%27s_a_small_world_at_Walt_Disney_World.jpg)
+
+### mk-speedway.jpg
+- Author: Theme Park Tourist
+- License: CC BY 2.0
+- Date: 2015-10-26
+- Source: [File:Magic Kingdom (21906487804).jpg](https://commons.wikimedia.org/wiki/File:Magic_Kingdom_(21906487804).jpg)
+
+### mk-tiana.jpg
+- Author: Jeremy Thompson
+- License: CC BY 2.0
+- Date: 2024-11-21
+- Source: [File:Tiana's Bayou Adventure The Magic Kingdom - 54164491348.jpg](https://commons.wikimedia.org/wiki/File:Tiana%27s_Bayou_Adventure_The_Magic_Kingdom_-_54164491348.jpg)
+
+### sw-antarctica.jpg
+- Author: Sea World
+- License: CC BY 2.0
+- Date: 2013-03-17
+- Source: [File:Antarctica Empire of the Penguin.jpg](https://commons.wikimedia.org/wiki/File:Antarctica_Empire_of_the_Penguin.jpg)
+
+### sw-mako.jpg
+- Author: ThrillZing
+- License: CC BY 4.0
+- Date: 2021-03-10
+- Source: [File:A Mako train with riders' arms raised passing directly overhead, SeaWorld Orlando, March 2021 - ThrillZing.jpg](https://commons.wikimedia.org/wiki/File:A_Mako_train_with_riders%27_arms_raised_passing_directly_overhead,_SeaWorld_Orlando,_March_2021_-_ThrillZing.jpg)
+
+### sw-manta.jpg
+- Author: Stefan Scheer
+- License: CC BY-SA 3.0
+- Date: 2015-09-27
+- Source: [File:Manta-SWO-Water.jpg](https://commons.wikimedia.org/wiki/File:Manta-SWO-Water.jpg)
+
+### usf-gringotts.jpg
+- Author: HarshLight from San Jose, CA, USA
+- License: CC BY 2.0
+- Date: Taken on 2
+- Source: [File:Gringotts Dragon (42428011465).jpg](https://commons.wikimedia.org/wiki/File:Gringotts_Dragon_(42428011465).jpg)
+
+### usf-mib.jpg
+- Author: Jeremy Thompson from United States of America
+- License: CC BY 2.0
+- Date: 2012-03-03
+- Source: [File:Men in Black Alien Attack facade.jpg](https://commons.wikimedia.org/wiki/File:Men_in_Black_Alien_Attack_facade.jpg)
