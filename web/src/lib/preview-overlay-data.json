@@ -3355,7 +3355,7 @@
     },
     "disney-world-packing-list": {
       "_id": "drafts.disney-world-packing-list",
-      "_updatedAt": "2026-11-30T23:35:03Z",
+      "_updatedAt": "2026-12-02T16:23:11Z",
       "author": null,
       "body": [
         {
@@ -3670,7 +3670,7 @@
               "_type": "span",
               "marks": [
                 "strong",
-                "lnf3150fa64144"
+                "lnba076836754d"
               ],
               "text": "Portable Phone Charger (20,000mAh+)"
             },
@@ -3687,7 +3687,7 @@
           "listItem": "number",
           "markDefs": [
             {
-              "_key": "lnf3150fa64144",
+              "_key": "lnba076836754d",
               "_type": "link",
               "href": "https://www.amazon.com/dp/B0DT12DNVF?tag=planyourpar0a-20"
             }
@@ -3702,7 +3702,8 @@
               "_key": "sf7e90073ff23",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "ln0b2637aa0e95"
               ],
               "text": "USB Charging Cables"
             },
@@ -3717,7 +3718,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "ln0b2637aa0e95",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B09LCJPZ1P?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -3728,7 +3735,8 @@
               "_key": "s2145be300f1b",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "lnc4c2c0cade3e"
               ],
               "text": "Car Charger"
             },
@@ -3743,7 +3751,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "lnc4c2c0cade3e",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B0B3D9XW8X?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -3754,7 +3768,8 @@
               "_key": "sb88ecdb5aced",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "lnbc56c21aa982"
               ],
               "text": "USB Charging Cube (Dual-Port Wall Adapter)"
             },
@@ -3769,7 +3784,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "lnbc56c21aa982",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B0B2MMYZPL?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -3780,7 +3801,8 @@
               "_key": "s5da9e8cea1f5",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "ln120cef99bd34"
               ],
               "text": "Portable Power Bank (Small, Pocket Size)"
             },
@@ -3795,7 +3817,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "ln120cef99bd34",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B0F8J4WK57?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -3806,7 +3834,8 @@
               "_key": "sa8c20819fa7a",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "ln7f837933013c"
               ],
               "text": "E-Reader or Tablet"
             },
@@ -3821,7 +3850,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "ln7f837933013c",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B0FLB3D1M9?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -3832,7 +3867,8 @@
               "_key": "s0adb8341ce86",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "ln680cdb137afd"
               ],
               "text": "Over-Ear, Noise-Canceling Headphones"
             },
@@ -3847,7 +3883,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "ln680cdb137afd",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B0CQXMXJC5?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -3917,7 +3959,7 @@
               "_type": "span",
               "marks": [
                 "strong",
-                "ln5b9efc01dfaa"
+                "ln861a0c417a77"
               ],
               "text": "Insulated Water Bottle (32 oz)"
             },
@@ -3934,7 +3976,7 @@
           "listItem": "number",
           "markDefs": [
             {
-              "_key": "ln5b9efc01dfaa",
+              "_key": "ln861a0c417a77",
               "_type": "link",
               "href": "https://www.amazon.com/dp/B0BG6NRL86?tag=planyourpar0a-20"
             }
@@ -3950,7 +3992,7 @@
               "_type": "span",
               "marks": [
                 "strong",
-                "ln4e10a40b9726"
+                "lne33f4e7efbba"
               ],
               "text": "Sunscreen Lotion (SPF 50+)"
             },
@@ -3967,7 +4009,7 @@
           "listItem": "number",
           "markDefs": [
             {
-              "_key": "ln4e10a40b9726",
+              "_key": "lne33f4e7efbba",
               "_type": "link",
               "href": "https://www.amazon.com/dp/B004CDQ73K?tag=planyourpar0a-20"
             }
@@ -3983,7 +4025,7 @@
               "_type": "span",
               "marks": [
                 "strong",
-                "ln5832b258e90a"
+                "lnfb2135d72dd8"
               ],
               "text": "Cooling Towel"
             },
@@ -4000,7 +4042,7 @@
           "listItem": "number",
           "markDefs": [
             {
-              "_key": "ln5832b258e90a",
+              "_key": "lnfb2135d72dd8",
               "_type": "link",
               "href": "https://www.amazon.com/dp/B08L5LXKGW?tag=planyourpar0a-20"
             }
@@ -4015,7 +4057,8 @@
               "_key": "s34c8e782cd7f",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "lnb34219a5b9a8"
               ],
               "text": "Handheld Fan (USB Rechargeable)"
             },
@@ -4030,7 +4073,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "lnb34219a5b9a8",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B09YCQTTTG?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -4041,7 +4090,8 @@
               "_key": "s943a46a6c0e6",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "ln6fdfa69e774b"
               ],
               "text": "UV Protective Sunglasses"
             },
@@ -4056,7 +4106,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "ln6fdfa69e774b",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B00E4NYQK4?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -4067,7 +4123,8 @@
               "_key": "s3ebb38f48fd3",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "lnb4580e505c33"
               ],
               "text": "Wide-Brim Hat or Visor (per person)"
             },
@@ -4082,7 +4139,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "lnb4580e505c33",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B00EADQQU6?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -4093,7 +4156,8 @@
               "_key": "se03f512a5623",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "ln2a0a062f4498"
               ],
               "text": "Lip Balm with SPF 30+"
             },
@@ -4108,7 +4172,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "ln2a0a062f4498",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B072KGPLX6?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -4119,7 +4189,8 @@
               "_key": "s91b5bb41b051",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "lndf1e53169d64"
               ],
               "text": "Cooling Neck Gaiter"
             },
@@ -4134,7 +4205,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "lndf1e53169d64",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B088TXW27T?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -4145,7 +4222,8 @@
               "_key": "s7baa5a7e2880",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "lnb63302560cd8"
               ],
               "text": "Electrolyte Packets"
             },
@@ -4160,7 +4238,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "lnb63302560cd8",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B0C3863JBY?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -4171,7 +4255,8 @@
               "_key": "sde066a1d5265",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "lne20868108cd7"
               ],
               "text": "Aloe Vera Gel (Travel Size)"
             },
@@ -4186,7 +4271,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "lne20868108cd7",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B0009VNI40?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -4229,7 +4320,8 @@
               "_key": "s0763d0453318",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "ln0d76f8eacf55"
               ],
               "text": "Comfortable Walking Shoes"
             },
@@ -4244,7 +4336,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "ln0d76f8eacf55",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B000P6GQ2C?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -4255,7 +4353,8 @@
               "_key": "s92f504ab3bcb",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "lnd033b654b54a"
               ],
               "text": "Extra Pairs of Socks (2–3 per person)"
             },
@@ -4270,7 +4369,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "lnd033b654b54a",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B0BXT5G47Z?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -4281,7 +4386,8 @@
               "_key": "sfe4dea224c8b",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "ln24b1761a589f"
               ],
               "text": "Lightweight Long-Sleeve Shirt"
             },
@@ -4296,7 +4402,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "ln24b1761a589f",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B07QYTRDLH?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -4307,7 +4419,8 @@
               "_key": "s99397c769c4f",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "ln46baa3a32051"
               ],
               "text": "Packable Rain Jacket (Per Person)"
             },
@@ -4322,7 +4435,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "ln46baa3a32051",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B0FYHVSZF4?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -4334,7 +4453,7 @@
               "_type": "span",
               "marks": [
                 "strong",
-                "ln05cb56b9ae15"
+                "ln2e95f400089b"
               ],
               "text": "Rain Ponchos (Family Pack)"
             },
@@ -4351,7 +4470,7 @@
           "listItem": "number",
           "markDefs": [
             {
-              "_key": "ln05cb56b9ae15",
+              "_key": "ln2e95f400089b",
               "_type": "link",
               "href": "https://www.amazon.com/dp/B0CP74JJ3Z?tag=planyourpar0a-20"
             }
@@ -4366,7 +4485,8 @@
               "_key": "saa3aeb678a65",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "lna2a9ed95c677"
               ],
               "text": "Swim Trunks / Cover-Up"
             },
@@ -4381,7 +4501,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "lna2a9ed95c677",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B085NTKMT9?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -4392,7 +4518,8 @@
               "_key": "s483e56035bbb",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "lnb5c9ca0760f5"
               ],
               "text": "Stroller Rain Cover"
             },
@@ -4407,7 +4534,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "lnb5c9ca0760f5",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B07CNXQ65H?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -4444,7 +4577,8 @@
               "_key": "s9f9fb9c727dc",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "ln98b0a45e30f6"
               ],
               "text": "Compression Socks"
             },
@@ -4459,7 +4593,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "ln98b0a45e30f6",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B01LA8QK68?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -4471,7 +4611,7 @@
               "_type": "span",
               "marks": [
                 "strong",
-                "ln468a5b9f977f"
+                "ln1ac89599b756"
               ],
               "text": "Stroller Fan with Clip"
             },
@@ -4488,7 +4628,7 @@
           "listItem": "number",
           "markDefs": [
             {
-              "_key": "ln468a5b9f977f",
+              "_key": "ln1ac89599b756",
               "_type": "link",
               "href": "https://www.amazon.com/dp/B085L71L9R?tag=planyourpar0a-20"
             }
@@ -4535,7 +4675,8 @@
               "_key": "s0673b0f3a7d3",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "ln84c2b26993e8"
               ],
               "text": "Pain Relievers (Ibuprofen/Acetaminophen)"
             },
@@ -4550,7 +4691,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "ln84c2b26993e8",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B01M09CQYM?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -4561,7 +4708,8 @@
               "_key": "sd218c7ad9af1",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "ln928c2078eaf9"
               ],
               "text": "Allergy Medication"
             },
@@ -4576,7 +4724,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "ln928c2078eaf9",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B002DPUTRO?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -4587,7 +4741,8 @@
               "_key": "s51f1d25c50ae",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "ln906f7980ca76"
               ],
               "text": "Motion Sickness Bands"
             },
@@ -4602,7 +4757,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "ln906f7980ca76",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B07GP7DCY3?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -4613,7 +4774,8 @@
               "_key": "s6491416b7b11",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "ln639bff149bf9"
               ],
               "text": "Hand Sanitizer (Travel Size)"
             },
@@ -4628,7 +4790,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "ln639bff149bf9",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B00LUTZ474?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -4640,7 +4808,7 @@
               "_type": "span",
               "marks": [
                 "strong",
-                "ln69fe61086012"
+                "lnd4e4d0ab0e27"
               ],
               "text": "Blister Band-Aids / Moleskin"
             },
@@ -4657,7 +4825,7 @@
           "listItem": "number",
           "markDefs": [
             {
-              "_key": "ln69fe61086012",
+              "_key": "lnd4e4d0ab0e27",
               "_type": "link",
               "href": "https://www.amazon.com/dp/B077TKLJ8T?tag=planyourpar0a-20"
             }
@@ -4672,7 +4840,8 @@
               "_key": "sedcd0250c2fe",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "lna8615ccfb119"
               ],
               "text": "Anti-Nausea Medication"
             },
@@ -4687,7 +4856,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "lna8615ccfb119",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B000GG7H4A?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -4698,7 +4873,8 @@
               "_key": "s4062719a9b93",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "ln3548784689c5"
               ],
               "text": "Wound Care Kit (Band-Aids, Antiseptic Wipes, Neosporin)"
             },
@@ -4713,7 +4889,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "ln3548784689c5",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B01MRBI63M?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -4724,7 +4906,8 @@
               "_key": "sa1da0ba48538",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "ln43421d4203f8"
               ],
               "text": "Imodium or Anti-Diarrheal Medication"
             },
@@ -4739,7 +4922,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "ln43421d4203f8",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B000GCCO5O?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -4750,7 +4939,8 @@
               "_key": "s053ec16750db",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "ln4bca9dcf35ac"
               ],
               "text": "Eye Drops (Lubricating)"
             },
@@ -4765,7 +4955,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "ln4bca9dcf35ac",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B000052YPM?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -4833,7 +5029,7 @@
               "_type": "span",
               "marks": [
                 "strong",
-                "ln2e004d03c833"
+                "lne984be831916"
               ],
               "text": "Packing Cubes (6-Pack)"
             },
@@ -4850,7 +5046,7 @@
           "listItem": "number",
           "markDefs": [
             {
-              "_key": "ln2e004d03c833",
+              "_key": "lne984be831916",
               "_type": "link",
               "href": "https://www.amazon.com/dp/B08Z7SLGMF?tag=planyourpar0a-20"
             }
@@ -4866,7 +5062,7 @@
               "_type": "span",
               "marks": [
                 "strong",
-                "ln92d58be37411"
+                "lnff2793637dc4"
               ],
               "text": "Waterproof Phone Pouch (2-Pack)"
             },
@@ -4883,7 +5079,7 @@
           "listItem": "number",
           "markDefs": [
             {
-              "_key": "ln92d58be37411",
+              "_key": "lnff2793637dc4",
               "_type": "link",
               "href": "https://www.amazon.com/dp/B0BTHVCV49?tag=planyourpar0a-20"
             }
@@ -4898,7 +5094,8 @@
               "_key": "sc758a50cbd53",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "ln5b8ced9cdb51"
               ],
               "text": "Small Backpack or Daypack"
             },
@@ -4913,7 +5110,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "ln5b8ced9cdb51",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B0CN1J2XBT?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -4924,7 +5127,8 @@
               "_key": "sffb1156711a7",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "ln82cfb1f44537"
               ],
               "text": "Ziplock Bags (Various Sizes)"
             },
@@ -4939,7 +5143,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "ln82cfb1f44537",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B0DGN9C8QF?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -4950,7 +5160,8 @@
               "_key": "s8f4fdbf60e85",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "lnf348aa3ae1a0"
               ],
               "text": "Laundry Bag or Garment Pouch"
             },
@@ -4965,7 +5176,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "lnf348aa3ae1a0",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B07CVS6LVP?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -4976,7 +5193,8 @@
               "_key": "sc54b0ad585a8",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "ln1896fd2a6823"
               ],
               "text": "Luggage Scale"
             },
@@ -4991,7 +5209,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "ln1896fd2a6823",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B01CNGXR6C?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -5002,7 +5226,8 @@
               "_key": "sfde4550503bd",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "lndcb661554998"
               ],
               "text": "TSA-Approved Toiletry Bag"
             },
@@ -5017,7 +5242,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "lndcb661554998",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B0BFR2C7Y1?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -5028,7 +5259,8 @@
               "_key": "sa8d7965ea597",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "ln628388d7d7f4"
               ],
               "text": "Reusable Snack Bags"
             },
@@ -5043,7 +5275,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "ln628388d7d7f4",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B0CZ4N56D1?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -5086,7 +5324,8 @@
               "_key": "sbc9686f4ad9e",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "ln49cef95c7aa1"
               ],
               "text": "Granola Bars / Protein Bars"
             },
@@ -5101,7 +5340,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "ln49cef95c7aa1",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B08NGF28ZL?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -5112,7 +5357,8 @@
               "_key": "s0e2ebb9cb1ea",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "ln70a4f13f2edd"
               ],
               "text": "Trail Mix / Nut Packs"
             },
@@ -5127,7 +5373,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "ln70a4f13f2edd",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B00D8VGDA4?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -5164,7 +5416,8 @@
               "_key": "sfd5fb7791f2f",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "ln8688823817a9"
               ],
               "text": "Individual Nut Butter Packets"
             },
@@ -5179,7 +5432,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "ln8688823817a9",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B00E1XPY3A?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -5190,7 +5449,8 @@
               "_key": "sc9e44142d766",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "ln8d2a179b21cc"
               ],
               "text": "Crackers or Rice Cakes"
             },
@@ -5205,7 +5465,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "ln8d2a179b21cc",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B0BQTL31PR?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -5216,7 +5482,8 @@
               "_key": "sfb21dc0a355f",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "ln87b3a5ba2f08"
               ],
               "text": "Dried Fruit or Fruit Leathers"
             },
@@ -5231,7 +5498,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "ln87b3a5ba2f08",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B08JG2W24S?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -5242,7 +5515,8 @@
               "_key": "sfa000f803baa",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "lne4357d2a05bd"
               ],
               "text": "Dark Chocolate or Candy"
             },
@@ -5257,7 +5531,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "lne4357d2a05bd",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B07BMJVQSQ?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -5268,7 +5548,8 @@
               "_key": "sc89a2f3146b8",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "ln967885b0cf21"
               ],
               "text": "Gum"
             },
@@ -5283,7 +5564,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "ln967885b0cf21",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B001NI0MQ0?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -5294,7 +5581,8 @@
               "_key": "s9a5dfef884b7",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "ln8cfbb1451e37"
               ],
               "text": "Small Soft-Sided Cooler"
             },
@@ -5309,7 +5597,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "ln8cfbb1451e37",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B0BLM3MK31?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -5456,7 +5750,8 @@
               "_key": "s9aef232d36d7",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "ln2a6ba31c51d7"
               ],
               "text": "Car Keys on a Carabiner Clip"
             },
@@ -5471,7 +5766,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "ln2a6ba31c51d7",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B001E8XJ66?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -5567,7 +5868,7 @@
               "_type": "span",
               "marks": [
                 "strong",
-                "ln3aa14da07239"
+                "lne2e68d4b3a3c"
               ],
               "text": "Stroller Fan with Clip"
             },
@@ -5584,7 +5885,7 @@
           "listItem": "number",
           "markDefs": [
             {
-              "_key": "ln3aa14da07239",
+              "_key": "lne2e68d4b3a3c",
               "_type": "link",
               "href": "https://www.amazon.com/dp/B085L71L9R?tag=planyourpar0a-20"
             }
@@ -5599,7 +5900,8 @@
               "_key": "s0895ebb84fa5",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "lnef149172cc9f"
               ],
               "text": "Stroller Blanket"
             },
@@ -5614,7 +5916,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "lnef149172cc9f",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B08L6XBG9R?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -5626,7 +5934,7 @@
               "_type": "span",
               "marks": [
                 "strong",
-                "lndf80c74eab91"
+                "ln414ee967dafe"
               ],
               "text": "Autograph Book and Pen"
             },
@@ -5643,7 +5951,7 @@
           "listItem": "number",
           "markDefs": [
             {
-              "_key": "lndf80c74eab91",
+              "_key": "ln414ee967dafe",
               "_type": "link",
               "href": "https://www.amazon.com/dp/B0FZYMW236?tag=planyourpar0a-20"
             }
@@ -5658,7 +5966,8 @@
               "_key": "sf712528e955f",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "ln4c259e7c80dc"
               ],
               "text": "Diaper Cream and Wet Wipes"
             },
@@ -5673,7 +5982,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "ln4c259e7c80dc",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B005FNR9ZG?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -5710,7 +6025,8 @@
               "_key": "s4d88acf206a0",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "lncaafe74137ee"
               ],
               "text": "Portable White Noise Machine or App"
             },
@@ -5725,7 +6041,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "lncaafe74137ee",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B07PNR99L3?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -5736,7 +6058,8 @@
               "_key": "saec58b99de1d",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "ln953b7e6e8fc2"
               ],
               "text": "Snack Containers with Lids"
             },
@@ -5751,7 +6074,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "ln953b7e6e8fc2",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B004S129AQ?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -5762,7 +6091,8 @@
               "_key": "sa06ea38accec",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "ln30454480c9ce"
               ],
               "text": "Sunscreen Wipes for Kids"
             },
@@ -5777,7 +6107,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "ln30454480c9ce",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B003SPMZFW?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -5788,7 +6124,8 @@
               "_key": "s91973522cf56",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "ln31b75a260771"
               ],
               "text": "Diapers and Pull-Ups (as needed)"
             },
@@ -5803,7 +6140,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "ln31b75a260771",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B07FDNPK7K?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -5814,7 +6157,8 @@
               "_key": "sebb7e8e1d941",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "ln00153c8eab61"
               ],
               "text": "Bibs and Burp Cloths"
             },
@@ -5829,7 +6173,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "ln00153c8eab61",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B01NCUNV8Z?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -5871,7 +6221,7 @@
               "_type": "span",
               "marks": [
                 "strong",
-                "lnd5ec0641efd3"
+                "lnae4be8cf0adc"
               ],
               "text": "Autograph Book and Pen"
             },
@@ -5888,7 +6238,7 @@
           "listItem": "number",
           "markDefs": [
             {
-              "_key": "lnd5ec0641efd3",
+              "_key": "lnae4be8cf0adc",
               "_type": "link",
               "href": "https://www.amazon.com/dp/B0FZYMW236?tag=planyourpar0a-20"
             }
@@ -5904,7 +6254,7 @@
               "_type": "span",
               "marks": [
                 "strong",
-                "ln01dd029e09a5"
+                "lnce5f61c858cf"
               ],
               "text": "Disposable Rain Ponchos"
             },
@@ -5921,7 +6271,7 @@
           "listItem": "number",
           "markDefs": [
             {
-              "_key": "ln01dd029e09a5",
+              "_key": "lnce5f61c858cf",
               "_type": "link",
               "href": "https://www.amazon.com/dp/B0CP74JJ3Z?tag=planyourpar0a-20"
             }
@@ -5936,7 +6286,8 @@
               "_key": "sfd78fe915569",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "ln2660b56b928e"
               ],
               "text": "Small Cash Pouch or Wallet"
             },
@@ -5951,7 +6302,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "ln2660b56b928e",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B0C3B1YFMR?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -5988,7 +6345,8 @@
               "_key": "sc2de0575b3b1",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "ln20cf186a309b"
               ],
               "text": "Charged Tablet or Handheld Game"
             },
@@ -6003,7 +6361,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "ln20cf186a309b",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B0FLB3D1M9?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -6015,9 +6379,9 @@
               "_type": "span",
               "marks": [
                 "strong",
-                "lnd8b314b61bf2"
+                "ln15720e1f87b4"
               ],
-              "text": "Reusable Water Bottle with Carrying Strap"
+              "text": "Insulated Kids Water Bottle (14 oz)"
             },
             {
               "_key": "sc5d288f8a89d",
@@ -6032,9 +6396,9 @@
           "listItem": "number",
           "markDefs": [
             {
-              "_key": "lnd8b314b61bf2",
+              "_key": "ln15720e1f87b4",
               "_type": "link",
-              "href": "https://www.amazon.com/dp/B0BG6NRL86?tag=planyourpar0a-20"
+              "href": "https://www.amazon.com/dp/B0B5YHCPJ6?tag=planyourpar0a-20"
             }
           ],
           "style": "normal"
@@ -6580,8 +6944,11 @@
       ],
       "categories": [
         {
-          "slug": null,
-          "title": null
+          "slug": {
+            "_type": "slug",
+            "current": "disney-world"
+          },
+          "title": "Disney World"
         }
       ],
       "excerpt": "Complete Disney World packing list for families with kids in 2026. 65+ verified essentials including what to pack for babies, toddlers, and school-age kids. Updated for Lightning Lane, the Disney app, and Florida weather. Free checklist inside.",
@@ -6617,7 +6984,7 @@
     },
     "disney-world-packing-list-kids": {
       "_id": "drafts.disney-world-packing-list-kids",
-      "_updatedAt": "2026-11-30T23:35:03Z",
+      "_updatedAt": "2026-12-02T16:23:11Z",
       "author": null,
       "body": [
         {
@@ -6737,7 +7104,7 @@
               "_type": "span",
               "marks": [
                 "strong",
-                "lnf5747d939644"
+                "ln2ad95bdc934f"
               ],
               "text": "Sunscreen Lotion (SPF 50+)"
             },
@@ -6754,7 +7121,7 @@
           "listItem": "number",
           "markDefs": [
             {
-              "_key": "lnf5747d939644",
+              "_key": "ln2ad95bdc934f",
               "_type": "link",
               "href": "https://www.amazon.com/dp/B004CDQ73K?tag=planyourpar0a-20"
             }
@@ -6770,7 +7137,7 @@
               "_type": "span",
               "marks": [
                 "strong",
-                "lna6825d8c777e"
+                "ln735a633d1cb6"
               ],
               "text": "Insulated Water Bottle (32 oz)"
             },
@@ -6787,7 +7154,7 @@
           "listItem": "number",
           "markDefs": [
             {
-              "_key": "lna6825d8c777e",
+              "_key": "ln735a633d1cb6",
               "_type": "link",
               "href": "https://www.amazon.com/dp/B0BG6NRL86?tag=planyourpar0a-20"
             }
@@ -6802,7 +7169,8 @@
               "_key": "2b24c8b1ea56",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "ln5c0aac9f52bc"
               ],
               "text": "Comfortable Walking Shoes"
             },
@@ -6817,7 +7185,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "ln5c0aac9f52bc",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B000P6GQ2C?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -6829,7 +7203,7 @@
               "_type": "span",
               "marks": [
                 "strong",
-                "ln3a2799c3758a"
+                "ln0ed65743fa04"
               ],
               "text": "Portable Phone Charger (20,000mAh+)"
             },
@@ -6846,7 +7220,7 @@
           "listItem": "number",
           "markDefs": [
             {
-              "_key": "ln3a2799c3758a",
+              "_key": "ln0ed65743fa04",
               "_type": "link",
               "href": "https://www.amazon.com/dp/B0DT12DNVF?tag=planyourpar0a-20"
             }
@@ -6862,7 +7236,7 @@
               "_type": "span",
               "marks": [
                 "strong",
-                "ln1e598e01a17a"
+                "lncbb72e2211a4"
               ],
               "text": "Cooling Towel or Evaporative Wristband"
             },
@@ -6879,7 +7253,7 @@
           "listItem": "number",
           "markDefs": [
             {
-              "_key": "ln1e598e01a17a",
+              "_key": "lncbb72e2211a4",
               "_type": "link",
               "href": "https://www.amazon.com/dp/B08L5LXKGW?tag=planyourpar0a-20"
             }
@@ -6895,7 +7269,7 @@
               "_type": "span",
               "marks": [
                 "strong",
-                "lnd7a7eb351c51"
+                "ln149f234f45d7"
               ],
               "text": "Rain Poncho (Per Person)"
             },
@@ -6912,7 +7286,7 @@
           "listItem": "number",
           "markDefs": [
             {
-              "_key": "lnd7a7eb351c51",
+              "_key": "ln149f234f45d7",
               "_type": "link",
               "href": "https://www.amazon.com/dp/B0CP74JJ3Z?tag=planyourpar0a-20"
             }
@@ -6927,7 +7301,8 @@
               "_key": "0e3e416d17f5",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "lnc7792dd51181"
               ],
               "text": "Small Backpack or Diaper Bag"
             },
@@ -6942,7 +7317,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "lnc7792dd51181",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B0GVYGPSN7?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -6953,7 +7334,8 @@
               "_key": "35c9c8bc3a50",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "ln81d392c9c5e3"
               ],
               "text": "Two Snacks per Child per Park Day"
             },
@@ -6968,7 +7350,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "ln81d392c9c5e3",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B085WTJFFD?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -7006,7 +7394,7 @@
               "_type": "span",
               "marks": [
                 "strong",
-                "lnfdd62649f5c0"
+                "lna7fa4c82e590"
               ],
               "text": "Waterproof Phone Pouch or Dry Bag"
             },
@@ -7023,7 +7411,7 @@
           "listItem": "number",
           "markDefs": [
             {
-              "_key": "lnfdd62649f5c0",
+              "_key": "lna7fa4c82e590",
               "_type": "link",
               "href": "https://www.amazon.com/dp/B0BTHVCV49?tag=planyourpar0a-20"
             }
@@ -7038,7 +7426,8 @@
               "_key": "60d248474cc8",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "ln328924c4f89c"
               ],
               "text": "Mini First-Aid Kit"
             },
@@ -7053,7 +7442,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "ln328924c4f89c",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B01MRBI63M?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -7065,7 +7460,7 @@
               "_type": "span",
               "marks": [
                 "strong",
-                "ln7f8d7dc519b9"
+                "ln50f3aadc4a25"
               ],
               "text": "Character Autograph Book or Laminated Card"
             },
@@ -7082,7 +7477,7 @@
           "listItem": "number",
           "markDefs": [
             {
-              "_key": "ln7f8d7dc519b9",
+              "_key": "ln50f3aadc4a25",
               "_type": "link",
               "href": "https://www.amazon.com/dp/B0FZYMW236?tag=planyourpar0a-20"
             }
@@ -7124,7 +7519,7 @@
               "_type": "span",
               "marks": [
                 "strong",
-                "lnbe94cb808f4a"
+                "ln2b7ce1f26ee4"
               ],
               "text": "Packing Cubes or Compression Sacks"
             },
@@ -7141,7 +7536,7 @@
           "listItem": "number",
           "markDefs": [
             {
-              "_key": "lnbe94cb808f4a",
+              "_key": "ln2b7ce1f26ee4",
               "_type": "link",
               "href": "https://www.amazon.com/dp/B08Z7SLGMF?tag=planyourpar0a-20"
             }
@@ -7157,7 +7552,7 @@
               "_type": "span",
               "marks": [
                 "strong",
-                "lnf93f8da40ef5"
+                "lne2e34076ca10"
               ],
               "text": "Stroller Fan with Clip"
             },
@@ -7174,7 +7569,7 @@
           "listItem": "number",
           "markDefs": [
             {
-              "_key": "lnf93f8da40ef5",
+              "_key": "lne2e34076ca10",
               "_type": "link",
               "href": "https://www.amazon.com/dp/B085L71L9R?tag=planyourpar0a-20"
             }
@@ -7222,7 +7617,7 @@
               "_type": "span",
               "marks": [
                 "strong",
-                "ln0c013b3595ab"
+                "lnbacd9eec8305"
               ],
               "text": "Stroller (Rent or Bring)"
             },
@@ -7239,7 +7634,7 @@
           "listItem": "number",
           "markDefs": [
             {
-              "_key": "ln0c013b3595ab",
+              "_key": "lnbacd9eec8305",
               "_type": "link",
               "href": "https://www.amazon.com/dp/B00O20OCVC?tag=planyourpar0a-20"
             }
@@ -7254,7 +7649,8 @@
               "_key": "d1dc6b9895d6",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "lnf1ea14a20839"
               ],
               "text": "Diapers, Wipes, and Changing Supplies"
             },
@@ -7269,7 +7665,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "lnf1ea14a20839",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B076ZWXX7C?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -7281,7 +7683,7 @@
               "_type": "span",
               "marks": [
                 "strong",
-                "ln2c0d64ce9305"
+                "ln7f6ce0cd1eb8"
               ],
               "text": "Full-Coverage Rain Poncho"
             },
@@ -7298,7 +7700,7 @@
           "listItem": "number",
           "markDefs": [
             {
-              "_key": "ln2c0d64ce9305",
+              "_key": "ln7f6ce0cd1eb8",
               "_type": "link",
               "href": "https://www.amazon.com/dp/B0CP74JJ3Z?tag=planyourpar0a-20"
             }
@@ -7339,7 +7741,8 @@
               "_key": "2dba4a912a41",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "ln9e62bff7ae77"
               ],
               "text": "Favorite Comfort Snacks on Standby"
             },
@@ -7354,7 +7757,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "ln9e62bff7ae77",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B085WTJFFD?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -7397,7 +7806,8 @@
               "_key": "2f98628e00d1",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "lnfff3cf3176dc"
               ],
               "text": "Their Own Small Backpack"
             },
@@ -7412,7 +7822,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "lnfff3cf3176dc",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B08FFNRVRH?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -7423,7 +7839,8 @@
               "_key": "ff1b0c7c5a47",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "lnbdb41d92ce18"
               ],
               "text": "Motion Sickness Prevention"
             },
@@ -7438,7 +7855,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "lnbdb41d92ce18",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B07GP7DCY3?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -7449,7 +7872,8 @@
               "_key": "fefca6d9c452",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "lnd7f5f14dfd38"
               ],
               "text": "Emergency Contact Lanyard or Card"
             },
@@ -7464,7 +7888,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "lnd7f5f14dfd38",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B074TSGTY2?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -7501,7 +7931,8 @@
               "_key": "028ffded39cd",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "ln74e489151d4f"
               ],
               "text": "Spending Money in a Lanyard Pouch"
             },
@@ -7516,7 +7947,13 @@
           ],
           "level": 1,
           "listItem": "number",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "ln74e489151d4f",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B074TSGTY2?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -7582,7 +8019,7 @@
               "_type": "span",
               "marks": [
                 "strong",
-                "lnedc5ec817de2"
+                "lnf98996c85d6c"
               ],
               "text": "Ship Packing Cubes to Your Hotel"
             },
@@ -7599,7 +8036,7 @@
           "listItem": "bullet",
           "markDefs": [
             {
-              "_key": "lnedc5ec817de2",
+              "_key": "lnf98996c85d6c",
               "_type": "link",
               "href": "https://www.amazon.com/dp/B08Z7SLGMF?tag=planyourpar0a-20"
             }
@@ -7615,7 +8052,7 @@
               "_type": "span",
               "marks": [
                 "strong",
-                "lna02401d6e18b"
+                "lnd69002e0098e"
               ],
               "text": "Pack Cubes by Family Member"
             },
@@ -7632,7 +8069,7 @@
           "listItem": "bullet",
           "markDefs": [
             {
-              "_key": "lna02401d6e18b",
+              "_key": "lnd69002e0098e",
               "_type": "link",
               "href": "https://www.amazon.com/dp/B08Z7SLGMF?tag=planyourpar0a-20"
             }
@@ -7647,7 +8084,8 @@
               "_key": "a542fd0d0985",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "ln57ee8bac715c"
               ],
               "text": "Pre-Pack One Park Bag"
             },
@@ -7662,7 +8100,13 @@
           ],
           "level": 1,
           "listItem": "bullet",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "ln57ee8bac715c",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B0CN1J2XBT?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -7674,7 +8118,7 @@
               "_type": "span",
               "marks": [
                 "strong",
-                "lnf0c3a2d30b38"
+                "ln355c7c9245a2"
               ],
               "text": "Freeze Water Bottles for Travel"
             },
@@ -7691,7 +8135,7 @@
           "listItem": "bullet",
           "markDefs": [
             {
-              "_key": "lnf0c3a2d30b38",
+              "_key": "ln355c7c9245a2",
               "_type": "link",
               "href": "https://www.amazon.com/dp/B0BG6NRL86?tag=planyourpar0a-20"
             }
@@ -7706,7 +8150,8 @@
               "_key": "9b89b68da231",
               "_type": "span",
               "marks": [
-                "strong"
+                "strong",
+                "lna5aa04624a0e"
               ],
               "text": "Use a Lanyard for Tickets"
             },
@@ -7721,7 +8166,13 @@
           ],
           "level": 1,
           "listItem": "bullet",
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "lna5aa04624a0e",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B074TSGTY2?tag=planyourpar0a-20"
+            }
+          ],
           "style": "normal"
         },
         {
@@ -8197,8 +8648,11 @@
       ],
       "categories": [
         {
-          "slug": null,
-          "title": null
+          "slug": {
+            "_type": "slug",
+            "current": "disney-world"
+          },
+          "title": "Disney World"
         }
       ],
       "excerpt": "Pack only what kids ages 2–8 actually need at Disney: 25 essentials, what to skip, stroller-day musts, and heat-proof gear parents rebuy.",
