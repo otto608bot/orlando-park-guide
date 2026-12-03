@@ -5,6 +5,8 @@ import type { Ride } from '@/lib/sanity-types';
 import { isCalmExperience, splitByHeight } from '@/lib/ride-filter';
 import { useFilters } from '@/context/FiltersContext';
 import RideModal from './RideModal';
+import RidePhoto from './RidePhoto';
+import { getParkSlug } from '@/lib/ride-images';
 
 interface ParkRidesGridProps {
   rides: Ride[];
@@ -41,27 +43,6 @@ function isWheelchairAccessible(ride: Ride): boolean {
   );
 }
 
-
-function getRideImageSrc(ride: Ride): string | null {
-  if (ride.image?.asset?.url) return ride.image.asset.url;
-  if (ride.slug?.current) return `/images/rides/${ride.slug.current}.jpg`;
-  return null;
-}
-
-function getParkSlug(park: string): string {
-  const map: Record<string, string> = {
-    'Magic Kingdom': 'magic-kingdom',
-    'EPCOT': 'epcot',
-    'Hollywood Studios': 'hollywood-studios',
-    'Animal Kingdom': 'animal-kingdom',
-    'Universal Studios Florida': 'universal-studios-florida',
-    'Islands of Adventure': 'islands-of-adventure',
-    'Epic Universe': 'epic-universe',
-    'SeaWorld Orlando': 'seaworld-orlando',
-    'LEGOLAND Florida': 'legoland-florida',
-  };
-  return map[park] || '';
-}
 
 type SortF = 'name' | 'thrillLevel' | 'heightRequirement' | 'rideType';
 type SortD = 'asc' | 'desc';
@@ -114,8 +95,7 @@ export default function ParkRidesGrid({ rides, parkName }: ParkRidesGridProps) {
   const hasFilters = filters.height > 0 || filters.pregnancySafe || filters.wheelchairAccessible || filters.calmExperience;
 
   const renderCard = (ride: Ride, tooShort: boolean) => {
-    const imageSrc = getRideImageSrc(ride);
-    const parkSlug = getParkSlug(ride.park);
+      const parkSlug = getParkSlug(ride.park);
     const thrill = thrillClass(ride.thrillLevel);
     const thrillLbl = thrillLabel(ride.thrillLevel);
     const pregnancyOk = isPregnancySafe(ride);
@@ -133,13 +113,7 @@ export default function ParkRidesGrid({ rides, parkName }: ParkRidesGridProps) {
         style={{ cursor: 'pointer' }}
       >
         <div className="ride-card-image">
-          {imageSrc ? (
-            <img src={imageSrc} alt={ride.name} />
-          ) : (
-            <div className={`ride-image-placeholder img-placeholder--${parkSlug}`}>
-              <span>🎢</span>
-            </div>
-          )}
+          <RidePhoto ride={ride} />
           {ride.isClosed && (
             <div className="closed-overlay">
               <span>CLOSED</span>

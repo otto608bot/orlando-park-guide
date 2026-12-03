@@ -3,35 +3,12 @@
 import { useEffect } from 'react';
 import type { Ride } from '@/lib/sanity-types';
 import { AFFILIATE_LINKS } from '@/config/affiliate-links';
+import { getParkSlug } from '@/lib/ride-images';
+import RidePhoto from './RidePhoto';
 
 interface RideModalProps {
   ride: Ride | null;
   onClose: () => void;
-}
-
-function getRideImageSrc(ride: Ride): string | null {
-  if (ride.image?.asset?.url) {
-    return ride.image.asset.url;
-  }
-  if (ride.slug?.current) {
-    return `/images/rides/${ride.slug.current}.jpg`;
-  }
-  return null;
-}
-
-function getParkSlug(park: string): string {
-  const map: Record<string, string> = {
-    'Magic Kingdom': 'magic-kingdom',
-    'EPCOT': 'epcot',
-    'Hollywood Studios': 'hollywood-studios',
-    'Animal Kingdom': 'animal-kingdom',
-    'Universal Studios Florida': 'universal-studios-florida',
-    'Islands of Adventure': 'islands-of-adventure',
-    'Epic Universe': 'epic-universe',
-    'SeaWorld Orlando': 'seaworld-orlando',
-    'LEGOLAND Florida': 'legoland-florida',
-  };
-  return map[park] || '';
 }
 
 function thrillLabel(level?: number): string {
@@ -71,7 +48,6 @@ export default function RideModal({ ride, onClose }: RideModalProps) {
 
   if (!ride) return null;
 
-  const imageSrc = getRideImageSrc(ride);
   const parkSlug = getParkSlug(ride.park);
   const thrill = thrillClass(ride.thrillLevel);
   const thrillLbl = thrillLabel(ride.thrillLevel);
@@ -112,13 +88,10 @@ export default function RideModal({ ride, onClose }: RideModalProps) {
 
         {/* Hero Image */}
         <div className="ride-modal-hero">
-          {imageSrc ? (
-            <img src={imageSrc} alt={ride.name} />
-          ) : (
-            <div className="ride-modal-hero-placeholder" style={{ background: `${parkColor}22` }}>
-              <span style={{ fontSize: '4rem' }}>🎢</span>
-            </div>
-          )}
+          <RidePhoto
+            ride={ride}
+            placeholderClassName="ride-modal-hero-placeholder"
+          />
           {ride.isClosed && (
             <div className="ride-modal-closed-overlay">
               <span>CLOSED TEMPORARILY</span>
