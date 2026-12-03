@@ -1,0 +1,438 @@
+PASS link /affiliate-disclosure/ 200
+PASS anchor<=60 "See our affiliate disclosure" 28
+PASS link /rides/ 200
+PASS anchor<=60 "ride finder" 11
+PASS link /rides/for/disney-world-under-40/ 200
+PASS anchor<=60 "Disney World rides under 40 inch" 34
+PASS link /rides/for/universal-orlando-under-40/ 200
+PASS anchor<=60 "Universal rides under 40 inches" 31
+PASS link /parks/ 200
+PASS anchor<=60 "park chooser" 12
+PASS link /blog/universal-orlando-parks-with-kids/ 200
+PASS anchor<=60 "Universal Orlando parks with kid" 39
+PASS link /blog/magic-kingdom-with-kids-rides-by-height/ 200
+PASS anchor<=60 "Magic Kingdom with kids guide" 29
+PASS link /rides/for/magic-kingdom-all/ 200
+PASS anchor<=60 "all Magic Kingdom rides" 23
+PASS link /blog/epcot-with-kids-rides-by-height/ 200
+PASS anchor<=60 "EPCOT with kids guide" 21
+PASS link /rides/for/epcot-all/ 200
+PASS anchor<=60 "all EPCOT rides" 15
+PASS link /rides/for/hollywood-studios-all/ 200
+PASS anchor<=60 "all Hollywood Studios rides" 27
+PASS link /blog/animal-kingdom-with-kids-rides-by-height/ 200
+PASS anchor<=60 "Animal Kingdom with kids guide" 30
+PASS link /rides/for/animal-kingdom-all/ 200
+PASS anchor<=60 "all Animal Kingdom rides" 24
+PASS link /rides/for/universal-studios-all/ 200
+PASS anchor<=60 "all Universal Studios Florida ri" 35
+PASS link /rides/for/islands-of-adventure-all/ 200
+PASS anchor<=60 "all Islands of Adventure rides" 30
+PASS link /blog/universal-orlando-height-requirements/ 200
+PASS anchor<=60 "Universal height requirements ch" 35
+PASS link /blog/epic-universe-rides-ranked-guide/ 200
+PASS anchor<=60 "Epic Universe rides ranked for k" 35
+PASS link /rides/for/epic-universe-all/ 200
+PASS anchor<=60 "all Epic Universe rides" 23
+PASS link /blog/legoland-florida-rides-by-height/ 200
+PASS anchor<=60 "LEGOLAND Florida ride heights gu" 35
+PASS link /rides/for/legoland-all/ 200
+PASS anchor<=60 "all LEGOLAND rides" 18
+PASS link /rides/for/seaworld-all/ 200
+PASS anchor<=60 "all SeaWorld rides" 18
+PASS link /blog/disney-world-rides-for-toddlers-and-preschoolers/ 200
+PASS anchor<=60 "toddler and preschooler rides gu" 35
+PASS link /deals/ 200
+PASS anchor<=60 "Orlando deals page" 18
+PASS link https://www.amazon.com/s?k=kids+rain+poncho&tag=planyourpar0a-20 503
+PASS anchor<=60 "kids' rain poncho" 17
+PASS link https://www.amazon.com/s?k=waterproof+phone+pouch&tag=planyourpar0a-20 503
+PASS anchor<=60 "waterproof phone pouch" 22
+PASS link https://www.amazon.com/s?k=portable+phone+charger&tag=planyourpar0a-20 503
+PASS anchor<=60 "portable phone charger" 22
+PASS internal links end with / 
+PASS no empty headings 
+PASS no empty list items 
+PASS no markdown tables (renderer has no table type) 
+PASS no duplicate H2 16
+PASS balanced ** per line 
+PASS title <=70 68
+PASS excerpt <=200 162
+PASS title has primary query words 
+PASS excerpt has query + check date 
+PASS affiliate disclosure is first block + links /affiliate-disclosure/ 
+PASS Amazon links all tag=planyourpar0a-20 3
+PASS old tag planyourpark-20 absent 
+PASS Amazon anchors <=60 + "affiliate links may apply" near gear 
+PASS ride finder linked (/rides/) 
+PASS park chooser linked (/parks/) 
+PASS under-40 landings linked 
+PASS ticket CTA /deals/ 
+PASS unpublished draft not linked 
+PASS no invented family anecdotes []
+PASS no Genie+ naming 
+PASS no prices / no wait-time claims 
+PASS no "Lightning Lane" policy claims 
+PASS word count 1500-3200 2824
+-- pass 2 --
+PASS total 130 matches data 130
+PASS quick answer count Magic Kingdom=23 
+PASS H2 count Magic Kingdom 
+PASS height bullet Magic Kingdom 
+PASS quick answer count EPCOT=11 
+PASS H2 count EPCOT 
+PASS height bullet EPCOT 
+PASS quick answer count Hollywood Studios=9 
+PASS H2 count Hollywood Studios 
+PASS height bullet Hollywood Studios 
+PASS quick answer count Animal Kingdom=6 
+PASS H2 count Animal Kingdom 
+PASS height bullet Animal Kingdom 
+PASS quick answer count Universal Studios Florida=12 
+PASS H2 count Universal Studios Florida 
+PASS height bullet Universal Studios Florida 
+PASS quick answer count Islands of Adventure=18 
+PASS H2 count Islands of Adventure 
+PASS height bullet Islands of Adventure 
+PASS quick answer count Epic Universe=11 
+PASS H2 count Epic Universe 
+PASS height bullet Epic Universe 
+PASS quick answer count LEGOLAND Florida=25 
+PASS H2 count LEGOLAND Florida 
+PASS height bullet LEGOLAND Florida 
+PASS quick answer count SeaWorld Orlando=15 
+PASS H2 count SeaWorld Orlando 
+PASS height bullet SeaWorld Orlando 
+PASS no-minimum count Magic Kingdom=16 in quick answer/section 
+PASS no-minimum count EPCOT=7 in quick answer/section 
+PASS no-minimum count Hollywood Studios=2 in quick answer/section 
+PASS no-minimum count Animal Kingdom=3 in quick answer/section 
+PASS no-minimum count Universal Studios Florida=3 in quick answer/section 
+PASS no-minimum count Islands of Adventure=4 in quick answer/section 
+PASS no-minimum count Epic Universe=2 in quick answer/section 
+PASS no-minimum count LEGOLAND Florida=8 in quick answer/section 
+PASS no-minimum count SeaWorld Orlando=5 in quick answer/section 
+PASS ride named: Astro Orbiter 
+PASS ride named: The Barnstormer 
+PASS ride named: Big Thunder Mountain Railroad 
+PASS ride named: Buzz Lightyear's Space Ranger Spin 
+PASS ride named: Dumbo the Flying Elephant 
+PASS ride named: Haunted Mansion 
+PASS ride named: "it's a small world" 
+PASS ride named: Jungle Cruise 
+PASS ride named: Mad Tea Party 
+PASS ride named: The Magic Carpets of Aladdin 
+PASS ride named: Main Street Vehicles 
+PASS ride named: The Many Adventures of Winnie the Pooh 
+PASS ride named: Peter Pan's Flight 
+PASS ride named: Pirates of the Caribbean 
+PASS ride named: Prince Charming Regal Carrousel 
+PASS ride named: Seven Dwarfs Mine Train 
+PASS ride named: Space Mountain 
+PASS ride named: Tiana's Bayou Adventure 
+PASS ride named: Tomorrowland Speedway 
+PASS ride named: Tomorrowland Transit Authority PeopleMov 
+PASS ride named: TRON Lightcycle / Run 
+PASS ride named: Under the Sea ~ Journey of The Little Me 
+PASS ride named: Walt Disney World Railroad 
+PASS ride named: Frozen Ever After 
+PASS ride named: Gran Fiesta Tour Starring The Three Caba 
+PASS ride named: Guardians of the Galaxy: Cosmic Rewind 
+PASS ride named: Journey Into Imagination With Figment 
+PASS ride named: Living with the Land 
+PASS ride named: Mission: SPACE 
+PASS ride named: Remy's Ratatouille Adventure 
+PASS ride named: The Seas with Nemo & Friends 
+PASS ride named: Soarin' 
+PASS ride named: Spaceship Earth 
+PASS ride named: Test Track 
+PASS ride named: Alien Swirling Saucers 
+PASS ride named: Mickey & Minnie's Runaway Railway 
+PASS ride named: Millennium Falcon: Smugglers Run 
+PASS ride named: Rock 'n' Roller Coaster Starring The Mup 
+PASS ride named: Slinky Dog Dash 
+PASS ride named: Star Tours – The Adventures Continue 
+PASS ride named: Star Wars: Rise of the Resistance 
+PASS ride named: The Twilight Zone Tower of Terror 
+PASS ride named: Toy Story Mania! 
+PASS ride named: Avatar Flight of Passage 
+PASS ride named: Expedition Everest 
+PASS ride named: Kali River Rapids 
+PASS ride named: Kilimanjaro Safaris 
+PASS ride named: Na'vi River Journey 
+PASS ride named: Wildlife Express Train 
+PASS ride named: Despicable Me Minion Mayhem 
+PASS ride named: E.T. Adventure 
+PASS ride named: Harry Potter and the Escape from Gringot 
+PASS ride named: Hogwarts Express – King's Cross Station 
+PASS ride named: Illumination's Villain-Con Minion Blast 
+PASS ride named: Kang & Kodos' Twirl 'n' Hurl 
+PASS ride named: MEN IN BLACK Alien Attack 
+PASS ride named: Race Through New York Starring Jimmy Fal 
+PASS ride named: Revenge of the Mummy 
+PASS ride named: The Simpsons Ride 
+PASS ride named: TRANSFORMERS: The Ride-3D 
+PASS ride named: Trolls Trollercoaster 
+PASS ride named: The Amazing Adventures of Spider-Man 
+PASS ride named: Caro-Seuss-el 
+PASS ride named: The Cat in The Hat 
+PASS ride named: Doctor Doom's Fearfall 
+PASS ride named: Dudley Do-Right's Ripsaw Falls 
+PASS ride named: Flight of the Hippogriff 
+PASS ride named: Hagrid's Magical Creatures Motorbike Adv 
+PASS ride named: Harry Potter and the Forbidden Journey 
+PASS ride named: Hogwarts Express – Hogsmeade Station 
+PASS ride named: Jurassic Park River Adventure 
+PASS ride named: Jurassic World VelociCoaster 
+PASS ride named: One Fish, Two Fish, Red Fish, Blue Fish 
+PASS ride named: Popeye & Bluto's Bilge-Rat Barges 
+PASS ride named: Pteranodon Flyers 
+PASS ride named: Skull Island: Reign of Kong 
+PASS ride named: Storm Force Accelatron 
+PASS ride named: The High in the Sky Seuss Trolley Train  
+PASS ride named: The Incredible Hulk Coaster 
+PASS ride named: Constellation Carousel 
+PASS ride named: Curse of the Werewolf 
+PASS ride named: Dragon Racer's Rally 
+PASS ride named: Fyre Drill 
+PASS ride named: Harry Potter and the Battle at the Minis 
+PASS ride named: Hiccup's Wing Gliders 
+PASS ride named: Mario Kart: Bowser's Challenge 
+PASS ride named: Mine-Cart Madness 
+PASS ride named: Monsters Unchained: The Frankenstein Exp 
+PASS ride named: Stardust Racers 
+PASS ride named: Yoshi's Adventure 
+PASS ride named: AQUAZONE Wave Racers 
+PASS ride named: Battle of Bricksburg 
+PASS ride named: Beetle Bounce 
+PASS ride named: Coast Guard Academy 
+PASS ride named: Coastersaurus 
+PASS ride named: Driving School 
+PASS ride named: DUPLO Tractor 
+PASS ride named: DUPLO Train 
+PASS ride named: Galacticoaster 
+PASS ride named: Jr. Driving School 
+PASS ride named: Kid Power Towers 
+PASS ride named: LEGO NINJAGO The Ride 
+PASS ride named: Lost Kingdom Adventure 
+PASS ride named: Merlin's Challenge 
+PASS ride named: Mia's Riding Adventure 
+PASS ride named: Pirate River Quest 
+PASS ride named: Rescue Academy 
+PASS ride named: Royal Joust 
+PASS ride named: Safari Trek 
+PASS ride named: Technicycle 
+PASS ride named: The Dragon 
+PASS ride named: The Grand Carousel 
+PASS ride named: The Great LEGO Race 
+PASS ride named: THE LEGO MOVIE Masters of Flight 
+PASS ride named: Unikitty's Disco Drop 
+PASS ride named: Abby's Flower Tower 
+PASS ride named: Cookie Drop! 
+PASS ride named: Elmo's Choo Choo Train 
+PASS ride named: Expedition Odyssey: Fire & Ice 
+PASS ride named: Ice Breaker 
+PASS ride named: Infinity Falls 
+PASS ride named: Journey to Atlantis 
+PASS ride named: Kraken 
+PASS ride named: Mako 
+PASS ride named: Manta 
+PASS ride named: Penguin Trek 
+PASS ride named: Pipeline: The Surf Coaster 
+PASS ride named: Slimey's Slider 
+PASS ride named: Sunny Day Carousel 
+PASS ride named: Super Grover's Box Car Derby 
+PASS height source Astro Orbiter=0 [wdw_magic-kingdom__astro-orbiter] 
+PASS height source The Barnstormer=35 [wdw_magic-kingdom__barnstormer] 
+PASS height source Big Thunder Mountain Railroad=38 [wdw_magic-kingdom__big-thunder-mountain-railroad] 
+PASS height source Buzz Lightyear's Space Ranger Spin=0 [wdw_magic-kingdom__buzz-lightyear-space-ranger-spin] 
+PASS height source Dumbo the Flying Elephant=0 [wdw_magic-kingdom__dumbo-the-flying-elephant] 
+PASS height source Haunted Mansion=0 [wdw_magic-kingdom__haunted-mansion] 
+PASS height source "it's a small world"=0 [wdw_magic-kingdom__its-a-small-world] 
+PASS height source Jungle Cruise (Jingle Cruise for t=0 [wdw_magic-kingdom__jingle-cruise] 
+PASS height source Mad Tea Party=0 [wdw_magic-kingdom__mad-tea-party] 
+PASS height source The Magic Carpets of Aladdin=0 [wdw_magic-kingdom__magic-carpets-of-aladdin] 
+PASS height source Main Street Vehicles=0 [wdw_magic-kingdom__main-street-vehicles] 
+PASS height source The Many Adventures of Winnie the =0 [wdw_magic-kingdom__many-adventures-of-winnie-the-pooh] 
+PASS height source Peter Pan's Flight=0 [wdw_magic-kingdom__peter-pan-flight] 
+PASS height source Pirates of the Caribbean=0 [wdw_magic-kingdom__pirates-of-the-caribbean] 
+PASS height source Prince Charming Regal Carrousel=0 [wdw_magic-kingdom__prince-charming-regal-carrousel] 
+PASS height source Seven Dwarfs Mine Train=38 [wdw_magic-kingdom__seven-dwarfs-mine-train] 
+PASS height source Space Mountain=44 [wdw_magic-kingdom__space-mountain] 
+PASS height source Tiana's Bayou Adventure=40 [wdw_magic-kingdom__tianas-bayou-adventure] 
+PASS height source Tomorrowland Speedway=32 [wdw_magic-kingdom__tomorrowland-speedway] 
+PASS height source Tomorrowland Transit Authority Peo=0 [wdw_magic-kingdom__tomorrowland-transit-authority-peoplemover] 
+PASS height source TRON Lightcycle / Run=48 [wdw_magic-kingdom__tron-lightcycle-run] 
+PASS height source Under the Sea ~ Journey of The Lit=0 [wdw_magic-kingdom__under-the-sea-journey-of-the-little-mermaid] 
+PASS height source Walt Disney World Railroad=0 [wdw_magic-kingdom__walt-disney-world-railroad] 
+PASS height source Frozen Ever After=0 [wdw_epcot__frozen-ever-after] 
+PASS height source Gran Fiesta Tour Starring The Thre=0 [wdw_epcot__gran-fiesta-tour-starring-three-caballeros] 
+PASS height source Guardians of the Galaxy: Cosmic Re=42 [wdw_epcot__guardians-of-the-galaxy-cosmic-rewind] 
+PASS height source Journey Into Imagination With Figm=0 [wdw_epcot__journey-into-imagination-with-figment] 
+PASS height source Living with the Land (Glimmering G=0 [wdw_epcot__glimmering-greenhouses] 
+PASS height source Mission: SPACE (Green 40", Orange =40 [wdw_epcot__mission-space] 
+PASS height source Remy's Ratatouille Adventure=0 [wdw_epcot__remys-ratatouille-adventure] 
+PASS height source The Seas with Nemo & Friends=0 [wdw_epcot__seas-with-nemo-and-friends] 
+PASS height source Soarin' (Across America and Around=40 [wdw_epcot__soarin-across-america] 
+PASS height source Spaceship Earth=0 [wdw_epcot__spaceship-earth] 
+PASS height source Test Track=40 [wdw_epcot__test-track] 
+PASS height source Alien Swirling Saucers=32 [wdw_hollywood-studios__alien-swirling-saucers] 
+PASS height source Mickey & Minnie's Runaway Railway=0 [wdw_hollywood-studios__mickey-minnies-runaway-railway] 
+PASS height source Millennium Falcon: Smugglers Run=38 [wdw_hollywood-studios__millennium-falcon-smugglers-run] 
+PASS height source Rock 'n' Roller Coaster Starring T=48 [wdw_hollywood-studios__rock-and-roller-coaster-starring-muppets] 
+PASS height source Slinky Dog Dash=38 [wdw_hollywood-studios__slinky-dog-dash] 
+PASS height source Star Tours – The Adventures Contin=40 [wdw_hollywood-studios__star-tours] 
+PASS height source Star Wars: Rise of the Resistance=40 [wdw_hollywood-studios__star-wars-rise-of-the-resistance] 
+PASS height source The Twilight Zone Tower of Terror=40 [wdw_hollywood-studios__twilight-zone-tower-of-terror] 
+PASS height source Toy Story Mania!=0 [wdw_hollywood-studios__toy-story-mania] 
+PASS height source Avatar Flight of Passage=44 [wdw_animal-kingdom__avatar-flight-of-passage] 
+PASS height source Expedition Everest=44 [wdw_animal-kingdom__expedition-everest] 
+PASS height source Kali River Rapids=38 [wdw_animal-kingdom__kali-river-rapids] 
+PASS height source Kilimanjaro Safaris=0 [wdw_animal-kingdom__kilimanjaro-safaris] 
+PASS height source Na'vi River Journey=0 [wdw_animal-kingdom__navi-river-journey] 
+PASS height source Wildlife Express Train=0 [wdw_animal-kingdom__wildlife-express-train] 
+PASS height/status source Despicable Me Minion Mayhem=40 [uo-heights] 
+PASS height/status source E.T. Adventure=34 [uo-heights] 
+PASS height/status source Harry Potter and the Escape from G=42 [uo-heights] 
+PASS height source Hogwarts Express – King's Cross St=0 [uo-ride-hogwarts-express-kings-cross-station] 
+PASS height/status source Illumination's Villain-Con Minion =0 [uo-heights] 
+PASS height source Kang & Kodos' Twirl 'n' Hurl=0 [uo-ride-kang-and-kodos-twirl-and-hurl] 
+PASS height/status source MEN IN BLACK Alien Attack=42 [uo-heights] 
+PASS height/status source Race Through New York Starring Jim=40 [uo-heights] 
+PASS height/status source Revenge of the Mummy=48 [uo-heights] 
+PASS height/status source The Simpsons Ride=40 [uo-heights] 
+PASS height/status source TRANSFORMERS: The Ride-3D=40 [uo-heights] 
+PASS height/status source Trolls Trollercoaster=36 [uo-heights] 
+PASS height/status source The Amazing Adventures of Spider-M=40 [uo-heights] 
+PASS height source Caro-Seuss-el=0 [uo-ride-caro-seuss-el] 
+PASS height/status source The Cat in The Hat=36 [uo-heights] 
+PASS height/status source Doctor Doom's Fearfall=52 [uo-heights] 
+PASS height/status source Dudley Do-Right's Ripsaw Falls=44 [uo-heights] 
+PASS height/status source Flight of the Hippogriff=36 [uo-heights] 
+PASS height/status source Hagrid's Magical Creatures Motorbi=48 [uo-heights] 
+PASS height/status source Harry Potter and the Forbidden Jou=48 [uo-heights] 
+PASS height source Hogwarts Express – Hogsmeade Stati=0 [uo-ride-hogwarts-express-hogsmeade-station] 
+PASS height source Jurassic Park River Adventure=42 [uo-ride-jurassic-park-river-adventure] 
+PASS height/status source Jurassic World VelociCoaster=51 [uo-heights] 
+PASS height source One Fish, Two Fish, Red Fish, Blue=0 [uo-ride-one-fish-two-fish-red-fish] 
+PASS height/status source Popeye & Bluto's Bilge-Rat Barges=42 [uo-heights] 
+PASS height/status source Pteranodon Flyers=36 [uo-heights] 
+PASS height/status source Skull Island: Reign of Kong=36 [uo-heights] 
+PASS height source Storm Force Accelatron=0 [uo-ride-storm-force-accelatron] 
+PASS height/status source The High in the Sky Seuss Trolley =36 [uo-heights] 
+PASS height/status source The Incredible Hulk Coaster=54 [uo-heights] 
+PASS height source Constellation Carousel=0 [uo-ride-constellation-carousel] 
+PASS height/status source Curse of the Werewolf=40 [uo-heights] 
+PASS height/status source Dragon Racer's Rally=48 [uo-heights] 
+PASS height source Fyre Drill=0 [uo-ride-fyre-drill] 
+PASS height/status source Harry Potter and the Battle at the=40 [uo-heights] 
+PASS height/status source Hiccup's Wing Gliders=40 [uo-heights] 
+PASS height/status source Mario Kart: Bowser's Challenge=40 [uo-heights] 
+PASS height/status source Mine-Cart Madness=40 [uo-heights] 
+PASS height/status source Monsters Unchained: The Frankenste=48 [uo-park-hours] 
+PASS height/status source Stardust Racers=48 [uo-heights] 
+PASS height/status source Yoshi's Adventure=34 [uo-heights] 
+PASS height/status source AQUAZONE Wave Racers=40 [ll-rides] 
+PASS height/status source Battle of Bricksburg=0 [ll-closures] 
+PASS height/status source Beetle Bounce=36 [ll-rides] 
+PASS height/status source Coast Guard Academy=34 [ll-rides] 
+PASS height/status source Coastersaurus=42 [ll-rides] 
+PASS height/status source Driving School (ages 6 to 13)=0 [ll-heights] 
+PASS height/status source DUPLO Tractor=0 [ll-closures] 
+PASS height/status source DUPLO Train=0 [ll-rides] 
+PASS height/status source Galacticoaster=36 [ll-rides] 
+PASS height/status source Jr. Driving School (ages 3 to 5)=0 [ll-heights] 
+PASS height source Kid Power Towers=38 [ll-ride-kid-power-towers] 
+PASS height/status source LEGO NINJAGO The Ride=0 [ll-closures] 
+PASS height/status source Lost Kingdom Adventure=30 [ll-rides] 
+PASS height/status source Merlin's Challenge=36 [ll-rides] 
+PASS height/status source Mia's Riding Adventure=48 [ll-rides] 
+PASS height/status source Pirate River Quest=0 [ll-closures] 
+PASS height/status source Rescue Academy=34 [ll-rides] 
+PASS height/status source Royal Joust (ages 4 to 12)=36 [ll-rides] 
+PASS height/status source Safari Trek=34 [ll-rides] 
+PASS height/status source Technicycle=36 [ll-rides] 
+PASS height/status source The Dragon=40 [ll-closures] 
+PASS height/status source The Grand Carousel=0 [ll-rides] 
+PASS height/status source The Great LEGO Race=42 [ll-rides] 
+PASS height/status source THE LEGO MOVIE Masters of Flight=40 [ll-rides] 
+PASS height/status source Unikitty's Disco Drop=40 [ll-rides] 
+PASS height source Abby's Flower Tower=0 [sw-ride-abbys] 
+PASS height source Cookie Drop!=0 [sw-ride-cookie-drop] 
+PASS height source Elmo's Choo Choo Train=0 [sw-ride-elmo] 
+PASS height source Expedition Odyssey: Fire & Ice=39 [sw-ride-expedition-odyssey] 
+PASS height/status source Ice Breaker=48 [sw-rides] 
+PASS height source Infinity Falls=42 [sw-ride-infinity] 
+PASS height/status source Journey to Atlantis=42 [sw-rides] 
+PASS height/status source Kraken=54 [sw-rides] 
+PASS height/status source Mako=54 [sw-rides] 
+PASS height/status source Manta=54 [sw-rides] 
+PASS height/status source Penguin Trek=42 [sw-rides] 
+PASS height/status source Pipeline: The Surf Coaster=54 [sw-rides] 
+PASS height source Slimey's Slider=0 [sw-ride-slimeys] 
+PASS height source Sunny Day Carousel=0 [sw-ride-carousel] 
+PASS height source Super Grover's Box Car Derby=38 [sw-ride-grover] 
+PASS Tiana refurb + Dec 2026 wdw_magic-kingdom__tianas-bayou-adventure
+PASS Pirates refurb Jan 11, 2027 wdw_magic-kingdom__pirates-of-the-caribbean
+PASS Jingle Cruise limited time wdw_magic-kingdom__jingle-cruise
+PASS Jungle Cruise returns early next year wdw_magic-kingdom__jingle-cruise
+PASS Glimmering Greenhouses dates wdw_epcot__glimmering-greenhouses
+PASS Glimmering Greenhouses lights wdw_epcot__glimmering-greenhouses
+PASS Guardians seasonal songs dates wdw_epcot__guardians-of-the-galaxy-cosmic-rewind
+PASS Saucers holiday tunes dates wdw_hollywood-studios__alien-swirling-saucers
+PASS RnRC holiday tracks dates wdw_hollywood-studios__rock-and-roller-coaster-starring-muppets
+PASS Mission SPACE Orange 44 / Green 40 wdw_epcot__mission-space
+PASS Mission SPACE Green 40 wdw_epcot__mission-space
+PASS Soarin two films listed (Across America) wdw_list_epcot
+PASS Soarin Around the World listed wdw_list_epcot
+PASS Main Street Vehicles 9-4 on Nov 30 wdw_list_magic-kingdom
+PASS Rider Switch take turns wdw_rider-switch
+PASS Rider Switch most attractions wdw_rider-switch
+PASS Child Swap wording uo-park-services
+PASS JPRA reopens Dec 17 uo-ride-jurassic-park-river-adventure
+PASS Monsters Dec 11-15 uo-park-hours
+PASS Fyre Drill Jan 25-Feb 4 uo-park-hours
+PASS Popeye Jan 9-Feb 2 uo-park-hours
+PASS Forbidden Journey Feb 8-19 uo-park-hours
+PASS Volcano Bay April 1, 2027 uo-park-hours
+PASS Minion Mayhem stationary seat uo-heights
+PASS Pteranodon 36-56 uo-heights
+PASS Hogwarts Express Park-to-Park uo-list-usf
+PASS USF list = 16 results incl. 4 non-rides uo-list-usf
+PASS IOA list = 23 results uo-list-ioa
+PASS F&F not on USF list 
+PASS LEGOLAND over 50 rides and attractions ll-rides
+PASS LEGOLAND NINJAGO 11/30-12/18 ll-closures
+PASS LEGOLAND Dragon 11/30-12/18 ll-closures
+PASS LEGOLAND Battle starting 11/2 ll-closures
+PASS LEGOLAND DUPLO Tractor starting 11/2 ll-closures
+PASS LEGOLAND Pirate River Quest closed ll-closures
+PASS LEGOLAND may close without notice ll-closures
+PASS LEGOLAND water park closed for season ll-closures
+PASS KPT height chart 30 ll-heights
+PASS KPT ride page 38 ll-ride-kid-power-towers
+PASS AQUAZONE 40-52 with responsible rider 14+ ll-rides
+PASS Driving School ages 6-13 ll-heights
+PASS Jr Driving School ages 3-5 ll-heights
+PASS Royal Joust ages 4-12 ll-heights
+PASS SeaWorld Infinity Falls closed annual maintenance sw-rides
+PASS SeaWorld Abby closed (list card) sw-rides
+PASS SEAQuest opening 2027 sw-rides
+PASS SeaWorld additional fees may apply sw-rides
+PASS Grover 38-41 with companion sw-ride-grover
+PASS Abby 42 or companion sw-ride-abbys
+PASS Cookie Drop 48 or companion sw-ride-cookie-drop
+PASS Slimey 42 or companion sw-ride-slimeys
+PASS Elmo 36 or companion sw-ride-elmo
+PASS Carousel under 42 companion sw-ride-carousel
+PASS Universal dates subject to change uo-park-hours
+PASS derived: 38-inch child 20 of 23 at MK 
+PASS derived: 38-inch child 5 of 9 at HS 
+PASS derived: LEGOLAND most 30-38 rides (10) 
+PASS derived: 40" exact counts 3-5 at EPCOT/HS/USF/Epic 
+PASS derived: MK most under-40, LEGOLAND 2nd 
+PASS derived: IOA and SeaWorld most 48+ (5 each) 
+PASS derived: HS fewest no-min at WDW 
+PASS derived: 44 opens all EPCOT + AK 
+PASS derived: LEGOLAND 5 closed now 
+pass1 fails 0 | pass2 fails 0 | checks 436
