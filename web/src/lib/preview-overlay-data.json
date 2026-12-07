@@ -1,10 +1,5320 @@
 {
   "blogSlugs": [
+    "islands-of-adventure-with-kids-rides-by-height",
+    "universal-orlando-parks-with-kids",
     "how-many-rides-orlando-theme-parks",
     "disney-world-packing-list",
     "disney-world-packing-list-kids"
   ],
   "blogs": {
+    "islands-of-adventure-with-kids-rides-by-height": {
+      "_id": "drafts.blogPost-islands-of-adventure-with-kids-rides-by-height",
+      "author": {
+        "_type": "author",
+        "name": "Plan Your Park"
+      },
+      "body": [
+        {
+          "_key": "1017bb94f310",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "8ad5c1e5e61b",
+              "_type": "span",
+              "marks": [],
+              "text": "Heads up: some ticket and gear links in this guide are affiliate links. If you book or buy through them, we may earn a commission at no extra cost to you. "
+            },
+            {
+              "_key": "f1dd0416bbbf",
+              "_type": "span",
+              "marks": [
+                "0eb3b507dbb9"
+              ],
+              "text": "See our affiliate disclosure"
+            },
+            {
+              "_key": "ec6a8d4ce4d7",
+              "_type": "span",
+              "marks": [],
+              "text": "."
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "0eb3b507dbb9",
+              "_type": "link",
+              "href": "/affiliate-disclosure/"
+            }
+          ],
+          "style": "normal"
+        },
+        {
+          "_key": "18a2a0de7a00",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "354d60f52e10",
+              "_type": "span",
+              "marks": [],
+              "text": "Is Islands of Adventure Good for Kids?"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "ee6a8fca4007",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "8b1efe4c47c4",
+              "_type": "span",
+              "marks": [],
+              "text": "Yes, and it is especially good for families with kids of different heights. Universal Islands of Adventure has a carousel and gentle Seuss rides for the smallest riders, a flying ride designed for kids in Jurassic Park, and big coasters for older siblings, all in one park."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "f5a510814c96",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "7e7ad7ae60e8",
+              "_type": "span",
+              "marks": [],
+              "text": "The catch is that the park is easy to plan badly. Many of the headline rides start at 48 inches or more, one of the big family rides is closed right now, and the little-kid rides are spread across several lands, with the biggest cluster in Seuss Landing. This guide sorts every ride by Universal's official minimum height so you can see in a minute what your child can actually ride."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "16c6d467282b",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "10c41cf1ff74",
+              "_type": "span",
+              "marks": [],
+              "text": "We checked every height, closure and holiday date below against Universal's official pages on "
+            },
+            {
+              "_key": "9ff7edf692ef",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "December 7, 2026"
+            },
+            {
+              "_key": "87f56cf8ba2e",
+              "_type": "span",
+              "marks": [],
+              "text": ". Rules and dates change, so confirm in the Universal Orlando Resort app before you go. Want it filtered for your child? Open "
+            },
+            {
+              "_key": "3ba13bfe8654",
+              "_type": "span",
+              "marks": [
+                "29b98272896e"
+              ],
+              "text": "Islands of Adventure rides under 40 inches"
+            },
+            {
+              "_key": "3d0e1eb6cf9d",
+              "_type": "span",
+              "marks": [],
+              "text": " in our ride finder, or browse "
+            },
+            {
+              "_key": "d38da95ae205",
+              "_type": "span",
+              "marks": [
+                "f482c3391bb0"
+              ],
+              "text": "every Islands of Adventure ride"
+            },
+            {
+              "_key": "1c2d31c0c4c5",
+              "_type": "span",
+              "marks": [],
+              "text": "."
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "29b98272896e",
+              "_type": "link",
+              "href": "/rides/for/islands-of-adventure-under-40/"
+            },
+            {
+              "_key": "f482c3391bb0",
+              "_type": "link",
+              "href": "/rides/for/islands-of-adventure-all/"
+            }
+          ],
+          "style": "normal"
+        },
+        {
+          "_key": "289ce6fed192",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "6cb956509968",
+              "_type": "span",
+              "marks": [],
+              "text": "Islands of Adventure Ride Heights at a Glance"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "7e46941e9094",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "2ba0e04ec92c",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "No minimum height:"
+            },
+            {
+              "_key": "abded5569f7e",
+              "_type": "span",
+              "marks": [],
+              "text": " Caro-Seuss-el, One Fish, Two Fish, Red Fish, Blue Fish, Storm Force Accelatron and the Hogwarts Express (Park-to-Park ticket required)"
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "19b8d360286b",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "143a426aec78",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "36 inches (92 cm):"
+            },
+            {
+              "_key": "697d4b60c87e",
+              "_type": "span",
+              "marks": [],
+              "text": " The Cat in the Hat, The High in the Sky Seuss Trolley Train Ride!, Flight of the Hippogriff, Skull Island: Reign of Kong and Pteranodon Flyers"
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "a4c699b11274",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "781b076c1eca",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "40 inches (102 cm):"
+            },
+            {
+              "_key": "b49b8a69d5f8",
+              "_type": "span",
+              "marks": [],
+              "text": " The Amazing Adventures of Spider-Man"
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "9b26ff95fa39",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "14115a2409b9",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "42 inches (107 cm):"
+            },
+            {
+              "_key": "fe4f1eed710d",
+              "_type": "span",
+              "marks": [],
+              "text": " Popeye & Bluto's Bilge-Rat Barges and Jurassic Park River Adventure (closed until January 27, 2027)"
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "d979d8c6828a",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "5625b3e203aa",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "44 inches (112 cm):"
+            },
+            {
+              "_key": "8c16031e76a1",
+              "_type": "span",
+              "marks": [],
+              "text": " Dudley Do-Right's Ripsaw Falls"
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "f7a27d652654",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "66070cc34818",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "48 inches (122 cm):"
+            },
+            {
+              "_key": "1ae826ddb2d5",
+              "_type": "span",
+              "marks": [],
+              "text": " Hagrid's Magical Creatures Motorbike Adventure and Harry Potter and the Forbidden Journey"
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "576340ec6d91",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "9db143a505f0",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "51 inches (130 cm):"
+            },
+            {
+              "_key": "d4dc01c2cc8d",
+              "_type": "span",
+              "marks": [],
+              "text": " Jurassic World VelociCoaster"
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "43ebff5990b5",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "3376f2b9e4e4",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "52 inches (133 cm):"
+            },
+            {
+              "_key": "8b92709a1594",
+              "_type": "span",
+              "marks": [],
+              "text": " Doctor Doom's Fearfall"
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "9db25ab769f5",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "2ef92b3eef03",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "54 inches (138 cm):"
+            },
+            {
+              "_key": "d0eb28dc91ef",
+              "_type": "span",
+              "marks": [],
+              "text": " The Incredible Hulk Coaster"
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "ee1514060ece",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "2a79b17cf851",
+              "_type": "span",
+              "marks": [],
+              "text": "Source: Universal's ride height requirements page and individual ride pages, accessed December 7, 2026. That's nine rides a child under 40 inches can ride, plus three play areas. For the whole resort in one chart, see our "
+            },
+            {
+              "_key": "6e381180be48",
+              "_type": "span",
+              "marks": [
+                "30c52be54d93"
+              ],
+              "text": "Universal height requirements guide"
+            },
+            {
+              "_key": "fe9f6e0b25ca",
+              "_type": "span",
+              "marks": [],
+              "text": "."
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "30c52be54d93",
+              "_type": "link",
+              "href": "/blog/universal-orlando-height-requirements/"
+            }
+          ],
+          "style": "normal"
+        },
+        {
+          "_key": "482ec78ae008",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "a303959d3d15",
+              "_type": "span",
+              "marks": [],
+              "text": "Closed or Changing Soon (Checked December 7, 2026)"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "a8a835fccc56",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "44bd6ad58513",
+              "_type": "span",
+              "marks": [],
+              "text": "Older guides miss these. All dates come from Universal's park hours page and ride pages on December 7, 2026:"
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "888e692d7cac",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "b702cc69ab7d",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Jurassic Park River Adventure:"
+            },
+            {
+              "_key": "3fe1484ef796",
+              "_type": "span",
+              "marks": [],
+              "text": " closed for scheduled maintenance. Universal's ride page says it \"will now reopen on January 27, 2027.\" Earlier guides gave a mid-December 2026 reopening, so don't plan a December visit around it."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "be219fb674ac",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "85cb429abd0f",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Dudley Do-Right's Ripsaw Falls:"
+            },
+            {
+              "_key": "5df3e35dad68",
+              "_type": "span",
+              "marks": [],
+              "text": " closed January 4 to 8, 2027."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "65c7b599c901",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "5acda9535188",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Popeye & Bluto's Bilge-Rat Barges:"
+            },
+            {
+              "_key": "0283afc38c0c",
+              "_type": "span",
+              "marks": [],
+              "text": " closed January 9 to February 2, 2027."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "b1557bca900a",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "9c0ec2267a37",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Harry Potter and the Forbidden Journey:"
+            },
+            {
+              "_key": "5c3ec5c2845b",
+              "_type": "span",
+              "marks": [],
+              "text": " closed February 8 to 19, 2027."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "bb50b2ff8dcb",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "989a62dcb878",
+              "_type": "span",
+              "marks": [],
+              "text": "Planning around the water rides? Here's how the dates above line up. Through January 3, Popeye and Dudley are open and the Jurassic ride is closed. From January 4 to 8, only Popeye is running. From January 9 to 26, only Dudley is. From January 27 to February 2, Dudley and Jurassic Park River Adventure should both be open. From February 3, all three should be running. Check again the week you go, because Universal says dates can change."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "8cf420f71f3f",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "f420a1e9f728",
+              "_type": "span",
+              "marks": [],
+              "text": "How Heights Work at Islands of Adventure"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "43c07ae68ec9",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "1a5687acd480",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Under 48 inches means an adult rides too."
+            },
+            {
+              "_key": "d7810b2540f0",
+              "_type": "span",
+              "marks": [],
+              "text": " On most rides here, Universal says children under 48 inches must ride with a supervising companion. That applies to the no-minimum rides as well."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "822d8c0cb999",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "1c8f3b966acb",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Pteranodon Flyers is the reverse."
+            },
+            {
+              "_key": "6cd0bf6d2452",
+              "_type": "span",
+              "marks": [],
+              "text": " Universal says it is designed for children 36 to 56 inches tall, and guests over 56 inches can ride only with a child in that range."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "44898a5d6db8",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "0779a578ec7c",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Test seats"
+            },
+            {
+              "_key": "16ea97550b41",
+              "_type": "span",
+              "marks": [],
+              "text": " are available at Doctor Doom's Fearfall, Dudley Do-Right's Ripsaw Falls, Hagrid's, Forbidden Journey, VelociCoaster and The Incredible Hulk Coaster, according to Universal's height page. They're a good way to check the fit before you queue."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "ffef6ffbbfa7",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "1082c0040b23",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Two coasters have metal detectors."
+            },
+            {
+              "_key": "998065f30d58",
+              "_type": "span",
+              "marks": [],
+              "text": " Universal says riders on VelociCoaster and The Incredible Hulk Coaster must pass through one, because loose articles are strictly prohibited."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "fb24966909a5",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "6698408e4130",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Heights are minimums, not readiness."
+            },
+            {
+              "_key": "f64c637a485c",
+              "_type": "span",
+              "marks": [],
+              "text": " A child can be tall enough and still not enjoy the dark, the noise or the drops. Universal flags Skull Island: Reign of Kong for mature themes, frightening images and intense sound effects, for example. We don't map ages to heights, because kids of the same age vary a lot."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "60d89b490bcd",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "a776380c1c50",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Child Swap"
+            },
+            {
+              "_key": "2ccd5b6a04f9",
+              "_type": "span",
+              "marks": [],
+              "text": " lets one adult wait with a child who can't or won't ride while the rest of the group rides, then trade places. Universal says to ask a ride attendant for instructions."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "374fcb14eb93",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "089492e5fa52",
+              "_type": "span",
+              "marks": [],
+              "text": "Best Islands of Adventure Rides for Kids Under 36 Inches"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "9b129717e5e3",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "895491aa8e6c",
+              "_type": "span",
+              "marks": [],
+              "text": "These have no minimum height on Universal's pages. Every one needs a supervising companion for riders under 48 inches."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "2755abc1b853",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "673cf6daf0b0",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Caro-Seuss-el (Seuss Landing):"
+            },
+            {
+              "_key": "4f5b90bb4158",
+              "_type": "span",
+              "marks": [],
+              "text": " a carousel of Dr. Seuss creatures. Universal notes that riders can make the creatures' eyes blink, ears wiggle and heads turn."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "acfb51aae061",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "ebcfee3777b3",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "One Fish, Two Fish, Red Fish, Blue Fish (Seuss Landing):"
+            },
+            {
+              "_key": "b27521059bee",
+              "_type": "span",
+              "marks": [],
+              "text": " you steer your fish up and down around fountains. Universal's tip is to follow the rhyme's instructions \"or you just might get wet.\""
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "85536fbfbbea",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "59248f62e547",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Storm Force Accelatron (Marvel Super Hero Island):"
+            },
+            {
+              "_key": "f244c058e62a",
+              "_type": "span",
+              "marks": [],
+              "text": " a spinning ride, and Universal says the faster you spin, the more \"thunder and lightning\" you create. Skip it if your little one dislikes spinning."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "070baaff2ec7",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "cf4889922bae",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Hogwarts Express (Hogsmeade Station):"
+            },
+            {
+              "_key": "e435c34ac890",
+              "_type": "span",
+              "marks": [],
+              "text": " the train between Islands of Adventure and Diagon Alley at Universal Studios Florida. Universal lists no minimum height, but says you need a Park-to-Park ticket to ride."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "b33de96a7a52",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "6d996f9be4a2",
+              "_type": "span",
+              "marks": [],
+              "text": "Plus three play areas:"
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "a2f755f55d8d",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "9cd1229eff7e",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "If I Ran the Zoo (Seuss Landing):"
+            },
+            {
+              "_key": "915c161ce741",
+              "_type": "span",
+              "marks": [],
+              "text": " tunnels, caves and a wet play area."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "deee0acca85d",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "41bf6e2f442c",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Camp Jurassic (Jurassic Park):"
+            },
+            {
+              "_key": "2d7ab3c14d2c",
+              "_type": "span",
+              "marks": [],
+              "text": " a multi-level playground with caves, nets and suspension bridges."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "3a34042533bc",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "9d6eac6b594d",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Me Ship, The Olive (Toon Lagoon):"
+            },
+            {
+              "_key": "e8450dc36033",
+              "_type": "span",
+              "marks": [],
+              "text": " three decks of slides and climbing nets, plus water cannons aimed at the Popeye rafts below."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "c1c064a5250f",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "2692a7f52320",
+              "_type": "span",
+              "marks": [],
+              "text": "For the quietest options, filter the finder to "
+            },
+            {
+              "_key": "dab8ac692e29",
+              "_type": "span",
+              "marks": [
+                "824696b65bd4"
+              ],
+              "text": "calm Islands of Adventure rides under 40 inches"
+            },
+            {
+              "_key": "89a2deb1a1ca",
+              "_type": "span",
+              "marks": [],
+              "text": "."
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "824696b65bd4",
+              "_type": "link",
+              "href": "/rides/for/islands-of-adventure-calm-under-40/"
+            }
+          ],
+          "style": "normal"
+        },
+        {
+          "_key": "5b42795ee02d",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "8af68ef35540",
+              "_type": "span",
+              "marks": [],
+              "text": "Rides for Kids 36 to 39 Inches"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "df804944e81b",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "a112433e85d9",
+              "_type": "span",
+              "marks": [],
+              "text": "Thirty-six inches is the big unlock at this park. All five of these are 36 inches on Universal's height page:"
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "dabcfb5f81ad",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "dd4d88dfd867",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "The Cat in the Hat (Seuss Landing):"
+            },
+            {
+              "_key": "907e141767a3",
+              "_type": "span",
+              "marks": [],
+              "text": " you ride a \"couch car\" through the story. Universal mentions \"crazy motion\" as you twist from room to room."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "3f733c16e51e",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "06f5920bb7a7",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "The High in the Sky Seuss Trolley Train Ride! (Seuss Landing):"
+            },
+            {
+              "_key": "026a9d3affd7",
+              "_type": "span",
+              "marks": [],
+              "text": " Universal calls it a slow-moving trolley above Seuss Landing, with two tracks that tell different Seuss stories. Riding both is a nice bonus."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "f2a4643d48d6",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "942ab8bfa702",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Flight of the Hippogriff (Hogsmeade):"
+            },
+            {
+              "_key": "5dcfab3348eb",
+              "_type": "span",
+              "marks": [],
+              "text": " Universal calls it a family-friendly roller coaster. It's a fun first coaster for kids who have just hit 36 inches."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "da6d552961c8",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "cbf4c659c5f5",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Pteranodon Flyers (Jurassic Park):"
+            },
+            {
+              "_key": "626af87a07df",
+              "_type": "span",
+              "marks": [],
+              "text": " Universal describes a gentle glide with \"no sudden or scary movements.\" Remember the 36 to 56 inch rule above."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "9b64085e2eb7",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "60afb5895dd6",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Skull Island: Reign of Kong:"
+            },
+            {
+              "_key": "da68a5809352",
+              "_type": "span",
+              "marks": [],
+              "text": " a 36-inch minimum, but read Universal's content warning. For many young kids this one is more intense than its height suggests."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "83c2ad5c4a68",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "682e31341522",
+              "_type": "span",
+              "marks": [],
+              "text": "Rides for Kids 40 to 47 Inches"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "073863634823",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "37452f9ca56c",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "The Amazing Adventures of Spider-Man (40 inches):"
+            },
+            {
+              "_key": "38318b0e4dd2",
+              "_type": "span",
+              "marks": [],
+              "text": " a 3-D motion-simulator ride on Marvel Super Hero Island. Universal warns of a simulated \"400-foot freefall.\""
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "3f89eda3c451",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "c723085a0c22",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Popeye & Bluto's Bilge-Rat Barges (42 inches):"
+            },
+            {
+              "_key": "82669572e63e",
+              "_type": "span",
+              "marks": [],
+              "text": " a raft ride. Universal says, \"You'll be really wet.\" Closed January 9 to February 2, 2027."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "3fdbcb7c5315",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "5182f379df94",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Jurassic Park River Adventure (42 inches):"
+            },
+            {
+              "_key": "ce01b1cd5d1f",
+              "_type": "span",
+              "marks": [],
+              "text": " a boat ride that ends with what Universal calls an 85-foot drop. Closed until January 27, 2027."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "96a0e04ee343",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "2d381d909718",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Dudley Do-Right's Ripsaw Falls (44 inches):"
+            },
+            {
+              "_key": "18b4202b9724",
+              "_type": "span",
+              "marks": [],
+              "text": " a flume with a 75-foot drop, per Universal, which says to \"plan to get very, very wet.\" Closed January 4 to 8, 2027. See the "
+            },
+            {
+              "_key": "68641e6d429f",
+              "_type": "span",
+              "marks": [
+                "c4783605481d"
+              ],
+              "text": "44-inch Islands of Adventure list"
+            },
+            {
+              "_key": "ccc0e93521e1",
+              "_type": "span",
+              "marks": [],
+              "text": " in the ride finder."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [
+            {
+              "_key": "c4783605481d",
+              "_type": "link",
+              "href": "/rides/for/islands-of-adventure-44/"
+            }
+          ],
+          "style": "normal"
+        },
+        {
+          "_key": "f80548d8a8c2",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "b30aca6f6e8d",
+              "_type": "span",
+              "marks": [],
+              "text": "Rides for Kids 48 Inches and Up"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "fd7e2c1c30a3",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "861dd39364f0",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Hagrid's Magical Creatures Motorbike Adventure"
+            },
+            {
+              "_key": "17461bd167be",
+              "_type": "span",
+              "marks": [],
+              "text": " and "
+            },
+            {
+              "_key": "5cf8961ae3ff",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Harry Potter and the Forbidden Journey:"
+            },
+            {
+              "_key": "96125b1846fb",
+              "_type": "span",
+              "marks": [],
+              "text": " 48 inches each. Forbidden Journey closes February 8 to 19, 2027."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "7b94ecee3790",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "fd5c51627208",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Jurassic World VelociCoaster:"
+            },
+            {
+              "_key": "5215de6739dc",
+              "_type": "span",
+              "marks": [],
+              "text": " 51 inches."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "600d75e205fb",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "55759689eab4",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Doctor Doom's Fearfall:"
+            },
+            {
+              "_key": "1dc4997dcf52",
+              "_type": "span",
+              "marks": [],
+              "text": " 52 inches."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "783c4c432e75",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "f917ede28365",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "The Incredible Hulk Coaster:"
+            },
+            {
+              "_key": "34a6c69d1700",
+              "_type": "span",
+              "marks": [],
+              "text": " 54 inches."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "5f2b34adc959",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "0b9a1cfacf29",
+              "_type": "span",
+              "marks": [],
+              "text": "Your 48-inch kid has nearly the whole park. Open the "
+            },
+            {
+              "_key": "d3c55eeeb3b1",
+              "_type": "span",
+              "marks": [
+                "be19029e2b2f"
+              ],
+              "text": "48-inch Islands of Adventure list"
+            },
+            {
+              "_key": "5cf72256ec64",
+              "_type": "span",
+              "marks": [],
+              "text": " or the "
+            },
+            {
+              "_key": "a8b76b6df047",
+              "_type": "span",
+              "marks": [
+                "05d5cee353ab"
+              ],
+              "text": "52-inch list"
+            },
+            {
+              "_key": "d513679466f1",
+              "_type": "span",
+              "marks": [],
+              "text": " to see exactly what's left."
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "be19029e2b2f",
+              "_type": "link",
+              "href": "/rides/for/islands-of-adventure-48/"
+            },
+            {
+              "_key": "05d5cee353ab",
+              "_type": "link",
+              "href": "/rides/for/islands-of-adventure-52/"
+            }
+          ],
+          "style": "normal"
+        },
+        {
+          "_key": "2605146b23bf",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "023ae47c176f",
+              "_type": "span",
+              "marks": [],
+              "text": "Islands of Adventure Land by Land for Families"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "aa7751183287",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "f8939c13f9e2",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Seuss Landing:"
+            },
+            {
+              "_key": "ebdb65bb7e30",
+              "_type": "span",
+              "marks": [],
+              "text": " the little-kid anchor. Two no-minimum rides and two 36-inch rides, plus If I Ran the Zoo. In the holiday season, this is also where Grinchmas happens."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "7c0d51680a74",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "d5ba6f2262c1",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "The Wizarding World of Harry Potter – Hogsmeade:"
+            },
+            {
+              "_key": "6271c88f92bd",
+              "_type": "span",
+              "marks": [],
+              "text": " Flight of the Hippogriff at 36 inches and the Hogwarts Express for everyone. The two big rides are 48 inches."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "a15e2d7ed29b",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "82133b4b9175",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Jurassic Park:"
+            },
+            {
+              "_key": "9ba6c733c07c",
+              "_type": "span",
+              "marks": [],
+              "text": " Pteranodon Flyers and Camp Jurassic for small kids, VelociCoaster for the tallest. The river ride is closed until January 27, 2027."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "14c7fa8939fa",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "a8888423f43f",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Toon Lagoon:"
+            },
+            {
+              "_key": "898eb8518f3f",
+              "_type": "span",
+              "marks": [],
+              "text": " the two water rides (42 and 44 inches) and Me Ship, The Olive."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "3e6e360eae63",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "4b1fc860104f",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Marvel Super Hero Island:"
+            },
+            {
+              "_key": "58c90a1e999d",
+              "_type": "span",
+              "marks": [],
+              "text": " Storm Force Accelatron and Spider-Man for younger kids, then Doctor Doom's Fearfall and the Hulk coaster for big kids."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "bb35385bd694",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "a3bd96fc09b3",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Skull Island:"
+            },
+            {
+              "_key": "177fed47e455",
+              "_type": "span",
+              "marks": [],
+              "text": " Reign of Kong, at 36 inches with a content warning."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "4223f9a228db",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "8496db94438f",
+              "_type": "span",
+              "marks": [],
+              "text": "Use the park map in the Universal Orlando Resort app to plan your route between lands."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "7c20335f8b2e",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "6db0fe69af10",
+              "_type": "span",
+              "marks": [],
+              "text": "A Simple Plan for a Mixed-Height Family"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "3aa06810c8f1",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "42afbca79ba3",
+              "_type": "span",
+              "marks": [],
+              "text": "This isn't a minute-by-minute schedule. It's an order of operations that keeps the youngest happy and still gets the older kids their big rides."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "1201248b2155",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "0c4596b075c5",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Before you go:"
+            },
+            {
+              "_key": "23c120871c7e",
+              "_type": "span",
+              "marks": [],
+              "text": " check the "
+            },
+            {
+              "_key": "62aaf4cc4c5e",
+              "_type": "span",
+              "marks": [
+                "28a4862e220e"
+              ],
+              "text": "Islands of Adventure park page"
+            },
+            {
+              "_key": "ac85de94701f",
+              "_type": "span",
+              "marks": [],
+              "text": " and the closure list above, and measure your child in shoes. If you're tempted by the Hogwarts Express, make sure your ticket is Park-to-Park."
+            }
+          ],
+          "level": 1,
+          "listItem": "number",
+          "markDefs": [
+            {
+              "_key": "28a4862e220e",
+              "_type": "link",
+              "href": "/parks/islands-of-adventure/"
+            }
+          ],
+          "style": "normal"
+        },
+        {
+          "_key": "c3d324d48ccd",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "48e557a995d8",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "First stop:"
+            },
+            {
+              "_key": "edb0f0c66036",
+              "_type": "span",
+              "marks": [],
+              "text": " do the one ride your family cares most about first. Use the app's wait times to decide, rather than any fixed rule."
+            }
+          ],
+          "level": 1,
+          "listItem": "number",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "8034ab757cab",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "24387dd65885",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Little-kid block:"
+            },
+            {
+              "_key": "aa4965aea396",
+              "_type": "span",
+              "marks": [],
+              "text": " spend a long stretch in Seuss Landing. It has more rides a small child can ride than any other land here, and If I Ran the Zoo is right there for a break."
+            }
+          ],
+          "level": 1,
+          "listItem": "number",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "72b6033f0519",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "9306c560738c",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Swap-friendly block:"
+            },
+            {
+              "_key": "68a7c88c60d4",
+              "_type": "span",
+              "marks": [],
+              "text": " in Jurassic Park and Hogsmeade, little ones can do Pteranodon Flyers, Camp Jurassic and Flight of the Hippogriff while you use Child Swap for VelociCoaster, Hagrid's or Forbidden Journey."
+            }
+          ],
+          "level": 1,
+          "listItem": "number",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "bc88c3356dc6",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "29cac0224f0f",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Wet block:"
+            },
+            {
+              "_key": "6a870b369373",
+              "_type": "span",
+              "marks": [],
+              "text": " if the Toon Lagoon rides are open, save them for later in the day so wet clothes don't ride along all morning, and pack a change of clothes."
+            }
+          ],
+          "level": 1,
+          "listItem": "number",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "976ab220fa70",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "00b50ae72789",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Evening (holiday season):"
+            },
+            {
+              "_key": "7568a08a6902",
+              "_type": "span",
+              "marks": [],
+              "text": " check the app for Grinchmas Who-liday Spectacular and Hogwarts castle projection show times and plan dinner around them."
+            }
+          ],
+          "level": 1,
+          "listItem": "number",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "de1d17fca9a3",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "c2e67e6a3587",
+              "_type": "span",
+              "marks": [],
+              "text": "With younger kids, you may find a half day here is plenty. Pair it with Universal Studios Florida on a Park-to-Park day, or compare all four parks in our "
+            },
+            {
+              "_key": "d0ebe4d5083e",
+              "_type": "span",
+              "marks": [
+                "f2162363527e"
+              ],
+              "text": "Universal Orlando parks with kids guide"
+            },
+            {
+              "_key": "25e819cc42a3",
+              "_type": "span",
+              "marks": [],
+              "text": "."
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "f2162363527e",
+              "_type": "link",
+              "href": "/blog/universal-orlando-parks-with-kids/"
+            }
+          ],
+          "style": "normal"
+        },
+        {
+          "_key": "518a2ea64b28",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "54d3804cd8fa",
+              "_type": "span",
+              "marks": [],
+              "text": "Grinchmas and the Holidays at Islands of Adventure (2026)"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "0adf2de25616",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "61ba8393f71c",
+              "_type": "span",
+              "marks": [],
+              "text": "Universal says Holidays at Universal Orlando runs "
+            },
+            {
+              "_key": "0db5c619cc9b",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "November 14, 2026 to January 3, 2027"
+            },
+            {
+              "_key": "8c2ff1d1c6ff",
+              "_type": "span",
+              "marks": [],
+              "text": ", and it is included with a theme park ticket or pass (blockout dates and restrictions apply). At Islands of Adventure, per Universal's holidays page and its November 11, 2026 press release:"
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "f211fd0302e4",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "a615f4f17903",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Grinchmas in Seuss Landing:"
+            },
+            {
+              "_key": "834fcc33848e",
+              "_type": "span",
+              "marks": [],
+              "text": " the Grinchmas Who-liday Spectacular live stage show, a chance to meet the Grinch, and the Who-Ville Tree Lot."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "c7bc48c81651",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "7cece0d73ce7",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "The Magic of Christmas at Hogwarts Castle:"
+            },
+            {
+              "_key": "00f4e203e2fa",
+              "_type": "span",
+              "marks": [],
+              "text": " a projection show on the Hogwarts castle in Hogsmeade, part of Christmas in The Wizarding World of Harry Potter."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "85967454fdae",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "4982a5c7d534",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Holiday treats in Seuss Landing:"
+            },
+            {
+              "_key": "ce03f9f1a1f9",
+              "_type": "span",
+              "marks": [],
+              "text": " Universal lists Who-liday treats, a BAH! Jam Tart and a Very Grinchmas Ice Cream Sandwich."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "66749b8a9efb",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "4cb34b29c402",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Extras that cost more:"
+            },
+            {
+              "_key": "0b8b20b8159d",
+              "_type": "span",
+              "marks": [],
+              "text": " The Grinch & Friends Character Breakfast at Circus McGurkus Cafe Stoo-pendous needs a reservation and same-day Islands of Adventure admission. The Universal Holiday Tour runs on select dates through January 2, 2027, takes about two and a half hours and includes a Grinch meet and greet. Universal says tour guests need two-park, Park-to-Park access."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "384caae74ca3",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "47b901aac157",
+              "_type": "span",
+              "marks": [],
+              "text": "Your kids will love seeing Seuss Landing decked out for the season. Both Toon Lagoon water rides stay open through the holiday season on Universal's current list, but Jurassic Park River Adventure is closed for all of it."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "88cc18c523a3",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "32ab3bf4b278",
+              "_type": "span",
+              "marks": [],
+              "text": "Practical Tips: Lockers, Wet Rides and Baby Care"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "f23ce2b38eed",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "170c3f523b91",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Lockers at the big rides:"
+            },
+            {
+              "_key": "13532fa2ea2d",
+              "_type": "span",
+              "marks": [],
+              "text": " Universal's park services page says standard lockers for small loose articles are free while you ride at The Incredible Hulk Coaster, Forbidden Journey, Hagrid's and VelociCoaster. At the water rides (Jurassic Park River Adventure and Popeye & Bluto's), single-use lockers cost extra."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "24f9fbc583de",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "98825aa1f5ae",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Drying off:"
+            },
+            {
+              "_key": "8fe93b7cb270",
+              "_type": "span",
+              "marks": [],
+              "text": " Universal says there are \"human-sized drying machines\" near Dudley Do-Right's Ripsaw Falls for a small fee, and that its shops sell ponchos and extra socks."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "28f5e3b21db5",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "d80b6931e6f6",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Nursing and first aid:"
+            },
+            {
+              "_key": "b3a2a1e3eaf5",
+              "_type": "span",
+              "marks": [],
+              "text": " Universal lists a nursing room in the First Aid Station, in Guest Services to the right of the park entrance. There's a companion restroom at both First Aid locations, and Universal says diaper-changing stations are in all restrooms."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "eb82a4fac3bc",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "5d43fc1a1f2e",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "All-day lockers:"
+            },
+            {
+              "_key": "c710e0844d28",
+              "_type": "span",
+              "marks": [],
+              "text": " large lockers are for rent near the park entrance."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "d82099b07cc8",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "4f8175e408ca",
+              "_type": "span",
+              "marks": [],
+              "text": "Gear that helps (affiliate links): a "
+            },
+            {
+              "_key": "b8924b17089a",
+              "_type": "span",
+              "marks": [
+                "d37f45dc1291"
+              ],
+              "text": "kids' rain poncho"
+            },
+            {
+              "_key": "61e386f1a0d5",
+              "_type": "span",
+              "marks": [],
+              "text": ", a "
+            },
+            {
+              "_key": "f36d036ab5d5",
+              "_type": "span",
+              "marks": [
+                "315c01ba63d7"
+              ],
+              "text": "waterproof phone pouch"
+            },
+            {
+              "_key": "4af26f52fc04",
+              "_type": "span",
+              "marks": [],
+              "text": " and "
+            },
+            {
+              "_key": "acfe3eaa0c01",
+              "_type": "span",
+              "marks": [],
+              "text": "kids' quick-dry water shoes"
+            },
+            {
+              "_key": "45b3f22134cb",
+              "_type": "span",
+              "marks": [],
+              "text": ". For the full list, see our "
+            },
+            {
+              "_key": "9cac363ee3cb",
+              "_type": "span",
+              "marks": [
+                "736d2903b219"
+              ],
+              "text": "Disney World kids packing list"
+            },
+            {
+              "_key": "29f6ee49569c",
+              "_type": "span",
+              "marks": [],
+              "text": ". Most of it works at Universal too."
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "d37f45dc1291",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B0CP74JJ3Z?tag=planyourpar0a-20"
+            },
+            {
+              "_key": "315c01ba63d7",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B0BTHVCV49?tag=planyourpar0a-20"
+            },
+            {
+              "_key": "736d2903b219",
+              "_type": "link",
+              "href": "/blog/disney-world-packing-list-kids/"
+            }
+          ],
+          "style": "normal"
+        },
+        {
+          "_key": "178ca5e5b925",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "38d07e37d4eb",
+              "_type": "span",
+              "marks": [],
+              "text": "Tickets: One Park or Park-to-Park?"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "d5e0426dae71",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "61f7628e9f63",
+              "_type": "span",
+              "marks": [],
+              "text": "Universal's ticket FAQ (checked December 7, 2026) describes two main types:"
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "a7d7f773b416",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "8f0dff725646",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "One-Park-Per-Day (base) tickets:"
+            },
+            {
+              "_key": "eb3374fc6bab",
+              "_type": "span",
+              "marks": [],
+              "text": " one park each day."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "2cda92b338ea",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "bf813f430b00",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Park-to-Park tickets:"
+            },
+            {
+              "_key": "0ef72a2f33d1",
+              "_type": "span",
+              "marks": [],
+              "text": " move between parks on the same day. Universal says guests with Park-to-Park access to Islands of Adventure and Universal Studios Florida can also ride the Hogwarts Express between Hogsmeade and Diagon Alley."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "59a1926f1834",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "d396d247c048",
+              "_type": "span",
+              "marks": [],
+              "text": "If a train ride is high on your kids' list, Park-to-Park is the way to get it. Universal also notes ticket prices vary by day, so compare dates before you commit. See current offers on our "
+            },
+            {
+              "_key": "f47e1133a2dd",
+              "_type": "span",
+              "marks": [
+                "f0ff2a7ef094"
+              ],
+              "text": "Universal and Orlando deals page"
+            },
+            {
+              "_key": "7c2529809a13",
+              "_type": "span",
+              "marks": [],
+              "text": ". Still deciding between resorts? Our "
+            },
+            {
+              "_key": "e3938ab0f002",
+              "_type": "span",
+              "marks": [
+                "fdf1f7654338"
+              ],
+              "text": "Disney vs. Universal with kids guide"
+            },
+            {
+              "_key": "cfe978afd5a8",
+              "_type": "span",
+              "marks": [],
+              "text": " compares the two, and our "
+            },
+            {
+              "_key": "34e2a0b83503",
+              "_type": "span",
+              "marks": [
+                "c78f01699653"
+              ],
+              "text": "park chooser"
+            },
+            {
+              "_key": "7b014fc41a45",
+              "_type": "span",
+              "marks": [],
+              "text": " matches parks to your kids' heights."
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "f0ff2a7ef094",
+              "_type": "link",
+              "href": "/deals/"
+            },
+            {
+              "_key": "fdf1f7654338",
+              "_type": "link",
+              "href": "/blog/disney-vs-universal-with-kids-2026/"
+            },
+            {
+              "_key": "c78f01699653",
+              "_type": "link",
+              "href": "/parks/"
+            }
+          ],
+          "style": "normal"
+        },
+        {
+          "_key": "e2eaaeedacba",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "eca5bab77c40",
+              "_type": "span",
+              "marks": [],
+              "text": "FAQ"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "6263ff9347ad",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "646098dcae73",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Is Islands of Adventure good for toddlers?"
+            },
+            {
+              "_key": "16cf3108ddd5",
+              "_type": "span",
+              "marks": [],
+              "text": " It works well if you stay focused. Caro-Seuss-el, One Fish, Two Fish, Red Fish, Blue Fish and Storm Force Accelatron have no minimum height, and If I Ran the Zoo, Camp Jurassic and Me Ship, The Olive are play areas. The Hogwarts Express also has no minimum but needs a Park-to-Park ticket. Riders under 48 inches need a supervising companion."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "7fcbdffafe71",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "b6a5011cc076",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "What can a 36-inch child ride at Islands of Adventure?"
+            },
+            {
+              "_key": "584cd2999b0b",
+              "_type": "span",
+              "marks": [],
+              "text": " Everything with no minimum, plus The Cat in the Hat, the Seuss Trolley, Flight of the Hippogriff, Pteranodon Flyers and Skull Island: Reign of Kong. See "
+            },
+            {
+              "_key": "d670dd7ecd7c",
+              "_type": "span",
+              "marks": [
+                "19ea965e7041"
+              ],
+              "text": "Islands of Adventure rides under 40 inches"
+            },
+            {
+              "_key": "e9d5b1863f41",
+              "_type": "span",
+              "marks": [],
+              "text": "."
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "19ea965e7041",
+              "_type": "link",
+              "href": "/rides/for/islands-of-adventure-under-40/"
+            }
+          ],
+          "style": "normal"
+        },
+        {
+          "_key": "c4252d35c035",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "2b01d2d98b0a",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "What is the height requirement for Jurassic Park River Adventure?"
+            },
+            {
+              "_key": "c3caec10dcb6",
+              "_type": "span",
+              "marks": [],
+              "text": " 42 inches, with a supervising companion required from 42 to 48 inches. It is closed for maintenance, and Universal's ride page says it will reopen on January 27, 2027 (checked December 7, 2026)."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "287efcbae2bc",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "5638326a940d",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "How tall do you have to be to ride VelociCoaster?"
+            },
+            {
+              "_key": "634f834f316b",
+              "_type": "span",
+              "marks": [],
+              "text": " 51 inches, per Universal's height page. The Incredible Hulk Coaster is 54 inches and Doctor Doom's Fearfall is 52 inches."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "5b60d71b21f6",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "cfec6c86587e",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Is Universal Studios Florida or Islands of Adventure better for little kids?"
+            },
+            {
+              "_key": "243fa4524c53",
+              "_type": "span",
+              "marks": [],
+              "text": " Both have no-minimum rides. Islands of Adventure is stronger for kids who are 36 to 39 inches, thanks to its five 36-inch rides. Our "
+            },
+            {
+              "_key": "42bb937ea5ba",
+              "_type": "span",
+              "marks": [
+                "c4f679268935"
+              ],
+              "text": "Universal Orlando parks with kids guide"
+            },
+            {
+              "_key": "9f1401638ff2",
+              "_type": "span",
+              "marks": [],
+              "text": " compares all four parks."
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "c4f679268935",
+              "_type": "link",
+              "href": "/blog/universal-orlando-parks-with-kids/"
+            }
+          ],
+          "style": "normal"
+        },
+        {
+          "_key": "4d62710c883a",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "79df812cc922",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Is Grinchmas included with a ticket?"
+            },
+            {
+              "_key": "f62bebf82cee",
+              "_type": "span",
+              "marks": [],
+              "text": " Yes. Universal says Holidays at Universal Orlando, including Grinchmas in Seuss Landing, is included with a theme park ticket or pass from November 14, 2026 to January 3, 2027. The Grinch & Friends Character Breakfast and the Universal Holiday Tour cost extra."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "cf9fd43cb613",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "be35af1813d0",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Does Islands of Adventure have Child Swap?"
+            },
+            {
+              "_key": "bcb23f28e9f9",
+              "_type": "span",
+              "marks": [],
+              "text": " Yes. Universal's Child Swap program lets one adult wait with a child who can't or won't ride, then trade places. Ask a ride attendant for instructions."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        }
+      ],
+      "categories": [
+        {
+          "slug": {
+            "_type": "slug",
+            "current": "universal-orlando"
+          },
+          "title": "Universal Orlando"
+        }
+      ],
+      "excerpt": "Islands of Adventure with kids, sorted by height: what works under 36, 36–39, 40–47 and 48+ inches, what's closed, Grinchmas and a simple day plan. Checked Dec 7, 2026.",
+      "heroImage": {
+        "alt": "A family of four, seen from behind, walks hand in hand across a stone bridge with garland-wrapped lamp posts and pink flower beds toward a bronze ring-globe sculpture, with a turquoise lagoon, a jungle island waterfall, a sandstone castle with coral and teal turrets, red coaster track and palm trees at sunset.",
+        "asset": {
+          "url": "https://cdn.sanity.io/images/hd7qwtcq/production/f1e3ce7ff5f67d74c41ba3075d9cc34978601eb0-1376x768.jpg"
+        }
+      },
+      "readTime": 11,
+      "slug": {
+        "_type": "slug",
+        "current": "islands-of-adventure-with-kids-rides-by-height"
+      },
+      "tags": [
+        "Islands of Adventure with kids",
+        "Islands of Adventure height requirements",
+        "Universal Orlando with kids",
+        "Universal Islands of Adventure",
+        "Grinchmas"
+      ],
+      "title": "Islands of Adventure with Kids: Rides by Height, Best Picks, and a Simple Plan (2026)",
+      "publishedAt": "2026-12-07T15:00:00Z"
+    },
+    "universal-orlando-parks-with-kids": {
+      "_id": "drafts.blogPost-universal-orlando-parks-with-kids",
+      "author": {
+        "_type": "author",
+        "name": "Plan Your Park"
+      },
+      "body": [
+        {
+          "_key": "03fe10c22dac",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "e49f836a71eb",
+              "_type": "span",
+              "marks": [],
+              "text": "Heads up: some ticket and gear links in this guide are affiliate links. If you book or buy through them, we may earn a commission at no extra cost to you. "
+            },
+            {
+              "_key": "afa289679f3f",
+              "_type": "span",
+              "marks": [
+                "19410f60ff63"
+              ],
+              "text": "See our affiliate disclosure"
+            },
+            {
+              "_key": "03aca87e47c5",
+              "_type": "span",
+              "marks": [],
+              "text": "."
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "19410f60ff63",
+              "_type": "link",
+              "href": "/affiliate-disclosure/"
+            }
+          ],
+          "style": "normal"
+        },
+        {
+          "_key": "a940ea53db3b",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "4315e5449eeb",
+              "_type": "span",
+              "marks": [],
+              "text": "Quick Answer: The 4 Universal Orlando Parks"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "afdfdd882770",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "f8896f195a01",
+              "_type": "span",
+              "marks": [],
+              "text": "Universal Orlando Resort has "
+            },
+            {
+              "_key": "22128decb4d8",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "four parks"
+            },
+            {
+              "_key": "87ebe8df99bb",
+              "_type": "span",
+              "marks": [],
+              "text": ": three theme parks and one water park. People often say \"Universal Studios\" for the whole resort, but Universal Studios Florida is just one of the four."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "bf16d6b7409b",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "398760daa21c",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Universal Studios Florida:"
+            },
+            {
+              "_key": "c0adc815954d",
+              "_type": "span",
+              "marks": [],
+              "text": " Minions, DreamWorks Land, The Simpsons and Diagon Alley. A strong first pick for younger kids."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "56f0eafd1bfe",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "72ceb5480177",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Universal Islands of Adventure:"
+            },
+            {
+              "_key": "69204de5996e",
+              "_type": "span",
+              "marks": [],
+              "text": " Seuss Landing, Hogsmeade, Jurassic Park and Marvel Super Hero Island. It has the widest spread, from a carousel to big coasters."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "26b3ecc78a37",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "717291561767",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Universal Epic Universe:"
+            },
+            {
+              "_key": "3d2d368900f3",
+              "_type": "span",
+              "marks": [],
+              "text": " the newest park, with SUPER NINTENDO WORLD, How to Train Your Dragon – Isle of Berk and Celestial Park. Most of its headline rides start at 40 inches."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "b6546dee2cd9",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "bb43e7dfd8e1",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Universal Volcano Bay (water park):"
+            },
+            {
+              "_key": "3a10969e36c1",
+              "_type": "span",
+              "marks": [],
+              "text": " "
+            },
+            {
+              "_key": "1dac22fd8033",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "closed right now."
+            },
+            {
+              "_key": "df8096691f49",
+              "_type": "span",
+              "marks": [],
+              "text": " Universal's park hours page says it is temporarily closed for maintenance, with a planned reopening on or before April 1, 2027."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "d2600bdc07ea",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "558e68e981a3",
+              "_type": "span",
+              "marks": [],
+              "text": "We checked every height, closure and holiday date below against Universal's official pages on "
+            },
+            {
+              "_key": "b3207b372e4c",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "November 23, 2026"
+            },
+            {
+              "_key": "9c5968fe67d0",
+              "_type": "span",
+              "marks": [],
+              "text": ". Rules change, so confirm in the Universal Orlando Resort app before you go. Want it filtered for your child? Open "
+            },
+            {
+              "_key": "17fce693ee8a",
+              "_type": "span",
+              "marks": [
+                "3ec17729074f"
+              ],
+              "text": "Universal rides under 40 inches"
+            },
+            {
+              "_key": "210c98ec90e7",
+              "_type": "span",
+              "marks": [],
+              "text": " in our ride finder, or browse "
+            },
+            {
+              "_key": "2fb30fac5072",
+              "_type": "span",
+              "marks": [
+                "01e0ab3eec60"
+              ],
+              "text": "every Universal Orlando ride"
+            },
+            {
+              "_key": "eb7db9375532",
+              "_type": "span",
+              "marks": [],
+              "text": ". Still deciding between Universal and Disney? Start with our "
+            },
+            {
+              "_key": "0cce4fcd7d33",
+              "_type": "span",
+              "marks": [
+                "ae8e37362ae9"
+              ],
+              "text": "park chooser"
+            },
+            {
+              "_key": "3f011c2f1030",
+              "_type": "span",
+              "marks": [],
+              "text": "."
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "3ec17729074f",
+              "_type": "link",
+              "href": "/rides/for/universal-orlando-under-40/"
+            },
+            {
+              "_key": "01e0ab3eec60",
+              "_type": "link",
+              "href": "/rides/for/universal-orlando-all/"
+            },
+            {
+              "_key": "ae8e37362ae9",
+              "_type": "link",
+              "href": "/parks/"
+            }
+          ],
+          "style": "normal"
+        },
+        {
+          "_key": "415252a77e6b",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "7d260ae38df7",
+              "_type": "span",
+              "marks": [],
+              "text": "How to Read This Guide"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "313ea2ac61f9",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "eed23acf6cca",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "\"No minimum height\""
+            },
+            {
+              "_key": "e84e98ff59ad",
+              "_type": "span",
+              "marks": [],
+              "text": " means Universal's ride page lists no minimum. Universal's pages are the final word, so also check the sign at each ride entrance."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "e7b86d26f021",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "3a7529760888",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Under 48 inches usually means an adult rides too."
+            },
+            {
+              "_key": "24abc4e99381",
+              "_type": "span",
+              "marks": [],
+              "text": " Universal's height page says children under 48 inches must ride with a supervising companion on most of the rides below."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "be17dd8dcdae",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "1eb68fd7d854",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Heights are minimums, not readiness."
+            },
+            {
+              "_key": "26e4c5954bba",
+              "_type": "span",
+              "marks": [],
+              "text": " A child can be tall enough and still not enjoy the dark, the noise or the drops. We don't map ages to heights, because kids of the same age vary a lot."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "006c883c9ec1",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "b95b16a286a9",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Child Swap helps when your party is split."
+            },
+            {
+              "_key": "a2db207d9f30",
+              "_type": "span",
+              "marks": [],
+              "text": " Universal's park services page says one adult can wait in a designated area with a child who can't or won't ride, then trade places once the rest of the group is off. Ask a ride attendant for instructions."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "fbb80550e604",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "e5610584c0fd",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Test seats"
+            },
+            {
+              "_key": "b4c526664626",
+              "_type": "span",
+              "marks": [],
+              "text": " are available at rides marked with an asterisk on Universal's height page, so you can check the fit before you queue."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "d3faf6cd7dcb",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "ddde84600471",
+              "_type": "span",
+              "marks": [],
+              "text": "For the complete chart, see our "
+            },
+            {
+              "_key": "966e8b9c438b",
+              "_type": "span",
+              "marks": [
+                "354cba034f9e"
+              ],
+              "text": "Universal height requirements guide"
+            },
+            {
+              "_key": "1b75fcf31c87",
+              "_type": "span",
+              "marks": [],
+              "text": "."
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "354cba034f9e",
+              "_type": "link",
+              "href": "/blog/universal-orlando-height-requirements/"
+            }
+          ],
+          "style": "normal"
+        },
+        {
+          "_key": "8a893d1ab0ed",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "713987d40403",
+              "_type": "span",
+              "marks": [],
+              "text": "Closed or Changed Right Now (Checked November 23, 2026)"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "9e0735ea01c9",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "41a7db73dc41",
+              "_type": "span",
+              "marks": [],
+              "text": "Older guides are out of date on these, so check this list first. All dates come from Universal's park hours page on November 23, 2026:"
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "750fd99fa96e",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "0c45e8ea9d8a",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Universal Volcano Bay:"
+            },
+            {
+              "_key": "faba3186ec63",
+              "_type": "span",
+              "marks": [],
+              "text": " closed for maintenance, with a planned reopening on or before April 1, 2027."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "22200586eb08",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "7cdaadca3fd9",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Jurassic Park River Adventure (Islands of Adventure):"
+            },
+            {
+              "_key": "46bb972047f3",
+              "_type": "span",
+              "marks": [],
+              "text": " closed since January 5, 2026. Universal now says it will reopen on January 27, 2027 (checked December 7, 2026)."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "d0db99999e5c",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "d5b6ec907724",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Dudley Do-Right's Ripsaw Falls (Islands of Adventure):"
+            },
+            {
+              "_key": "d98b7b52f73e",
+              "_type": "span",
+              "marks": [],
+              "text": " closed January 4 to January 8, 2027 (Universal's park hours page, checked December 7, 2026)."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "5942c3ffa31e",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "fd4b384f4dbd",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Monsters Unchained: The Frankenstein Experiment (Epic Universe):"
+            },
+            {
+              "_key": "55ab4da964ed",
+              "_type": "span",
+              "marks": [],
+              "text": " closed December 11 to December 15, 2026."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "766a4e264b8f",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "db39a0eef99b",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Po Live! (Universal Studios Florida):"
+            },
+            {
+              "_key": "ca146acb0af2",
+              "_type": "span",
+              "marks": [],
+              "text": " listed as a temporary closure starting October 3, 2026."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "5589640bb05a",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "37bb838c4442",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Coming up in early 2027:"
+            },
+            {
+              "_key": "6399ad83904b",
+              "_type": "span",
+              "marks": [],
+              "text": " Popeye & Bluto's Bilge-Rat Barges (January 9 to February 2), Fyre Drill (January 25 to February 4) and Harry Potter and the Forbidden Journey (February 8 to February 19)."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "aa4d03288e2d",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "6cd8779905b0",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Gone from the list:"
+            },
+            {
+              "_key": "7b9f6e86690f",
+              "_type": "span",
+              "marks": [],
+              "text": " Fast & Furious – Supercharged and Hollywood Rip Ride Rockit no longer appear on Universal's ride height page, so don't plan around them."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "2424f86b5c96",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "d100dda2ed38",
+              "_type": "span",
+              "marks": [],
+              "text": "Universal Studios Florida with Kids"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "2caf7e891505",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "3a1ee818fee4",
+              "_type": "span",
+              "marks": [],
+              "text": "Universal Studios Florida is an easy first Universal park for younger kids. DreamWorks Land, Minion Land and Springfield are close together, and several rides have no minimum height. Browse "
+            },
+            {
+              "_key": "cfd3e05ed76b",
+              "_type": "span",
+              "marks": [
+                "3f7742ec4d1c"
+              ],
+              "text": "Universal Studios rides under 40 inches"
+            },
+            {
+              "_key": "04fdeeaadc61",
+              "_type": "span",
+              "marks": [],
+              "text": " or "
+            },
+            {
+              "_key": "ad8d513ae1cc",
+              "_type": "span",
+              "marks": [
+                "acffa8ff58fc"
+              ],
+              "text": "all Universal Studios rides"
+            },
+            {
+              "_key": "98c54ac10404",
+              "_type": "span",
+              "marks": [],
+              "text": ", or see the "
+            },
+            {
+              "_key": "81091df916c8",
+              "_type": "span",
+              "marks": [
+                "535619db0076"
+              ],
+              "text": "Universal Studios Florida park page"
+            },
+            {
+              "_key": "ee108034d6ab",
+              "_type": "span",
+              "marks": [],
+              "text": "."
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "3f7742ec4d1c",
+              "_type": "link",
+              "href": "/rides/for/universal-studios-under-40/"
+            },
+            {
+              "_key": "acffa8ff58fc",
+              "_type": "link",
+              "href": "/rides/for/universal-studios-all/"
+            },
+            {
+              "_key": "535619db0076",
+              "_type": "link",
+              "href": "/parks/universal-studios-florida/"
+            }
+          ],
+          "style": "normal"
+        },
+        {
+          "_key": "d48b1c40b1ee",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "14d8e0e89a18",
+              "_type": "span",
+              "marks": [],
+              "text": "No minimum height"
+            }
+          ],
+          "markDefs": [],
+          "style": "h3"
+        },
+        {
+          "_key": "68b2500c140f",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "26d50de7ec98",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Illumination's Villain-Con Minion Blast:"
+            },
+            {
+              "_key": "6ba120dc7bf5",
+              "_type": "span",
+              "marks": [],
+              "text": " supervising companion required under 48 inches. Universal says no hand-held infants."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "ddd7f5d03041",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "381813223b1f",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Kang & Kodos' Twirl 'n' Hurl:"
+            },
+            {
+              "_key": "d31b80250bfc",
+              "_type": "span",
+              "marks": [],
+              "text": " no minimum height; supervising companion under 48 inches."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "a2e1244bb9d6",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "7136ede4ed71",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "DreamWorks Land play areas:"
+            },
+            {
+              "_key": "255ba6531051",
+              "_type": "span",
+              "marks": [],
+              "text": " Universal lists Po's Kung Fu Training Camp and King Harold's Swamp Symphony, plus Shrek, Fiona and Donkey meeting guests outside Shrek's cottage."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "a192a273fe3f",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "8f762ae9c698",
+              "_type": "span",
+              "marks": [],
+              "text": "Low height minimums"
+            }
+          ],
+          "markDefs": [],
+          "style": "h3"
+        },
+        {
+          "_key": "f14332227e17",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "78e8de11e25d",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "E.T. Adventure:"
+            },
+            {
+              "_key": "7ac0cc2f3f9d",
+              "_type": "span",
+              "marks": [],
+              "text": " 34 inches."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "837f9c58d048",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "30ace677bbdb",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Trolls Trollercoaster:"
+            },
+            {
+              "_key": "5f8f70dc8fab",
+              "_type": "span",
+              "marks": [],
+              "text": " 36 inches. Universal calls it a family-friendly coaster."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "ded76dc54ca5",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "4c2242beb262",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Despicable Me Minion Mayhem:"
+            },
+            {
+              "_key": "e9e39d817138",
+              "_type": "span",
+              "marks": [],
+              "text": " 40 inches. Universal says guests under 40 inches can experience it from an adjacent stationary seat, which is a nice option for smaller siblings."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "89042f11342c",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "8eea389a2431",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "The Simpsons Ride, Race Through New York Starring Jimmy Fallon and TRANSFORMERS: The Ride-3D:"
+            },
+            {
+              "_key": "21c4f91bf2fd",
+              "_type": "span",
+              "marks": [],
+              "text": " 40 inches each."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "35979869a263",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "5cf4e4cfccb4",
+              "_type": "span",
+              "marks": [],
+              "text": "Bigger-kid rides"
+            }
+          ],
+          "markDefs": [],
+          "style": "h3"
+        },
+        {
+          "_key": "540e07aa9619",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "d318a028163d",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Harry Potter and the Escape from Gringotts and MEN IN BLACK Alien Attack:"
+            },
+            {
+              "_key": "f114aea36db0",
+              "_type": "span",
+              "marks": [],
+              "text": " 42 inches."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "47a8f7c89827",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "f39d28a588aa",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Revenge of the Mummy:"
+            },
+            {
+              "_key": "943e3ad60cab",
+              "_type": "span",
+              "marks": [],
+              "text": " 48 inches."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "bf91466bb175",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "c9eb78c3eb27",
+              "_type": "span",
+              "marks": [],
+              "text": "Islands of Adventure with Kids"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "df01d1ca66e7",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "422d2c80e33e",
+              "_type": "span",
+              "marks": [],
+              "text": "Islands of Adventure has the widest range, so it works for mixed-height families. Seuss Landing is the little-kid anchor, and the big coasters are in other lands. Browse "
+            },
+            {
+              "_key": "3d54f8ec35c7",
+              "_type": "span",
+              "marks": [
+                "734de20e381d"
+              ],
+              "text": "Islands of Adventure rides under 40 inches"
+            },
+            {
+              "_key": "523daf84867c",
+              "_type": "span",
+              "marks": [],
+              "text": " or the "
+            },
+            {
+              "_key": "5df1b41c63df",
+              "_type": "span",
+              "marks": [
+                "0053810a2a3a"
+              ],
+              "text": "Islands of Adventure park page"
+            },
+            {
+              "_key": "f9d8b01afee5",
+              "_type": "span",
+              "marks": [],
+              "text": "."
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "734de20e381d",
+              "_type": "link",
+              "href": "/rides/for/islands-of-adventure-under-40/"
+            },
+            {
+              "_key": "0053810a2a3a",
+              "_type": "link",
+              "href": "/parks/islands-of-adventure/"
+            }
+          ],
+          "style": "normal"
+        },
+        {
+          "_key": "d2bf51243d38",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "5feb5a2a358a",
+              "_type": "span",
+              "marks": [],
+              "text": "No minimum height"
+            }
+          ],
+          "markDefs": [],
+          "style": "h3"
+        },
+        {
+          "_key": "476cdad9ce32",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "4853f7b504d3",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Caro-Seuss-el, One Fish, Two Fish, Red Fish, Blue Fish and Storm Force Accelatron:"
+            },
+            {
+              "_key": "3207a9b3781a",
+              "_type": "span",
+              "marks": [],
+              "text": " no minimum height on Universal's pages; supervising companion under 48 inches."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "335ccccea0b1",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "9e0d9faf7edf",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "If I Ran the Zoo:"
+            },
+            {
+              "_key": "37e7402dfede",
+              "_type": "span",
+              "marks": [],
+              "text": " a Seuss Landing play area."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "9b38b8bfbceb",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "bfe0e5aa57f7",
+              "_type": "span",
+              "marks": [],
+              "text": "Low height minimums (36 inches)"
+            }
+          ],
+          "markDefs": [],
+          "style": "h3"
+        },
+        {
+          "_key": "96b0c9f56e4a",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "7a5dd602b388",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "The Cat in the Hat"
+            },
+            {
+              "_key": "902027c98648",
+              "_type": "span",
+              "marks": [],
+              "text": " and "
+            },
+            {
+              "_key": "222613d48897",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "The High in the Sky Seuss Trolley Train Ride!"
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "46580588c86a",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "2df85c8ce36a",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Flight of the Hippogriff"
+            },
+            {
+              "_key": "98edc5aed932",
+              "_type": "span",
+              "marks": [],
+              "text": " in Hogsmeade."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "10f1ae72f01e",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "5bd7f1672349",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Skull Island: Reign of Kong."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "b2a9f40c5261",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "c344b0f4f8b4",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Pteranodon Flyers:"
+            },
+            {
+              "_key": "5f269bee0b30",
+              "_type": "span",
+              "marks": [],
+              "text": " Universal says it is designed for children 36 to 56 inches tall, and guests over 56 inches can ride only with a child who meets that range."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "616964cba1d3",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "99a0cc106c7a",
+              "_type": "span",
+              "marks": [],
+              "text": "Bigger-kid rides"
+            }
+          ],
+          "markDefs": [],
+          "style": "h3"
+        },
+        {
+          "_key": "3159957bc9e6",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "9309c3fde530",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "The Amazing Adventures of Spider-Man:"
+            },
+            {
+              "_key": "7ae43d5581d9",
+              "_type": "span",
+              "marks": [],
+              "text": " 40 inches."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "e3bd511423fb",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "d924af82e1f9",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Popeye & Bluto's Bilge-Rat Barges:"
+            },
+            {
+              "_key": "8e56db345c2b",
+              "_type": "span",
+              "marks": [],
+              "text": " 42 inches. "
+            },
+            {
+              "_key": "0339c2b970ef",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Jurassic Park River Adventure"
+            },
+            {
+              "_key": "c6de4b106466",
+              "_type": "span",
+              "marks": [],
+              "text": " is also 42 inches but is closed until January 27, 2027."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "9de39786f705",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "293685e6387d",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Dudley Do-Right's Ripsaw Falls:"
+            },
+            {
+              "_key": "1331803ed23b",
+              "_type": "span",
+              "marks": [],
+              "text": " 44 inches. Closed January 4 to January 8, 2027."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "1f09b5d5fd47",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "9eefcd680412",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Hagrid's Magical Creatures Motorbike Adventure and Harry Potter and the Forbidden Journey:"
+            },
+            {
+              "_key": "c1d7399af5ad",
+              "_type": "span",
+              "marks": [],
+              "text": " 48 inches."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "3443bed8588a",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "318a748eaff0",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Jurassic World VelociCoaster:"
+            },
+            {
+              "_key": "20196d10ea57",
+              "_type": "span",
+              "marks": [],
+              "text": " 51 inches. "
+            },
+            {
+              "_key": "a5d03c7263ae",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Doctor Doom's Fearfall:"
+            },
+            {
+              "_key": "185e3d641347",
+              "_type": "span",
+              "marks": [],
+              "text": " 52 inches. "
+            },
+            {
+              "_key": "e968065cefae",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "The Incredible Hulk Coaster:"
+            },
+            {
+              "_key": "73f4824f2479",
+              "_type": "span",
+              "marks": [],
+              "text": " 54 inches."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "d1f3efe336e1",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "faf2189d63df",
+              "_type": "span",
+              "marks": [],
+              "text": "Epic Universe with Kids"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "bbce610275d3",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "62a2213c21b2",
+              "_type": "span",
+              "marks": [],
+              "text": "Epic Universe has only two rides with no minimum height, but its 34-inch and 40-inch rides open up a lot once your child gets there. Browse "
+            },
+            {
+              "_key": "92588f37edfa",
+              "_type": "span",
+              "marks": [
+                "049ffbbddd16"
+              ],
+              "text": "Epic Universe rides under 40 inches"
+            },
+            {
+              "_key": "83ecb841f4d5",
+              "_type": "span",
+              "marks": [],
+              "text": " or the "
+            },
+            {
+              "_key": "6676f4d7851b",
+              "_type": "span",
+              "marks": [
+                "939551c098ca"
+              ],
+              "text": "Epic Universe park page"
+            },
+            {
+              "_key": "7f7b250a3ba6",
+              "_type": "span",
+              "marks": [],
+              "text": "."
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "049ffbbddd16",
+              "_type": "link",
+              "href": "/rides/for/epic-universe-under-40/"
+            },
+            {
+              "_key": "939551c098ca",
+              "_type": "link",
+              "href": "/parks/epic-universe/"
+            }
+          ],
+          "style": "normal"
+        },
+        {
+          "_key": "a38f91b1c355",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "a174003359ee",
+              "_type": "span",
+              "marks": [],
+              "text": "No minimum height"
+            }
+          ],
+          "markDefs": [],
+          "style": "h3"
+        },
+        {
+          "_key": "f6c3aa0cefc2",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "c236cf8ebf65",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Constellation Carousel"
+            },
+            {
+              "_key": "be86c4f63fb0",
+              "_type": "span",
+              "marks": [],
+              "text": " (Celestial Park) and "
+            },
+            {
+              "_key": "951cbf09c6e2",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Fyre Drill"
+            },
+            {
+              "_key": "08ef53449637",
+              "_type": "span",
+              "marks": [],
+              "text": " (Isle of Berk): no height requirement; supervising companion under 48 inches. Universal says hand-held infants are not permitted on either."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "d4bab61e0a3f",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "bc4c13f3fec8",
+              "_type": "span",
+              "marks": [],
+              "text": "Low height minimums"
+            }
+          ],
+          "markDefs": [],
+          "style": "h3"
+        },
+        {
+          "_key": "3b94d54900f2",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "73e325485611",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Yoshi's Adventure:"
+            },
+            {
+              "_key": "a2b07eda1aed",
+              "_type": "span",
+              "marks": [],
+              "text": " 34 inches."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "5d7301eb13e9",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "a0984804bb16",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "40 inches:"
+            },
+            {
+              "_key": "884c567859b7",
+              "_type": "span",
+              "marks": [],
+              "text": " Mario Kart: Bowser's Challenge, Mine-Cart Madness, Hiccup's Wing Gliders, Harry Potter and the Battle at the Ministry and Curse of the Werewolf."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "69bed5497333",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "e2504341336a",
+              "_type": "span",
+              "marks": [],
+              "text": "Bigger-kid rides"
+            }
+          ],
+          "markDefs": [],
+          "style": "h3"
+        },
+        {
+          "_key": "d4ebe9293c29",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "39fdcc4b82b5",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "48 inches:"
+            },
+            {
+              "_key": "89ffcdeaddbd",
+              "_type": "span",
+              "marks": [],
+              "text": " Stardust Racers, Dragon Racer's Rally and Monsters Unchained: The Frankenstein Experiment (closed December 11 to 15, 2026)."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "a699dc5e1be4",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "77294673808f",
+              "_type": "span",
+              "marks": [],
+              "text": "Planning a full Epic day? See "
+            },
+            {
+              "_key": "b5bf6593c0ff",
+              "_type": "span",
+              "marks": [
+                "6504df810fb7"
+              ],
+              "text": "all Epic Universe rides ranked for kids"
+            },
+            {
+              "_key": "61f7b71d643c",
+              "_type": "span",
+              "marks": [],
+              "text": " and our "
+            },
+            {
+              "_key": "c143ba926710",
+              "_type": "span",
+              "marks": [
+                "4404596708ff"
+              ],
+              "text": "Epic Universe 1-day plan"
+            },
+            {
+              "_key": "207140977ef1",
+              "_type": "span",
+              "marks": [],
+              "text": "."
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "6504df810fb7",
+              "_type": "link",
+              "href": "/blog/epic-universe-rides-ranked-guide/"
+            },
+            {
+              "_key": "4404596708ff",
+              "_type": "link",
+              "href": "/blog/epic-universe-1-day-plan/"
+            }
+          ],
+          "style": "normal"
+        },
+        {
+          "_key": "a75c9e6a9870",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "f39d30c173d7",
+              "_type": "span",
+              "marks": [],
+              "text": "Volcano Bay with Kids (When It Reopens)"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "e6262959cc46",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "9860b66a50bc",
+              "_type": "span",
+              "marks": [],
+              "text": "Volcano Bay is closed for maintenance until a planned reopening on or before April 1, 2027, per Universal's park hours page on November 23, 2026. For a spring trip, Universal's height page lists these kid areas and rules:"
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "6277819a8120",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "90ac854b3adb",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Tot Tiki Reef:"
+            },
+            {
+              "_key": "534b28b7cf2c",
+              "_type": "span",
+              "marks": [],
+              "text": " designed for children under 48 inches."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "e82df42b7cdb",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "1ec473ca584e",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Runamukka Reef:"
+            },
+            {
+              "_key": "694cf65a13f5",
+              "_type": "span",
+              "marks": [],
+              "text": " designed for children under 54 inches."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "3ec4985d1527",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "6ce8b87e12a5",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Life vests:"
+            },
+            {
+              "_key": "7fa779e6e85f",
+              "_type": "span",
+              "marks": [],
+              "text": " children under 48 inches must wear a U.S. Coast Guard-approved life vest at Waturi Beach, The Reef and Puka Uli Lagoon."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "343ea4ffe7ad",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "5d62b963338c",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Most slides start at 42 or 48 inches."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "6ec7b1b7bbc5",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "59a8b33451ef",
+              "_type": "span",
+              "marks": [],
+              "text": "Which Universal Park Fits Your Kids? (By Height)"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "ac286286b9e2",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "b46cfa763ca0",
+              "_type": "span",
+              "marks": [],
+              "text": "Here is a simple way to choose, based on the official minimums above (checked November 23, 2026):"
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "464793ef5de9",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "6292d062e978",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Under 34 inches:"
+            },
+            {
+              "_key": "42f34bdce1dd",
+              "_type": "span",
+              "marks": [],
+              "text": " Universal Studios Florida or Islands of Adventure. Both have several no-minimum rides, and kids under 40 inches can experience Minion Mayhem from a stationary seat. Epic Universe has two no-minimum rides on Universal's height page."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "6be68e59a787",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "14a560a43d76",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "34 to 35 inches:"
+            },
+            {
+              "_key": "fc1c5aa2a1b2",
+              "_type": "span",
+              "marks": [],
+              "text": " add E.T. Adventure and Yoshi's Adventure."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "809c0c330d64",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "c36648f80218",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "36 to 39 inches:"
+            },
+            {
+              "_key": "d8df99cb424e",
+              "_type": "span",
+              "marks": [],
+              "text": " Islands of Adventure gets much better (Seuss rides, Flight of the Hippogriff, Kong, Pteranodon Flyers), plus Trolls Trollercoaster at Universal Studios Florida. Try our "
+            },
+            {
+              "_key": "3781e5316a51",
+              "_type": "span",
+              "marks": [
+                "bda50a1bbec6"
+              ],
+              "text": "Islands of Adventure calm rides under 40 inches"
+            },
+            {
+              "_key": "2a66f101acfe",
+              "_type": "span",
+              "marks": [],
+              "text": "."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [
+            {
+              "_key": "bda50a1bbec6",
+              "_type": "link",
+              "href": "/rides/for/islands-of-adventure-calm-under-40/"
+            }
+          ],
+          "style": "normal"
+        },
+        {
+          "_key": "044251a2f5f4",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "e55180a186c8",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "40 to 47 inches:"
+            },
+            {
+              "_key": "72b1514d6cfa",
+              "_type": "span",
+              "marks": [],
+              "text": " all three theme parks work, and Epic Universe becomes a strong pick."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "377c462571b2",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "6958db345286",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "48 inches and up:"
+            },
+            {
+              "_key": "c2116320735c",
+              "_type": "span",
+              "marks": [],
+              "text": " everything except the tallest coasters (VelociCoaster at 51, Doctor Doom's Fearfall at 52 and The Incredible Hulk Coaster at 54). See "
+            },
+            {
+              "_key": "3a30dcf08c6a",
+              "_type": "span",
+              "marks": [
+                "5237e323fe42"
+              ],
+              "text": "Universal rides for kids 48 inches and up"
+            },
+            {
+              "_key": "928d870aabb9",
+              "_type": "span",
+              "marks": [],
+              "text": "."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [
+            {
+              "_key": "5237e323fe42",
+              "_type": "link",
+              "href": "/rides/for/universal-orlando-48/"
+            }
+          ],
+          "style": "normal"
+        },
+        {
+          "_key": "baad4050f4b8",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "844b79f08dab",
+              "_type": "span",
+              "marks": [],
+              "text": "Holidays at Universal Orlando 2026 with Kids"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "056af08617b5",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "5545294bde9b",
+              "_type": "span",
+              "marks": [],
+              "text": "Universal's holidays page says Holidays at Universal Orlando runs "
+            },
+            {
+              "_key": "028087245588",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "November 14, 2026 to January 3, 2027"
+            },
+            {
+              "_key": "ad2c055cffd8",
+              "_type": "span",
+              "marks": [],
+              "text": ", and it is included with a theme park ticket or pass (blockout dates and restrictions apply). Here is what's where, per Universal's holidays page, parade page and its November 11, 2026 press release:"
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "6806a0c6e486",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "80e0a3a110f8",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Universal Studios Florida:"
+            },
+            {
+              "_key": "0f5f8ed1135d",
+              "_type": "span",
+              "marks": [],
+              "text": " Universal's Holiday Parade featuring Macy's runs each night, with giant balloons, Minions and characters from Shrek and Madagascar. Universal says it ends with a Christmas tree lighting led by Santa."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "926b42dd6802",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "93dd8a60cafd",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Islands of Adventure:"
+            },
+            {
+              "_key": "c2c5cfbe907a",
+              "_type": "span",
+              "marks": [],
+              "text": " Grinchmas in Seuss Landing, with the Grinchmas Who-liday Spectacular stage show and a chance to meet the Grinch. Hogsmeade adds The Magic of Christmas at Hogwarts Castle, a projection show on the castle."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "f71e26830a8c",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "9e44861ea4c0",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Epic Universe:"
+            },
+            {
+              "_key": "9108d08f4404",
+              "_type": "span",
+              "marks": [],
+              "text": " holiday décor in SUPER NINTENDO WORLD, Snoggletog in How to Train Your Dragon – Isle of Berk, and Christmas trees in Celestial Park."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "b58ec956c99c",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "03e81f1ecd89",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Christmas in The Wizarding World of Harry Potter"
+            },
+            {
+              "_key": "6afa63cac1f1",
+              "_type": "span",
+              "marks": [],
+              "text": " runs in all three wizarding lands: Diagon Alley, Hogsmeade and the Ministry of Magic."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "478be605c013",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "c3dfcbdb4ef1",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Extras that cost more:"
+            },
+            {
+              "_key": "f56e9bb0cbbd",
+              "_type": "span",
+              "marks": [],
+              "text": " The Grinch & Friends Character Breakfast at Circus McGurkus Cafe Stoo-pendous needs a reservation and same-day Islands of Adventure admission. The Universal Holiday Tour runs on select dates from November 14, 2026 to January 2, 2027 and includes a Grinch meet and greet."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "a80e93be6060",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "a3024d3d9ad3",
+              "_type": "span",
+              "marks": [],
+              "text": "Holiday tips for families: parade and show times are in the Universal app, so check them the morning you go. Universal also notes that ticket prices and availability vary by day, so compare dates before you lock in a holiday week. If your trip lands between December 11 and 15, remember that Monsters Unchained is closed, and Jurassic Park River Adventure stays closed until January 27, 2027."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "358608b45cec",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "381faea71b8a",
+              "_type": "span",
+              "marks": [],
+              "text": "Tickets: One Park per Day or Park-to-Park?"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "fcdb3114a946",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "ccd98e6d831f",
+              "_type": "span",
+              "marks": [],
+              "text": "Universal's ticket FAQ (checked November 23, 2026) describes two main types:"
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "dc794f9fdd0f",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "a583747c005c",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "One-Park-Per-Day:"
+            },
+            {
+              "_key": "7f739f65a12b",
+              "_type": "span",
+              "marks": [],
+              "text": " one park each day, including Epic Universe, Universal Studios Florida, Islands of Adventure or Volcano Bay."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "a8a4de68d2ae",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "2e69d8938ea6",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Park-to-Park:"
+            },
+            {
+              "_key": "9bcb9aea2154",
+              "_type": "span",
+              "marks": [],
+              "text": " move between parks on the same day. Universal says Park-to-Park is available at every Universal Orlando theme park, including Epic Universe. With Park-to-Park access to Islands of Adventure and Universal Studios Florida, you can also ride the Hogwarts Express between Hogsmeade and Diagon Alley. Universal's height page doesn't list a minimum height for the train, which makes it a great little-kid \"ride.\""
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "9f129a177a32",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "cdcd77e8aef9",
+              "_type": "span",
+              "marks": [],
+              "text": "With young kids, one park per day is often plenty. Park-to-Park is most useful if you want the Hogwarts Express or plan to split nap breaks across parks. For Epic-specific options, read our "
+            },
+            {
+              "_key": "6f00c496c478",
+              "_type": "span",
+              "marks": [
+                "a28b9490d063"
+              ],
+              "text": "Epic Universe tickets guide"
+            },
+            {
+              "_key": "dd992e56e3d7",
+              "_type": "span",
+              "marks": [],
+              "text": ", and compare current offers on our "
+            },
+            {
+              "_key": "096d136b567a",
+              "_type": "span",
+              "marks": [
+                "e18547fb0058"
+              ],
+              "text": "Universal and Orlando deals page"
+            },
+            {
+              "_key": "b3eda8d5bdc8",
+              "_type": "span",
+              "marks": [],
+              "text": "."
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "a28b9490d063",
+              "_type": "link",
+              "href": "/blog/epic-universe-tickets-guide/"
+            },
+            {
+              "_key": "e18547fb0058",
+              "_type": "link",
+              "href": "/deals/"
+            }
+          ],
+          "style": "normal"
+        },
+        {
+          "_key": "98b0832117bc",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "f674387728e6",
+              "_type": "span",
+              "marks": [],
+              "text": "Practical Tips for Universal with Little Kids"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "205a29dd5da0",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "6d9e58e0cc66",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Pick one anchor land per park."
+            },
+            {
+              "_key": "685eca90833b",
+              "_type": "span",
+              "marks": [],
+              "text": " Seuss Landing, DreamWorks Land and Minion Land, and Celestial Park all give you rides and room to roam close together."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "6805b0f74106",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "4873bdeb545a",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Use Child Swap"
+            },
+            {
+              "_key": "eb55f5a15721",
+              "_type": "span",
+              "marks": [],
+              "text": " on the bigger rides so adults can take turns."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "fc8b90ff76f7",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "d514edbb8077",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Pack dry clothes for the water rides."
+            },
+            {
+              "_key": "9ad1d86f5613",
+              "_type": "span",
+              "marks": [],
+              "text": " Universal's own pages say you'll be \"really wet\" on Popeye & Bluto's Bilge-Rat Barges and to \"plan to get very, very wet\" on Dudley Do-Right's Ripsaw Falls."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "ae298f6ae95e",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "039eb70770d4",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Check the closure list the night before."
+            },
+            {
+              "_key": "62f9ad05f503",
+              "_type": "span",
+              "marks": [],
+              "text": " The dates above can shift, and Universal's park hours page is the source."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "bafbf728f439",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "1352a0d5ab0f",
+              "_type": "span",
+              "marks": [],
+              "text": "Gear that helps (affiliate links may apply): a "
+            },
+            {
+              "_key": "3936963ea02c",
+              "_type": "span",
+              "marks": [
+                "a3d34435c83e"
+              ],
+              "text": "kids' rain poncho"
+            },
+            {
+              "_key": "a9b6659399bb",
+              "_type": "span",
+              "marks": [],
+              "text": ", a "
+            },
+            {
+              "_key": "d736526c8534",
+              "_type": "span",
+              "marks": [
+                "15bce7f56e6f"
+              ],
+              "text": "waterproof phone pouch"
+            },
+            {
+              "_key": "f5ef0eb11413",
+              "_type": "span",
+              "marks": [],
+              "text": " for the water rides, and a "
+            },
+            {
+              "_key": "ad266b1aef16",
+              "_type": "span",
+              "marks": [
+                "22c81061319c"
+              ],
+              "text": "lightweight travel stroller"
+            },
+            {
+              "_key": "4021c9ea685a",
+              "_type": "span",
+              "marks": [],
+              "text": "."
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "a3d34435c83e",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B0CP74JJ3Z?tag=planyourpar0a-20"
+            },
+            {
+              "_key": "15bce7f56e6f",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B0BTHVCV49?tag=planyourpar0a-20"
+            },
+            {
+              "_key": "22c81061319c",
+              "_type": "link",
+              "href": "https://www.amazon.com/dp/B00O20OCVC?tag=planyourpar0a-20"
+            }
+          ],
+          "style": "normal"
+        },
+        {
+          "_key": "7fd478e67f46",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "8e8c329ec47d",
+              "_type": "span",
+              "marks": [],
+              "text": "Still choosing between resorts? Our "
+            },
+            {
+              "_key": "c8fd46291058",
+              "_type": "span",
+              "marks": [
+                "4430dc1d2116"
+              ],
+              "text": "Disney vs. Universal with kids guide"
+            },
+            {
+              "_key": "50acb69d021e",
+              "_type": "span",
+              "marks": [],
+              "text": " compares the two."
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "4430dc1d2116",
+              "_type": "link",
+              "href": "/blog/disney-vs-universal-with-kids-2026/"
+            }
+          ],
+          "style": "normal"
+        },
+        {
+          "_key": "a6ef5d2f6b91",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "710983558750",
+              "_type": "span",
+              "marks": [],
+              "text": "FAQ"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "aef897e17074",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "a7cb203ed4c3",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "What are the 4 parks at Universal Orlando?"
+            },
+            {
+              "_key": "81b92a9de9a7",
+              "_type": "span",
+              "marks": [],
+              "text": " Universal Studios Florida, Universal Islands of Adventure and Universal Epic Universe are the three theme parks. Universal Volcano Bay is the water park, and it is closed for maintenance until a planned reopening on or before April 1, 2027 (checked November 23, 2026)."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "800f743d278c",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "08748b92eed3",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "How many parks are in Universal Orlando?"
+            },
+            {
+              "_key": "0981c8758e48",
+              "_type": "span",
+              "marks": [],
+              "text": " Four: three theme parks and one water park. Universal CityWalk is a dining and entertainment district, not a park."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "cc478bdac632",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "f7b85cef1345",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "What parks are at Universal Studios?"
+            },
+            {
+              "_key": "463e4f8cf859",
+              "_type": "span",
+              "marks": [],
+              "text": " If you mean the Orlando resort, the parks are Universal Studios Florida, Islands of Adventure, Epic Universe and Volcano Bay. Universal Studios Florida is the name of just one of them."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "6644c0188790",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "dca129a7f9d9",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Which Universal Orlando park is best for young kids?"
+            },
+            {
+              "_key": "75ee994b4b3b",
+              "_type": "span",
+              "marks": [],
+              "text": " Universal Studios Florida and Islands of Adventure have the most rides with no minimum height. For a child who is 36 to 39 inches tall, Islands of Adventure has the most options. Once a child reaches 40 inches, Epic Universe opens up."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "5132c8e74459",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "6a44db0a3523",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Is Epic Universe good for little kids?"
+            },
+            {
+              "_key": "a44e9ef3a4e4",
+              "_type": "span",
+              "marks": [],
+              "text": " Yes, though it is better once a child reaches 40 inches. Constellation Carousel and Fyre Drill have no height requirement, and Yoshi's Adventure starts at 34 inches."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "018822deb6c0",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "0c349cfddf45",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "What can a child under 40 inches ride at Universal?"
+            },
+            {
+              "_key": "a4ebf11bd955",
+              "_type": "span",
+              "marks": [],
+              "text": " No-minimum rides like Caro-Seuss-el, One Fish, Two Fish, Red Fish, Blue Fish, Kang & Kodos' Twirl 'n' Hurl, Villain-Con Minion Blast, Constellation Carousel and Fyre Drill. Then add E.T. Adventure and Yoshi's Adventure at 34 inches and the 36-inch rides above. See the "
+            },
+            {
+              "_key": "6a37ff1559c3",
+              "_type": "span",
+              "marks": [
+                "b0337757e0c5"
+              ],
+              "text": "Universal rides under 40 inches"
+            },
+            {
+              "_key": "627cb11a9ade",
+              "_type": "span",
+              "marks": [],
+              "text": " list."
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "b0337757e0c5",
+              "_type": "link",
+              "href": "/rides/for/universal-orlando-under-40/"
+            }
+          ],
+          "style": "normal"
+        },
+        {
+          "_key": "3ef5b10b874b",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "18387baca03c",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Is Volcano Bay open in December 2026?"
+            },
+            {
+              "_key": "2f791bbb124c",
+              "_type": "span",
+              "marks": [],
+              "text": " No. Universal's park hours page (checked November 23, 2026) says it is closed for maintenance until a planned reopening on or before April 1, 2027."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "0d43e8cc1ab0",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "e7cec763c294",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Are the Universal holiday events included with a ticket?"
+            },
+            {
+              "_key": "24aa07308a07",
+              "_type": "span",
+              "marks": [],
+              "text": " Yes. Universal's holidays page says Holidays at Universal Orlando (November 14, 2026 to January 3, 2027) is included with a theme park ticket or pass, with blockout dates and restrictions for passes. The Grinch & Friends Character Breakfast and Universal Holiday Tour cost extra."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "10d99a115063",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "27bb06c20c13",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "What is Child Swap at Universal?"
+            },
+            {
+              "_key": "4423039bef51",
+              "_type": "span",
+              "marks": [],
+              "text": " One adult waits with a child who can't or won't ride, then trades places when the rest of the group is off the ride. Ask a ride attendant for details."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        }
+      ],
+      "categories": [
+        {
+          "slug": {
+            "_type": "slug",
+            "current": "universal-orlando"
+          },
+          "title": "Universal Orlando"
+        }
+      ],
+      "excerpt": "Universal Orlando parks with kids: what the 4 parks are, which fits your child's height, what's closed and the 2026 holiday events. Checked November 23, 2026.",
+      "heroImage": {
+        "alt": "A family of four walks hand in hand along a lagoon promenade toward a bronze ring-globe fountain, with palm trees, holiday garlands on lamp posts, and a sandstone fairytale castle and coaster track at sunset.",
+        "asset": {
+          "url": "https://cdn.sanity.io/images/hd7qwtcq/production/d5e270f9e8cd17bd6cef832de55de15c52813ac1-1376x768.jpg"
+        }
+      },
+      "publishedAt": "2026-11-23T16:32:51Z",
+      "readTime": 10,
+      "slug": {
+        "_type": "slug",
+        "current": "universal-orlando-parks-with-kids"
+      },
+      "tags": [
+        "Universal Orlando parks",
+        "Universal Orlando with kids",
+        "Universal Studios Florida",
+        "Islands of Adventure",
+        "Epic Universe"
+      ],
+      "title": "Universal Orlando Parks with Kids: Which of the 4 to Pick (2026)"
+    },
     "how-many-rides-orlando-theme-parks": {
       "_id": "drafts.blogPost-how-many-rides-orlando-theme-parks",
       "author": {
@@ -997,7 +6307,7 @@
               "_key": "c0f713440346",
               "_type": "span",
               "marks": [],
-              "text": " closed for maintenance. Universal's ride page says it reopens on December 17, 2026."
+              "text": " closed for maintenance. Universal's ride page says it will reopen on January 27, 2027. (Universal moved the reopening from December 17; checked December 7.)"
             }
           ],
           "level": 1,
@@ -2196,7 +7506,7 @@
               "_key": "04f19ea992a5",
               "_type": "span",
               "marks": [],
-              "text": " Jurassic Park River Adventure (reopens December 17) and Popeye & Bluto's Bilge-Rat Barges. "
+              "text": " Jurassic Park River Adventure (closed until January 27, 2027) and Popeye & Bluto's Bilge-Rat Barges. "
             },
             {
               "_key": "e8a5474d687b",
@@ -3272,7 +8582,7 @@
               "_key": "c74ff947ade3",
               "_type": "span",
               "marks": [],
-              "text": " 12 at Universal Studios Florida and 18 at Islands of Adventure, including Jurassic Park River Adventure, which reopens December 17, 2026."
+              "text": " 12 at Universal Studios Florida and 18 at Islands of Adventure, including Jurassic Park River Adventure, which is closed until January 27, 2027."
             }
           ],
           "markDefs": [],
@@ -3336,7 +8646,6 @@
           "url": "https://cdn.sanity.io/images/hd7qwtcq/production/9820c977dff950557a123ce5c5c9055d0d65009e-1376x768.jpg"
         }
       },
-      "publishedAt": "2026-11-30T15:00:00Z",
       "readTime": 12,
       "slug": {
         "_type": "slug",
@@ -3351,7 +8660,8 @@
         "SeaWorld Orlando rides",
         "Orlando with kids"
       ],
-      "title": "How Many Rides Are at Each Orlando Theme Park? 2026 Counts by Height"
+      "title": "How Many Rides Are at Each Orlando Theme Park? 2026 Counts by Height",
+      "publishedAt": "2026-11-30T15:00:00Z"
     },
     "disney-world-packing-list": {
       "_id": "drafts.disney-world-packing-list",
@@ -8741,6 +14051,29 @@
       "rideType": "Drop Tower",
       "slug": "ll-kid-power-towers",
       "thrillLevel": 2
+    },
+    {
+      "_id": "UzjbPEJ4gI65TQn8dT7iky",
+      "accessibility": [
+        "transfer-accessible",
+        "not-pregnant-safe",
+        "loud-audio",
+        "fog-effects",
+        "sudden-movements"
+      ],
+      "closureNote": "Temporarily closed for scheduled maintenance; Universal says it will reopen on January 27, 2027 (official park hours page and ride page, checked Dec 7, 2026).",
+      "description": "A boat tour with an 85-foot drop",
+      "heightRequirement": 42,
+      "image": null,
+      "isClosed": true,
+      "name": "Jurassic Park River Adventure",
+      "park": "Islands of Adventure",
+      "rideDuration": "7 min",
+      "rideType": "Boat Ride",
+      "slug": {
+        "current": "ioa-jurassic-river"
+      },
+      "thrillLevel": 4
     }
   ]
 }
