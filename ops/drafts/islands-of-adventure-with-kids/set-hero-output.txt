@@ -1,0 +1,3 @@
+asset image-f1e3ce7ff5f67d74c41ba3075d9cc34978601eb0-1376x768-jpg 1376 768
+{"transactionId":"TAQ2MJn6Gwm4FPcBqc0Xqo","results":[{"id":"drafts.blogPost-islands-of-adventure-with-kids-rides-by-height","operation":"update"}]}
+verify {"_type": "image", "alt": "A family of four, seen from behind, walks hand in hand across a stone bridge with garland-wrapped lamp posts and pink flower beds toward a bronze ring-globe sculpture, with a turquoise lagoon, a jungle island waterfall, a sandstone castle with coral and teal turrets, red coaster track and palm trees at sunset.", "asset": {"_ref": "image-f1e3ce7ff5f67d74c41ba3075d9cc34978601eb0-1376x768-jpg", "_type": "reference"}}

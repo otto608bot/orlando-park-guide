@@ -1,5 +1,5 @@
 # QA notes: islands-of-adventure-with-kids-rides-by-height (2026-12-07)
-Sanity draft: `drafts.blogPost-islands-of-adventure-with-kids-rides-by-height` (102 blocks, ~2,640 words, readTime 11). Not published. No hero yet (phase 2).
+Sanity draft: `drafts.blogPost-islands-of-adventure-with-kids-rides-by-height` (102 blocks, ~2,640 words, readTime 11). Not published. Hero set on the draft 2026-12-07 (phase 2, asset image-f1e3ce7ff5f67d74c41ba3075d9cc34978601eb0-1376x768-jpg).
 
 ## Sources (all accessed 2026-12-07, saved in `official/`)
 - Universal ride height requirements page (`uo-heights.txt`): every IOA height + supervising-companion rule + test-seat asterisks + Pteranodon 36–56" rule.
