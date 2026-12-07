@@ -1,0 +1,200 @@
+[
+ {
+  "_id": "ride-ioa-caro-seuss-el",
+  "closureNote": null,
+  "heightRequirement": 0,
+  "isClosed": null,
+  "name": "Caro-Seuss-el",
+  "park": "Islands of Adventure",
+  "rideType": "Carousel",
+  "s": "ioa-caro-seuss-el",
+  "thrillLevel": 1
+ },
+ {
+  "_id": "r5PBb5Nahg2bY9oktfqeKa",
+  "closureNote": null,
+  "heightRequirement": 52,
+  "isClosed": null,
+  "name": "Doctor Doom's Fearfall",
+  "park": "Islands of Adventure",
+  "rideType": "Drop Tower",
+  "s": "ioa-doom",
+  "thrillLevel": 5
+ },
+ {
+  "_id": "r5PBb5Nahg2bY9oktfqeXs",
+  "closureNote": null,
+  "heightRequirement": 44,
+  "isClosed": null,
+  "name": "Dudley Do-Right's Ripsaw Falls",
+  "park": "Islands of Adventure",
+  "rideType": "Log Flume",
+  "s": "ioa-dudley",
+  "thrillLevel": 4
+ },
+ {
+  "_id": "ride-ioa-flight-of-the-hippogriff",
+  "closureNote": null,
+  "heightRequirement": 36,
+  "isClosed": null,
+  "name": "Flight of the Hippogriff",
+  "park": "Islands of Adventure",
+  "rideType": "Family Coaster",
+  "s": "ioa-hippogriff",
+  "thrillLevel": null
+ },
+ {
+  "_id": "r5PBb5Nahg2bY9oktfqfA5",
+  "closureNote": null,
+  "heightRequirement": 48,
+  "isClosed": null,
+  "name": "Hagrid's Magical Creatures",
+  "park": "Islands of Adventure",
+  "rideType": "Coaster",
+  "s": "ioa-hagrid",
+  "thrillLevel": 5
+ },
+ {
+  "_id": "r5PBb5Nahg2bY9oktfqykU",
+  "closureNote": null,
+  "heightRequirement": 48,
+  "isClosed": null,
+  "name": "Harry Potter: Forbidden Journey",
+  "park": "Islands of Adventure",
+  "rideType": "Dark Ride",
+  "s": "ioa-forbidden-journey",
+  "thrillLevel": 5
+ },
+ {
+  "_id": "q5bQv6QFqWcAZeLNaYaUJF",
+  "closureNote": null,
+  "heightRequirement": 0,
+  "isClosed": null,
+  "name": "Hogwarts Express (Hogsmeade)",
+  "park": "Islands of Adventure",
+  "rideType": "Train",
+  "s": "ioa-hogwarts-express",
+  "thrillLevel": 1
+ },
+ {
+  "_id": "UzjbPEJ4gI65TQn8dT7iky",
+  "closureNote": null,
+  "heightRequirement": 42,
+  "isClosed": null,
+  "name": "Jurassic Park River Adventure",
+  "park": "Islands of Adventure",
+  "rideType": "Boat Ride",
+  "s": "ioa-jurassic-river",
+  "thrillLevel": 4
+ },
+ {
+  "_id": "q5bQv6QFqWcAZeLNaYaVz2",
+  "closureNote": null,
+  "heightRequirement": 51,
+  "isClosed": null,
+  "name": "Jurassic World VelociCoaster",
+  "park": "Islands of Adventure",
+  "rideType": "Coaster",
+  "s": "ioa-velocicoaster",
+  "thrillLevel": 5
+ },
+ {
+  "_id": "q5bQv6QFqWcAZeLNaYaWHu",
+  "closureNote": null,
+  "heightRequirement": 0,
+  "isClosed": null,
+  "name": "One Fish, Two Fish",
+  "park": "Islands of Adventure",
+  "rideType": "Spinner",
+  "s": "ioa-one-fish",
+  "thrillLevel": 1
+ },
+ {
+  "_id": "r5PBb5Nahg2bY9oktfr2V4",
+  "closureNote": null,
+  "heightRequirement": 42,
+  "isClosed": null,
+  "name": "Popeye & Bluto's Bilge-Rat Barges",
+  "park": "Islands of Adventure",
+  "rideType": "Raft Ride",
+  "s": "ioa-popeye",
+  "thrillLevel": 4
+ },
+ {
+  "_id": "r5PBb5Nahg2bY9oktfr4DO",
+  "closureNote": null,
+  "heightRequirement": 36,
+  "isClosed": null,
+  "name": "Pteranodon Flyers",
+  "park": "Islands of Adventure",
+  "rideType": "Suspended",
+  "s": "ioa-pteranodon",
+  "thrillLevel": 2
+ },
+ {
+  "_id": "UzjbPEJ4gI65TQn8dT7xH6",
+  "closureNote": null,
+  "heightRequirement": 36,
+  "isClosed": null,
+  "name": "Skull Island: Reign of Kong",
+  "park": "Islands of Adventure",
+  "rideType": "Trackless",
+  "s": "ioa-kong",
+  "thrillLevel": 2
+ },
+ {
+  "_id": "UzjbPEJ4gI65TQn8dT7xaR",
+  "closureNote": null,
+  "heightRequirement": 0,
+  "isClosed": null,
+  "name": "Storm Force Accelatron",
+  "park": "Islands of Adventure",
+  "rideType": "Spinner",
+  "s": "ioa-storm",
+  "thrillLevel": 1
+ },
+ {
+  "_id": "UzjbPEJ4gI65TQn8dT7xO8",
+  "closureNote": null,
+  "heightRequirement": 40,
+  "isClosed": null,
+  "name": "The Amazing Adventures of Spider-Man",
+  "park": "Islands of Adventure",
+  "rideType": "Dark Ride",
+  "s": "ioa-spiderman",
+  "thrillLevel": 3
+ },
+ {
+  "_id": "q5bQv6QFqWcAZeLNaYaBXX",
+  "closureNote": null,
+  "heightRequirement": 36,
+  "isClosed": null,
+  "name": "The Cat in the Hat",
+  "park": "Islands of Adventure",
+  "rideType": "Dark Ride",
+  "s": "ioa-cat-hat",
+  "thrillLevel": 2
+ },
+ {
+  "_id": "q5bQv6QFqWcAZeLNaYaTqw",
+  "closureNote": null,
+  "heightRequirement": 36,
+  "isClosed": null,
+  "name": "The High in the Sky Seuss Trolley",
+  "park": "Islands of Adventure",
+  "rideType": "Trolley",
+  "s": "ioa-seuss-trolley",
+  "thrillLevel": 2
+ },
+ {
+  "_id": "r5PBb5Nahg2bY9oktfqzMh",
+  "closureNote": null,
+  "heightRequirement": 54,
+  "isClosed": null,
+  "name": "The Incredible Hulk Coaster",
+  "park": "Islands of Adventure",
+  "rideType": "Coaster",
+  "s": "ioa-hulk",
+  "thrillLevel": 5
+ }
+]

@@ -1,0 +1,18 @@
+[
+ {
+  "draftId": "drafts.UzjbPEJ4gI65TQn8dT7iky",
+  "name": "Jurassic Park River Adventure",
+  "field": "isClosed",
+  "before": null,
+  "after": true,
+  "source": "https://www.universalorlando.com/web/en/us/plan-your-visit/hours-information/park-hours ; https://www.universalorlando.com/web/en/us/things-to-do/rides-attractions/jurassic-park-river-adventure"
+ },
+ {
+  "draftId": "drafts.UzjbPEJ4gI65TQn8dT7iky",
+  "name": "Jurassic Park River Adventure",
+  "field": "closureNote",
+  "before": null,
+  "after": "Temporarily closed for scheduled maintenance; Universal says it will reopen on January 27, 2027 (official park hours page and ride page, checked Dec 7, 2026).",
+  "source": "https://www.universalorlando.com/web/en/us/plan-your-visit/hours-information/park-hours ; https://www.universalorlando.com/web/en/us/things-to-do/rides-attractions/jurassic-park-river-adventure"
+ }
+]

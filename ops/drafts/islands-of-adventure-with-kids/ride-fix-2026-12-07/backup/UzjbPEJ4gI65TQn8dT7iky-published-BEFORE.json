@@ -1,0 +1,25 @@
+{
+ "_createdAt": "2026-03-31T14:00:07Z",
+ "_id": "UzjbPEJ4gI65TQn8dT7iky",
+ "_rev": "UzjbPEJ4gI65TQn8dUTxi9",
+ "_type": "ride",
+ "_updatedAt": "2026-03-31T17:41:28Z",
+ "accessibility": [
+  "transfer-accessible",
+  "not-pregnant-safe",
+  "loud-audio",
+  "fog-effects",
+  "sudden-movements"
+ ],
+ "description": "A boat tour with an 85-foot drop",
+ "heightRequirement": 42,
+ "image": null,
+ "name": "Jurassic Park River Adventure",
+ "park": "Islands of Adventure",
+ "rideDuration": "7 min",
+ "rideType": "Boat Ride",
+ "slug": {
+  "current": "ioa-jurassic-river"
+ },
+ "thrillLevel": 4
+}

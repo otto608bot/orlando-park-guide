@@ -1,0 +1,21 @@
+Content integrity — 23 post(s) checked
+  Issues: 0  |  High: 0
+
+OK — no cliffhangers / empty bodies / mid-clause endings flagged.
+exit 0
+
+--- Draft check (local sanity-doc.json via analyze_post):
+{
+ "slug": {
+  "_type": "slug",
+  "current": "islands-of-adventure-with-kids-rides-by-height"
+ },
+ "title": "Islands of Adventure with Kids: Rides by Height, Best Picks, and a Simple Plan (2026)",
+ "updatedAt": null,
+ "bodyChars": 15388,
+ "blockCount": 102,
+ "severity": "ok",
+ "flags": [],
+ "details": [],
+ "url": "https://planyourpark.com/blog/{'_type': 'slug', 'current': 'islands-of-adventure-with-kids-rides-by-height'}/"
+}

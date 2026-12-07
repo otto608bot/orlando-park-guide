@@ -1,0 +1,28 @@
+[
+ {
+  "createOrReplace": {
+   "_id": "drafts.UzjbPEJ4gI65TQn8dT7iky",
+   "_type": "ride",
+   "accessibility": [
+    "transfer-accessible",
+    "not-pregnant-safe",
+    "loud-audio",
+    "fog-effects",
+    "sudden-movements"
+   ],
+   "description": "A boat tour with an 85-foot drop",
+   "heightRequirement": 42,
+   "image": null,
+   "name": "Jurassic Park River Adventure",
+   "park": "Islands of Adventure",
+   "rideDuration": "7 min",
+   "rideType": "Boat Ride",
+   "slug": {
+    "current": "ioa-jurassic-river"
+   },
+   "thrillLevel": 4,
+   "isClosed": true,
+   "closureNote": "Temporarily closed for scheduled maintenance; Universal says it will reopen on January 27, 2027 (official park hours page and ride page, checked Dec 7, 2026)."
+  }
+ }
+]

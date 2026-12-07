@@ -1,0 +1,107 @@
+
+========================================================================
+Google Analytics 4 — last 28 days (2026-11-09 → 2026-12-07)
+========================================================================
+Property: properties/525883145
+  Sessions                     485
+  Users                        457
+  New users                    451
+  Page views                   604
+  Bounce rate                  0.71
+  Avg session duration (sec)   97.08
+  Engagement rate              0.29
+
+Top pages
+        94 views |      80 sess |   21.22s | /rides/
+        45 views |      41 sess |   28.85s | /
+        44 views |      48 sess |  489.28s | /blog/disney-world-packing-list/
+        41 views |      36 sess |    7.99s | /parks/seaworld-orlando/
+        34 views |      24 sess |   72.81s | /parks/
+        30 views |      24 sess |   15.64s | /parks/legoland-florida/
+        27 views |      28 sess |   91.24s | /blog/animal-kingdom-with-kids-rides-by-height/
+        27 views |      18 sess |   47.59s | /parks/epcot/
+        22 views |      15 sess |   44.92s | /parks/islands-of-adventure/
+        20 views |      18 sess |   28.38s | /parks/universal-studios-florida/
+        19 views |      20 sess |  185.63s | /blog/disney-world-packing-list-kids/
+        16 views |      16 sess |   81.44s | /blog/epcot-with-kids-rides-by-height/
+        13 views |      13 sess |   49.72s | /blog/best-magic-kingdom-rides-kids-under-40-inches/
+        13 views |       1 sess |    5.39s | /epic-universe-rides-ranked-for-kids
+        11 views |      12 sess |   11.25s | /blog/magic-kingdom-with-kids-rides-by-height/
+
+Traffic sources
+  Direct                 sessions=     320  users=     316
+  Organic Search         sessions=     145  users=     122
+  Organic Social         sessions=      12  users=      12
+  Unassigned             sessions=       4  users=       4
+  AI Assistant           sessions=       3  users=       3
+  Referral               sessions=       1  users=       1
+
+Devices
+  desktop      sessions=     370  users=     351
+  mobile       sessions=     118  users=     109
+  smart tv     sessions=       1  users=       1
+
+========================================================================
+Google Search Console — last 28 days ending 2026-12-05 (2-day lag)
+========================================================================
+Property: sc-domain:planyourpark.com
+  Clicks=50  Impressions=8,917  CTR=0.56%  Avg position=14.2
+
+Top queries
+       1 clicks |        4 impr | CTR 25.00% | pos  12.8 | height requirements for animal kingdom
+       0 clicks |        1 impr | CTR  0.00% | pos  11.0 | 12/19
+       0 clicks |        1 impr | CTR  0.00% | pos  22.0 | 38 inches
+       0 clicks |        1 impr | CTR  0.00% | pos   8.0 | 38.5inch
+       0 clicks |        1 impr | CTR  0.00% | pos  11.0 | 3ft 9in
+       0 clicks |        1 impr | CTR  0.00% | pos  17.0 | 40 inches
+       0 clicks |        1 impr | CTR  0.00% | pos   8.0 | 40 inches tall
+       0 clicks |        1 impr | CTR  0.00% | pos   7.0 | 43 inches
+       0 clicks |        1 impr | CTR  0.00% | pos   7.0 | 44 inch in height
+       0 clicks |        1 impr | CTR  0.00% | pos   6.0 | 45 inches
+       0 clicks |        1 impr | CTR  0.00% | pos   5.0 | 46 inches
+       0 clicks |        1 impr | CTR  0.00% | pos  10.0 | 5 year kid
+       0 clicks |        1 impr | CTR  0.00% | pos  20.0 | 8-10
+       0 clicks |        6 impr | CTR  0.00% | pos  21.0 | advise for epic
+       0 clicks |        1 impr | CTR  0.00% | pos   8.0 | all
+       0 clicks |        1 impr | CTR  0.00% | pos  21.0 | all florida parks
+       0 clicks |        2 impr | CTR  0.00% | pos  11.5 | all orlando parks
+       0 clicks |        4 impr | CTR  0.00% | pos  33.0 | all orlando theme parks
+       0 clicks |        9 impr | CTR  0.00% | pos  15.9 | all parks in orlando
+       0 clicks |        2 impr | CTR  0.00% | pos  18.0 | all rides at epic universe
+       0 clicks |        1 impr | CTR  0.00% | pos  28.0 | all rides at universal epic universe
+       0 clicks |        1 impr | CTR  0.00% | pos  27.0 | all rides in epic universe
+       0 clicks |        3 impr | CTR  0.00% | pos  14.0 | all the parks in orlando
+       0 clicks |        2 impr | CTR  0.00% | pos  19.5 | all the rides at epic universe
+       0 clicks |        1 impr | CTR  0.00% | pos  37.0 | all the theme parks
+
+Top pages
+      16 clicks |    1,553 impr | CTR  1.03% | pos   9.3 | https://planyourpark.com/blog/animal-kingdom-with-kids-rides-by-height/
+       5 clicks |      338 impr | CTR  1.48% | pos   6.4 | https://planyourpark.com/blog/disney-vs-universal-with-kids-2026/
+       5 clicks |      471 impr | CTR  1.06% | pos  11.4 | https://planyourpark.com/blog/epic-universe-1-day-plan/
+       5 clicks |      601 impr | CTR  0.83% | pos  13.6 | https://planyourpark.com/blog/magic-kingdom-with-kids-rides-by-height/
+       3 clicks |    1,323 impr | CTR  0.23% | pos  21.2 | https://planyourpark.com/parks/
+       3 clicks |       80 impr | CTR  3.75% | pos   8.7 | https://planyourpark.com/rides/for/disney-world-all/
+       2 clicks |       89 impr | CTR  2.25% | pos   9.1 | https://planyourpark.com/blog/best-magic-kingdom-rides-kids-under-40-inches/
+       2 clicks |      715 impr | CTR  0.28% | pos  12.4 | https://planyourpark.com/blog/epcot-with-kids-rides-by-height/
+       2 clicks |       10 impr | CTR 20.00% | pos   6.1 | https://planyourpark.com/rides/for/epcot-under-40/
+       1 clicks |      219 impr | CTR  0.46% | pos   8.7 | https://planyourpark.com/blog/animal-kingdom-with-kids-rides-by-height
+       1 clicks |      311 impr | CTR  0.32% | pos  10.2 | https://planyourpark.com/blog/best-disney-world-character-dining-kids
+       1 clicks |      223 impr | CTR  0.45% | pos   9.2 | https://planyourpark.com/blog/legoland-florida-rides-by-height/
+       1 clicks |       93 impr | CTR  1.08% | pos   7.6 | https://planyourpark.com/blog/universal-orlando-parks-with-kids/
+       1 clicks |        3 impr | CTR 33.33% | pos   6.3 | https://planyourpark.com/privacy/
+       1 clicks |       44 impr | CTR  2.27% | pos   6.5 | https://planyourpark.com/rides/for/disney-world-52/
+       1 clicks |        6 impr | CTR 16.67% | pos   3.3 | https://planyourpark.com/rides/for/epic-universe-44/
+       0 clicks |        1 impr | CTR  0.00% | pos   1.0 | http://planyourpark.com/
+       0 clicks |       26 impr | CTR  0.00% | pos   6.1 | https://planyourpark.com/
+       0 clicks |       17 impr | CTR  0.00% | pos   2.6 | https://planyourpark.com/about/
+       0 clicks |        1 impr | CTR  0.00% | pos   9.0 | https://planyourpark.com/affiliate-disclosure/
+       0 clicks |       30 impr | CTR  0.00% | pos   3.5 | https://planyourpark.com/blog/beat-disney-world-crowds/
+       0 clicks |       31 impr | CTR  0.00% | pos  13.8 | https://planyourpark.com/blog/best-disney-world-character-dining-kids/
+       0 clicks |        1 impr | CTR  0.00% | pos   7.0 | https://planyourpark.com/blog/best-time-visit-disney-world-2026/
+       0 clicks |       28 impr | CTR  0.00% | pos   6.9 | https://planyourpark.com/blog/disney-vs-universal-with-kids-2026
+       0 clicks |       63 impr | CTR  0.00% | pos  15.4 | https://planyourpark.com/blog/disney-world-packing-list/
+
+Devices
+  MOBILE     clicks=    32  impr=   5,648  CTR= 0.57%  pos= 12.6
+  DESKTOP    clicks=    18  impr=   3,106  CTR= 0.58%  pos= 17.5
+  TABLET     clicks=     0  impr=     163  CTR= 0.00%  pos=  8.5

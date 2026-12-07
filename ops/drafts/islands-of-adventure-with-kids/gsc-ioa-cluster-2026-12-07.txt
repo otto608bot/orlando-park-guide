@@ -1,0 +1,39 @@
+=== IOA cluster 28d 2026-11-08..2026-12-05: queries=8 impr=35 clicks=0 wpos=45.9
+    0    21  45.1 | islands of adventure for kids
+    0     4  34.2 | height requirements for islands of adventure rides
+    0     4  56.8 | islands of adventure for toddlers
+    0     2  62.5 | universal studios orlando ride height requirements islands of adventure
+    0     1  25.0 | how many acres is islands of adventure
+    0     1  59.0 | islands of adventure ride height requirements
+    0     1  63.0 | islands of adventure ride heights
+    0     1  24.0 | universal islands of adventure height requirements
+  PAGE   0    56  42.7 | https://planyourpark.com/parks/islands-of-adventure/
+  PAGE   0     9   5.2 | https://planyourpark.com/rides/for/islands-of-adventure-48/
+  PAGE   0     1   7.0 | https://planyourpark.com/rides/for/islands-of-adventure-52/
+  PAGE   0    57   9.3 | https://planyourpark.com/rides/for/islands-of-adventure-all/
+  PAGE   0     1  10.0 | https://planyourpark.com/rides/for/islands-of-adventure-calm-under-40/
+  -- queries on universal-orlando-parks-with-kids: 4 8
+     0 5 8.2 | which universal park is best for kids
+     0 1 1.0 | evaluate the amusement parks company universal orlando on what parks are best for kids under 6
+     0 1 11.0 | which universal park is best for 5 year old
+     0 1 1.0 | which universal park is more kid friendly
+=== IOA cluster 90d 2026-09-07..2026-12-05: queries=9 impr=36 clicks=0 wpos=46.3
+    0    21  45.1 | islands of adventure for kids
+    0     4  34.2 | height requirements for islands of adventure rides
+    0     4  56.8 | islands of adventure for toddlers
+    0     2  62.5 | universal studios orlando ride height requirements islands of adventure
+    0     1  25.0 | how many acres is islands of adventure
+    0     1  59.0 | islands of adventure ride height requirements
+    0     1  63.0 | islands of adventure ride heights
+    0     1  59.0 | jurassic park river adventure height requirement
+    0     1  24.0 | universal islands of adventure height requirements
+  PAGE   0    56  42.7 | https://planyourpark.com/parks/islands-of-adventure/
+  PAGE   0    29   5.8 | https://planyourpark.com/rides/for/islands-of-adventure-48/
+  PAGE   0     3   7.7 | https://planyourpark.com/rides/for/islands-of-adventure-52/
+  PAGE   0   117   9.2 | https://planyourpark.com/rides/for/islands-of-adventure-all/
+  PAGE   0     3   4.7 | https://planyourpark.com/rides/for/islands-of-adventure-calm-under-40/
+  -- queries on universal-orlando-parks-with-kids: 4 8
+     0 5 8.2 | which universal park is best for kids
+     0 1 1.0 | evaluate the amusement parks company universal orlando on what parks are best for kids under 6
+     0 1 11.0 | which universal park is best for 5 year old
+     0 1 1.0 | which universal park is more kid friendly

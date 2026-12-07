@@ -1,0 +1,95 @@
+== QA PASS 1
+PASS link /affiliate-disclosure/ 200
+PASS anchor<=60 "See our affiliate disclosure" 
+PASS link /rides/for/islands-of-adventure-under-40/ 200
+PASS anchor<=60 "Islands of Adventure rides und" 
+PASS link /rides/for/islands-of-adventure-all/ 200
+PASS anchor<=60 "every Islands of Adventure rid" 
+PASS link /blog/universal-orlando-height-requirements/ 200
+PASS anchor<=60 "Universal height requirements " 
+PASS link /rides/for/islands-of-adventure-calm-under-40/ 200
+PASS anchor<=60 "calm Islands of Adventure ride" 
+PASS link /rides/for/islands-of-adventure-44/ 200
+PASS anchor<=60 "44-inch Islands of Adventure l" 
+PASS link /rides/for/islands-of-adventure-48/ 200
+PASS anchor<=60 "48-inch Islands of Adventure l" 
+PASS link /rides/for/islands-of-adventure-52/ 200
+PASS anchor<=60 "52-inch list" 
+PASS link /parks/islands-of-adventure/ 200
+PASS anchor<=60 "Islands of Adventure park page" 
+PASS link /blog/universal-orlando-parks-with-kids/ 200
+PASS anchor<=60 "Universal Orlando parks with k" 
+PASS link https://www.amazon.com/s?k=kids+rain+poncho&tag=planyourpar0a-20 503
+PASS anchor<=60 "kids' rain poncho" 
+PASS link https://www.amazon.com/s?k=waterproof+phone+pouch&tag=planyourpar0a-20 503
+PASS anchor<=60 "waterproof phone pouch" 
+PASS link https://www.amazon.com/s?k=kids+quick+dry+water+shoes&tag=planyourpar0a-20 503
+PASS anchor<=60 "kids' quick-dry water shoes" 
+PASS link /blog/disney-world-packing-list-kids/ 200
+PASS anchor<=60 "Disney World kids packing list" 
+PASS link /deals/ 200
+PASS anchor<=60 "Universal and Orlando deals pa" 
+PASS link /blog/disney-vs-universal-with-kids-2026/ 200
+PASS anchor<=60 "Disney vs. Universal with kids" 
+PASS link /parks/ 200
+PASS anchor<=60 "park chooser" 
+PASS link /rides/for/islands-of-adventure-under-40/ 200
+PASS anchor<=60 "Islands of Adventure rides und" 
+PASS link /blog/universal-orlando-parks-with-kids/ 200
+PASS anchor<=60 "Universal Orlando parks with k" 
+PASS amazon links use ONLY tag=planyourpar0a-20 
+PASS no empty headings 
+PASS no empty list items 
+PASS no markdown tables (renderer) 
+PASS excerpt <=170 chars (168) 
+PASS title <=90 chars (85) 
+PASS title has primary query 
+== QA PASS 2
+PASS disclosure is first block and before first affiliate link 
+PASS links ride finder IOA >=5 7
+PASS links park chooser /parks/ 
+PASS links /deals/ 
+PASS links park page 
+PASS no first-person lore / invented visits 
+PASS no prices 
+PASS no Genie+ / Lightning Lane (wrong resort) 
+PASS official height Cat in the Hat=36 
+PASS official height Flight of the Hippogriff=36 
+PASS official height Pteranodon Flyers=36 
+PASS official height Skull Island=36 
+PASS official height Spider-Man=40 
+PASS official height Popeye=42 
+PASS official height Jurassic Park River Adventure=42 
+PASS official height Dudley=44 
+PASS official height Hagrid=48 
+PASS official height Forbidden Journey=48 
+PASS official height VelociCoaster=51 
+PASS official height Doctor Doom=52 
+PASS official height Hulk Coaster=54 
+PASS glance lists Cat in the Hat under 36 in 
+PASS glance lists Flight of the Hippogriff under 36 in 
+PASS glance lists Pteranodon Flyers under 36 in 
+PASS glance lists Skull Island under 36 in 
+PASS glance lists Spider-Man under 40 in 
+PASS glance lists Popeye under 42 in 
+PASS glance lists Jurassic Park River Adventure under 42 in 
+PASS glance lists Dudley under 44 in 
+PASS glance lists Hagrid under 48 in 
+PASS glance lists Forbidden Journey under 48 in 
+PASS glance lists VelociCoaster under 51 in 
+PASS glance lists Doctor Doom under 52 in 
+PASS glance lists Hulk Coaster under 54 in 
+PASS JPRA reopening Jan 27, 2027 in official park hours 
+PASS JPRA reopening stated as Jan 27, 2027 & no Dec 16/17 reopening claim 
+PASS official closure Dudley Do-Right's Ripsaw Falls 
+PASS official closure Popeye & Bluto's Bilge-Rat Barges 
+PASS official closure Harry Potter and the Forbidden Journey 
+PASS body closure dates 
+PASS holiday dates official 
+PASS Grinchmas show + Hogwarts projection in press release 
+PASS Hogwarts Express needs Park-to-Park (official) 
+PASS heights dated 
+PASS no age-to-height mapping 
+PASS no crowd/wait predictions 
+PASS Volcano Bay not recommended as open 
+fails 0 of 92
