@@ -106,3 +106,5 @@
 - Media kit, sponsorships, multi-language  
 
 - [ ] **Later (conditional): Universal Orlando character dining** (e.g., character breakfasts at Universal hotels). Keep the Disney character-dining cluster Disney-only. Only brief this if search data supports it: GSC shows impressions on Universal character-dining queries, or autocomplete/Trends shows steady demand. As of 2026-10-26, GSC (Jul 27–Oct 24) shows no Universal character dining queries. Added 2026-10-26.
+
+- [ ] **IOA with kids post + JPRA status (2026-12-07)** — approve publish of `drafts.blogPost-islands-of-adventure-with-kids-rides-by-height` + pack `ops/buffer/islands-of-adventure-with-kids-rides-by-height-2026-12/`; ride-finder draft `drafts.UzjbPEJ4gI65TQn8dT7iky` (Jurassic Park River Adventure isClosed true, reopens Jan 27, 2027; revert after). Live `universal-orlando-parks-with-kids` still says JPRA reopens after Dec 16, 2026 and misses Dudley Jan 4–8, 2027 closure: needs a draft patch. Flip Dudley (Jan 4), Popeye (Jan 9), Forbidden Journey (Feb 8) in Sanity as each closure starts. Details: `ops/drafts/islands-of-adventure-with-kids/QA-NOTES.md`.
