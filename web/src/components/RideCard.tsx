@@ -2,36 +2,13 @@ import { useState } from 'react';
 import Link from 'next/link';
 import type { Ride } from '@/lib/sanity-types';
 import { isCalmExperience } from '@/lib/ride-filter';
+import { getParkSlug } from '@/lib/ride-images';
 import RideModal from './RideModal';
+import RidePhoto from './RidePhoto';
 
 interface RideCardProps {
   ride: Ride;
   showPark?: boolean;
-}
-
-function getRideImageSrc(ride: Ride): string | null {
-  if (ride.image?.asset?.url) {
-    return ride.image.asset.url;
-  }
-  if (ride.slug?.current) {
-    return `/images/rides/${ride.slug.current}.jpg`;
-  }
-  return null;
-}
-
-function getParkSlug(park: string): string {
-  const map: Record<string, string> = {
-    'Magic Kingdom': 'magic-kingdom',
-    'EPCOT': 'epcot',
-    'Hollywood Studios': 'hollywood-studios',
-    'Animal Kingdom': 'animal-kingdom',
-    'Universal Studios Florida': 'universal-studios-florida',
-    'Islands of Adventure': 'islands-of-adventure',
-    'Epic Universe': 'epic-universe',
-    'SeaWorld Orlando': 'seaworld-orlando',
-    'LEGOLAND Florida': 'legoland-florida',
-  };
-  return map[park] || '';
 }
 
 function thrillLabel(level?: number): string {
@@ -69,7 +46,6 @@ function isWheelchairAccessible(ride: Ride): boolean {
 
 export default function RideCard({ ride, showPark = false }: RideCardProps) {
   const [selectedRide, setSelectedRide] = useState<Ride | null>(null);
-  const imageSrc = getRideImageSrc(ride);
   const parkSlug = getParkSlug(ride.park);
   const thrill = thrillClass(ride.thrillLevel);
   const thrillLbl = thrillLabel(ride.thrillLevel);
@@ -88,13 +64,7 @@ export default function RideCard({ ride, showPark = false }: RideCardProps) {
       style={{ cursor: 'pointer' }}
     >
       <div className="ride-card-image">
-        {imageSrc ? (
-          <img src={imageSrc} alt={ride.name} />
-        ) : (
-          <div className={`ride-image-placeholder img-placeholder--${parkSlug}`}>
-            <span>🎢</span>
-          </div>
-        )}
+        <RidePhoto ride={ride} />
         {ride.isClosed && (
           <div className="closed-overlay">
             <span>CLOSED</span>
