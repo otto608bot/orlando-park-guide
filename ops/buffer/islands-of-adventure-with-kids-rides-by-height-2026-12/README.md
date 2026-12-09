@@ -1,5 +1,5 @@
 # Image specs + prompts: Islands of Adventure with Kids: Rides by Height, Best Picks, and a Simple Plan (2026)
-Slug: `islands-of-adventure-with-kids-rides-by-height` · Pack written 2026-12-07 · Status: **images generated 2026-12-07** (new, original art made for this post by the parent bot and reviewed: no text, logos or characters). Hero set on the Sanity draft as asset `image-f1e3ce7ff5f67d74c41ba3075d9cc34978601eb0-1376x768-jpg`.
+Slug: `islands-of-adventure-with-kids-rides-by-height` · Pack written 2026-12-07 · Status: **real photos swapped in 2026-12-09 (see CREDITS.md); earlier generated art from 2026-12-07 was replaced** (new, original art made for this post by the parent bot and reviewed: no text, logos or characters). Hero set on the Sanity draft as asset `image-f1e3ce7ff5f67d74c41ba3075d9cc34978601eb0-1376x768-jpg`.
 All art must be **new and original for this post**: never reused or cropped from another post's art (Bennett, Nov 2). Follow `ops/hero-image-style.md`.
 
 ## Exact target files (worktree `/workspace/pyp-wt-2026-12-07`)
@@ -28,7 +28,7 @@ A few red-and-gold holiday garlands and warm string lights on the bridge lamp po
 Sky: peach and soft orange sunset glow with light clouds, horizon in the upper third, family in the lower third, globe as the clean focal point near center so a 16:9 card crop keeps it.
 Wide establishing shot, 16:9. No text, no signs, no logos, no brand marks, no cartoon characters, no costumed characters, no dinosaurs, no readable words anywhere.
 ```
-**Alt text (final, matches the generated image; set on the Sanity draft):** A family of four, seen from behind, walks hand in hand across a stone bridge with garland-wrapped lamp posts and pink flower beds toward a bronze ring-globe sculpture, with a turquoise lagoon, a jungle island waterfall, a sandstone castle with coral and teal turrets, red coaster track and palm trees at sunset.
+**Alt text (final, matches the real photo; set on the Sanity draft):** Hogwarts castle at Universal Islands of Adventure rises on its rocky cliff, with tall grey stone towers and pointed spires under a clear blue sky, an old-fashioned lamp post and evergreen trees in the foreground.
 
 ## 2) SOCIAL — Instagram/Facebook 1:1 → 1080×1080 JPG. Fun, dynamic: the big splash on a raft ride
 ```
@@ -38,7 +38,7 @@ Background: tropical greenery, tall palm trees, rocky waterfall edges and a deep
 Square 1:1 composition, the kids' faces and raised arms in the upper-center, safe margins on all sides.
 No text, no signs, no logos, no brand marks, no cartoon characters, no costumed characters, no readable words.
 ```
-**Alt text (final):** A laughing dad and two kids in life vests ride a yellow raft as a wave splashes over the side, one child with both arms up and the other in a clear hooded poncho, with a waterfall and palm trees behind.
+**Alt text (final, matches the real photo):** A log flume boat splashes down the final drop of Dudley Do-Right's Ripsaw Falls at Islands of Adventure, throwing up white water among orange rock mounds, with the colorful teal and purple ride building behind.
 
 ## 3) SOCIAL — Pinterest pin, 9:16 → center-crop to 1000×1500 JPG. A gentle kid ride in motion
 ```
@@ -48,7 +48,7 @@ Below: palm tops, ferns, a winding blue river and a bronze ring-globe sculpture 
 Keep the child and glider in the center two-thirds so a 2:3 center-crop loses nothing important; leave the top 15% as calm blue sky with soft clouds.
 No text, no signs, no logos, no brand marks, no cartoon characters, no costumed characters, no dinosaurs, no readable words.
 ```
-**Alt text (final):** A grinning child with arms out wide rides beside a smiling dad in an orange-and-teal hang-glider-style suspended ride over a jungle and a winding river, with a bronze ring globe and a sandstone tower in the distance.
+**Alt text (final, matches the real photo):** The tall, colorful Seuss Landing entrance sign at Islands of Adventure, with big white "Seuss Landing" lettering on a striped, whimsical stacked base against a bright blue sky.
 
 ## After generating (phase 2: parent resumes the executor)
 1. Save the three files at the exact paths above (hero resized to 1376×768 JPG).
@@ -58,3 +58,7 @@ No text, no signs, no logos, no brand marks, no cartoon characters, no costumed 
 ## Phase 2 log (2026-12-07)
 - Sources: hero 1280×720 → resized to 1376×774, center-cropped to 1376×768; IG 1024×1024 → 1080×1080; pin 720×1280 → center-cropped to 720×1080 (2:3) → 1000×1500. All JPG q88. Uncropped 9:16 not committed.
 - Hero uploaded and set on `drafts.blogPost-islands-of-adventure-with-kids-rides-by-height` only (`ops/drafts/islands-of-adventure-with-kids/set_hero.py`, output in `set-hero-output.txt`). Nothing published.
+
+## Real-photo swap (2026-12-09)
+- Bennett asked for real photos scraped from the web instead of generated art. All three files were replaced with real Wikimedia Commons photos of Islands of Adventure, cropped to the same sizes and filenames. Credits: `CREDITS.md`.
+- The prompts and rules above about avoiding real landmarks applied to generated art only; they do not apply to these real photos.

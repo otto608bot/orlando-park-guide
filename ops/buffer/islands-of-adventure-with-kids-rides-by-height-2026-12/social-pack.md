@@ -2,7 +2,7 @@
 Status: **DRAFT. Do not queue, do not shareNow, do not create Buffer posts or ideas.** Nothing was sent to Buffer.
 - The post is a Sanity draft (`drafts.blogPost-islands-of-adventure-with-kids-rides-by-height`) and is **not live yet**. The URLs below 404 until it is published.
 - Use only after Bennett approves publish + queue (via Plan Your Park CEO).
-- **Images:** generated 2026-12-07 (original art for this post): `images/hero-1376x768.jpg`, `images/instagram-1x1.jpg`, `images/pin-1000x1500.jpg`. Specs and prompts in `README.md`. Alt text below matches the actual images.
+- **Images:** REAL photos of Islands of Adventure from Wikimedia Commons, swapped in 2026-12-09 (Bennett asked for real photos, not generated art): `images/hero-1376x768.jpg`, `images/instagram-1x1.jpg`, `images/pin-1000x1500.jpg`. Credits (author, license, source URL) in `CREDITS.md`. Alt text below matches the actual photos.
 - **Instagram bio:** points to https://planyourpark.com/links/, which updates from Sanity on each deploy. No per-post bio swap needed.
 
 Slug: `islands-of-adventure-with-kids-rides-by-height` · Campaign: `evergreen-2026-12` (UTM scheme per ops/distribution.md)
@@ -27,7 +27,7 @@ https://planyourpark.com/blog/islands-of-adventure-with-kids-rides-by-height/?ut
 
 ## Instagram (planyourparknow)
 **Image:** `images/instagram-1x1.jpg` (1080×1080)
-**Alt text:** A laughing dad and two kids in life vests ride a yellow raft as a wave splashes over the side, one child with both arms up and the other in a clear hooded poncho, with a waterfall and palm trees behind.
+**Alt text:** A log flume boat splashes down the final drop of Dudley Do-Right's Ripsaw Falls at Islands of Adventure, throwing up white water among orange rock mounds, with the colorful teal and purple ride building behind.
 
 **Caption:**
 What can your kid ride at Islands of Adventure? 🎢🌴
@@ -50,13 +50,13 @@ Full guide + a simple day plan: link in bio.
 - **Description:** Planning Universal's Islands of Adventure with kids? See every ride sorted by Universal's official height minimums, from no-minimum Seuss Landing rides to 36-inch family rides, the 42–44 inch water rides and the 48-inch Harry Potter rides. Includes what's closed (Jurassic Park River Adventure reopens Jan 27, 2027), Grinchmas 2026 tips and a simple day plan for mixed-height families. Checked December 7, 2026.
 - **Board:** **Orlando Theme Parks** (boardServiceId `1106900483355706576`), the existing board used in prior packs. Not re-checked in Buffer (no Buffer API used).
 - **Image:** `images/pin-1000x1500.jpg` (1000×1500, center-cropped to 2:3)
-- **Alt text:** A grinning child with arms out wide rides beside a smiling dad in an orange-and-teal hang-glider-style suspended ride over a jungle and a winding river, with a bronze ring globe and a sandstone tower in the distance.
+- **Alt text:** The tall, colorful Seuss Landing entrance sign at Islands of Adventure, with big white "Seuss Landing" lettering on a striped, whimsical stacked base against a bright blue sky.
 - **Destination URL:** https://planyourpark.com/blog/islands-of-adventure-with-kids-rides-by-height/?utm_source=pinterest&utm_medium=social&utm_campaign=evergreen-2026-12&utm_content=islands-of-adventure-with-kids-rides-by-height
 
 ## Checks
 - [x] UTM matches the approved scheme exactly (verified by `utm_check.py`, output in `utm-check.txt`)
 - [x] Heights, dates and closures match the post and Universal's official pages (accessed 2026-12-07)
 - [x] No prices; no baked-in text in image prompts; no Universal/Disney logos or trademarked characters in prompts
-- [x] Images generated (phase 2), alt text updated to match, hero set on the Sanity draft
+- [x] Images replaced with real photos (2026-12-09), alt text updated to match, real-photo hero set on the Sanity draft; credits in `CREDITS.md`
 - [ ] Post published (blocked: needs Bennett's approval)
 - [ ] Times confirmed by CEO; not queued
