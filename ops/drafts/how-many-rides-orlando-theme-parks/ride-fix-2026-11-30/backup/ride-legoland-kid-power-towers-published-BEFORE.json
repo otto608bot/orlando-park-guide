@@ -1,0 +1,20 @@
+{
+ "_createdAt": "2026-11-10T14:21:50Z",
+ "_id": "ride-legoland-kid-power-towers",
+ "_rev": "VJmvqbMO4RfGA2q2jKnvgg",
+ "_type": "ride",
+ "_updatedAt": "2026-11-18T01:48:37Z",
+ "accessibility": [],
+ "closureNote": "Closed starting Nov 10, 2026; LEGOLAND lists no reopening date (checked Nov 16, 2026)",
+ "description": "Pull yourself up the tower, then float back down. Under 48\" ride with a responsible rider 14+. (Official height chart says 30\"; the ride page says 38\". Using 38\".)",
+ "heightRequirement": 38,
+ "isClosed": true,
+ "name": "Kid Power Towers",
+ "park": "LEGOLAND Florida",
+ "rideType": "Drop Tower",
+ "slug": {
+  "_type": "slug",
+  "current": "ll-kid-power-towers"
+ },
+ "thrillLevel": 2
+}

@@ -1,0 +1,30 @@
+[
+ {
+  "draftId": "drafts.blogPost-how-many-rides-orlando-theme-parks",
+  "title": "How Many Rides Are at Each Orlando Theme Park? 2026 Counts by Height",
+  "changes": [
+   "Replaced 3 Amazon /s? search links with catalog /dp/ ASINs (CloudTen ponchos B0CP74JJ3Z, Hiearcool pouch B0BTHVCV49, Anker Zolo B0DT12DNVF) and tag pyp-heights-20.",
+   "Added exact disclosure sentence next to the first Amazon links.",
+   "Noted that SeaWorld's rides list marks Sky Tower as temporarily closed."
+  ],
+  "publish": true
+ },
+ {
+  "draftId": "drafts.UzjbPEJ4gI65TQn8dT7z98",
+  "name": "Antarctica: Empire of the Penguin",
+  "field": "isClosed",
+  "before": null,
+  "after": true,
+  "source": "https://seaworld.com/orlando/rides/",
+  "publish": true
+ },
+ {
+  "draftId": "drafts.UzjbPEJ4gI65TQn8dT7z98",
+  "name": "Antarctica: Empire of the Penguin",
+  "field": "closureNote",
+  "before": null,
+  "after": "No longer on SeaWorld Orlando's official rides list (checked November 30, 2026). The park's current rides page promotes Penguin Trek and does not list Antarctica: Empire of the Penguin.",
+  "source": "https://seaworld.com/orlando/rides/",
+  "publish": true
+ }
+]

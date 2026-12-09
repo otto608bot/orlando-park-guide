@@ -1,0 +1,13 @@
+{
+ "transactionId": "PqdqRXjpc9RoUQawjyXAxJ",
+ "results": [
+  {
+   "id": "drafts.ride-legoland-kid-power-towers",
+   "operation": "create"
+  },
+  {
+   "id": "drafts.ride-legoland-duplo-tractor",
+   "operation": "create"
+  }
+ ]
+}
