@@ -808,6 +808,7 @@ export const AMAZON_TAG_BY_SLUG: Record<string, string> = {
   "animal-kingdom-with-kids-rides-by-height": "pyp-heights-20",
   "universal-orlando-height-requirements": "pyp-heights-20",
   "how-many-rides-orlando-theme-parks": "pyp-heights-20",
+  "islands-of-adventure-with-kids-rides-by-height": "pyp-heights-20",
   "universal-orlando-parks-with-kids": "pyp-gear-20",
 };
 
