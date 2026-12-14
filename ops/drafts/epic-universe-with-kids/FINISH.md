@@ -1,4 +1,4 @@
-# Finish steps (blocked on images, 2026-12-14)
+# Finish steps (DONE 2026-12-14: images in, hero set on Sanity draft rev `bmYt5aR7V8C9tRa9ijSQz0`, asset `image-f4321a55b1dbb6641b97755425d90e64aaf32ffa-1376x768-jpg`; see set-hero-output.txt)
 The subagent had no image generator, so the package is committed locally but **not pushed** (instruction: push once, when the whole package is finished).
 
 1. Generate the 3 original images from the prompts in `ops/buffer/epic-universe-with-kids-rides-by-height-2026-12/README.md` and save them to `ops/buffer/epic-universe-with-kids-rides-by-height-2026-12/images/` as `hero-1376x768.jpg` (1376×768), `instagram-1x1.jpg` (1080×1080), `pin-1000x1500.jpg` (1000×1500). Review per `ops/hero-image-style.md`.

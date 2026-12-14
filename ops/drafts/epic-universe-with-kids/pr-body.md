@@ -8,5 +8,7 @@ Weekly post package (2026-12-14): **Epic Universe with Kids: Rides by Height, Be
 - Dual QA: `qa.py` 110/110; integrity clean; local rendered check 0 high (6 template mediums). Notes: `QA-NOTES.md`.
 - Social pack (DRAFT, nothing sent to Buffer): `ops/buffer/epic-universe-with-kids-rides-by-height-2026-12/`.
 - Amazon: `planyourpar0a-20` only.
+- Images: new, original hero (1376×768), Instagram (1080×1080) and pin (1000×1500) in `ops/buffer/epic-universe-with-kids-rides-by-height-2026-12/images/`, alt text updated. Hero set on the Sanity **draft** only (rev `bmYt5aR7V8C9tRa9ijSQz0`); no published doc exists.
+- **Review note:** please give the hero castle (cream with blue-and-gold spires, also in the pin) a quick look-alike check against real park castles before publishing.
 
 Do not merge without Bennett's approval. Do not publish the Sanity draft from this PR.

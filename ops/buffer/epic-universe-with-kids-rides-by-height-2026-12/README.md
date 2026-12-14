@@ -1,5 +1,5 @@
 # Image specs + prompts: Epic Universe with Kids: Rides by Height, Best Picks, and a Simple Plan (2027)
-Slug: `epic-universe-with-kids-rides-by-height` · Pack written 2026-12-14 · Status: **PENDING — images not generated yet.** The subagent that built this package had no image generator available, so no art exists yet. Nothing was reused or cropped from earlier posts. The hero has **not** been set on the Sanity draft.
+Slug: `epic-universe-with-kids-rides-by-height` · Pack written 2026-12-14 · Status: **DONE (2026-12-14).** All three images are new, original art generated for this post from the prompts below (nothing reused or cropped from earlier posts), resized/cropped to the exact sizes below at JPG q88. The hero is set on the Sanity DRAFT only (not published). Reviewer: give the hero castle a quick look-alike check (it has blue-and-gold spires on a cream castle).
 All art must be **new and original for this post**: never reused or cropped from another post's art (Bennett, Nov 2). Follow `ops/hero-image-style.md`.
 
 ## Exact target files (worktree `/workspace/pyp-wt-2026-12-14`)
@@ -28,7 +28,7 @@ Pink and purple flower beds and manicured green lawns line the promenade; a few 
 Sky: peach and soft orange sunset glow with light clouds, horizon in the upper third, family in the lower third, globe fountain as the clean focal point near center so a 16:9 card crop keeps it.
 Wide establishing shot, 16:9. No text, no signs, no numbers, no logos, no brand marks, no cartoon or costumed characters, no video-game characters, no dragons, no monsters, no readable words anywhere.
 ```
-**Alt text (planned; finalize to match the image):** "A family of four seen from behind, a child on dad's shoulders, walks a stone garden promenade toward a bronze ring-globe fountain, with a swooping family coaster, a star-lit carousel canopy, palm trees and a sandstone castle with blue-and-gold turrets at sunset."
+**Alt text (final, also on the Sanity draft):** "A family of four seen from behind, a small child riding on dad's shoulders and another child holding mom's hand, walks a stone garden promenade toward a bronze ring-globe fountain, with a cream castle with blue-and-gold spires on a hill, a red-and-teal roller coaster and a striped carousel among palm trees and flower beds at sunset."
 
 ## 2) SOCIAL — Instagram/Facebook 1:1 → 1080×1080 JPG. Fun, close-up kids' delight on a carousel
 ```
@@ -39,6 +39,8 @@ Square 1:1 composition, the kids' faces and raised arms in the upper-center, saf
 No text, no signs, no numbers, no logos, no brand marks, no cartoon, video-game or costumed characters, no readable words.
 ```
 
+**Alt text (final):** "Two laughing kids with arms raised ride a carousel side by side, one on a midnight-blue winged lion with gold stars and one beside a purple peacock, as their smiling mom holds a golden pole under a canopy of glowing bulbs and star-shaped lights."
+
 ## 3) PINTEREST — 9:16 → center-crop 2:3 → 1000×1500 JPG. Height-unlock moment on a family coaster
 ```
 Photorealistic travel photo with a polished illustrated look, warm golden-hour light, vivid saturated colors.
@@ -47,3 +49,4 @@ In the middle of the frame, an ORIGINAL bronze ring-globe sculpture with star cu
 Peach and orange sunset sky with soft clouds; pink and purple flowers along the bottom edge.
 Vertical 9:16, keep the coaster, globe and child inside the central 2:3 area. No text, no signs, no numbers, no logos, no brand marks, no cartoon, video-game or costumed characters, no dragons, no readable words.
 ```
+**Alt text (final):** "A preschooler on a parent's shoulders points up excitedly at a teal family roller coaster full of cheering riders, above a golden star-cutout globe fountain, with a cream castle with blue spires, palm trees and pink flowers at sunset."

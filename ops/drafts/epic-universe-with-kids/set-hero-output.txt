@@ -1,0 +1,6 @@
+ok hero-1376x768.jpg ['1376', '768', 'JPEG']
+ok instagram-1x1.jpg ['1080', '1080', 'JPEG']
+ok pin-1000x1500.jpg ['1000', '1500', 'JPEG']
+asset image-f4321a55b1dbb6641b97755425d90e64aaf32ffa-1376x768-jpg
+{"transactionId":"bmYt5aR7V8C9tRa9ijSQz0","results":[{"id":"drafts.blogPost-epic-universe-with-kids-rides-by-height","operation":"update"}]}
+verify {"_type": "image", "alt": "A family of four seen from behind, a small child riding on dad's shoulders and another child holding mom's hand, walks a stone garden promenade toward a bronze ring-globe fountain, with a cream castle with blue-and-gold spires on a hill, a red-and-teal roller coaster and a striped carousel among palm trees and flower beds at sunset.", "asset": {"_ref": "image-f4321a55b1dbb6641b97755425d90e64aaf32ffa-1376x768-jpg", "_type": "reference"}}

@@ -2,7 +2,7 @@
 Status: **DRAFT. Do not queue, do not shareNow, do not create Buffer posts or ideas.** Nothing was sent to Buffer.
 - The post is a Sanity draft (`drafts.blogPost-epic-universe-with-kids-rides-by-height`) and is **not live yet**. The URLs below 404 until it is published.
 - Use only after Bennett approves publish + queue (via Plan Your Park CEO).
-- **Images:** new, original art for this post (specs + prompts in `README.md`): `images/hero-1376x768.jpg`, `images/instagram-1x1.jpg`, `images/pin-1000x1500.jpg`. **Status: PENDING generation** (no image generator was available to the subagent on 2026-12-14). Alt text below is the planned alt text; update it to match the final images.
+- **Images:** new, original art for this post (specs + prompts in `README.md`): `images/hero-1376x768.jpg`, `images/instagram-1x1.jpg`, `images/pin-1000x1500.jpg`. **Status: DONE** (generated and saved 2026-12-14; alt text below matches the final images).
 - **Instagram bio:** points to https://planyourpark.com/links/, which updates from Sanity on each deploy. No per-post bio swap needed.
 
 Slug: `epic-universe-with-kids-rides-by-height` · Campaign: `evergreen-2026-12` (UTM scheme per ops/distribution.md)
@@ -27,7 +27,7 @@ https://planyourpark.com/blog/epic-universe-with-kids-rides-by-height/?utm_sourc
 
 ## Instagram (planyourparknow)
 **Image:** `images/instagram-1x1.jpg` (1080×1080)
-**Alt text (planned):** Two laughing kids with arms raised ride side by side on a whimsical, original star-patterned carousel creature under a glowing canopy of lights, with a parent smiling beside them and palm trees blurred in the background.
+**Alt text:** Two laughing kids with arms raised ride a carousel side by side, one on a midnight-blue winged lion with gold stars and one beside a purple peacock, as their smiling mom holds a golden pole under a canopy of glowing bulbs and star-shaped lights.
 
 **Caption:**
 What can your kid ride at Epic Universe? 🌟🎢
@@ -49,13 +49,13 @@ Full guide + a simple day plan: link in bio.
 - **Description:** Planning Universal Epic Universe with kids? See all 11 rides sorted by Universal's official height minimums: two no-minimum rides, Yoshi's Adventure at 34 inches, five rides that open up at 40 inches (including Mario Kart and Hiccup's Wing Gliders) and three 48-inch thrill rides. Includes the Fyre Drill closure (Jan 25 – Feb 4, 2027), the best world for little kids, Child Swap tips and a simple day plan for mixed-height families. Checked December 14, 2026.
 - **Board:** **Orlando Theme Parks** (boardServiceId `1106900483355706576`), the existing board used in prior packs. Not re-checked in Buffer (no Buffer API used).
 - **Image:** `images/pin-1000x1500.jpg` (1000×1500, center-cropped to 2:3)
-- **Alt text (planned):** A child on a parent's shoulders watches a bright, original family coaster swoop past palm trees and a glowing bronze ring-globe sculpture in a theme park at sunset.
+- **Alt text:** A preschooler on a parent's shoulders points up excitedly at a teal family roller coaster full of cheering riders, above a golden star-cutout globe fountain, with a cream castle with blue spires, palm trees and pink flowers at sunset.
 - **Destination URL:** https://planyourpark.com/blog/epic-universe-with-kids-rides-by-height/?utm_source=pinterest&utm_medium=social&utm_campaign=evergreen-2026-12&utm_content=epic-universe-with-kids-rides-by-height
 
 ## Checks
 - [x] UTM matches the approved scheme exactly (verified by `utm_check.py`, output in `utm-check.txt`)
 - [x] Heights, dates and closures match the post and Universal's official pages (accessed 2026-12-14)
 - [x] No prices; no baked-in text in image prompts; no Universal/Nintendo/Disney logos or trademarked characters in prompts
-- [ ] Images generated, reviewed and saved to `images/` (PENDING — see README.md)
+- [x] Images generated, reviewed and saved to `images/` (hero set on the Sanity draft; see README.md)
 - [ ] Post published (blocked: needs Bennett's approval)
 - [ ] Times confirmed by CEO; not queued
