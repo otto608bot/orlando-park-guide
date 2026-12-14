@@ -1,0 +1,3 @@
+{"transactionId":"bmYt5aR7V8C9tRa9ijLp7O","results":[{"id":"drafts.r5PBb5Nahg2bY9oktiHnab","operation":"create"},{"id":"drafts.UzjbPEJ4gI65TQn8dVaTDu","operation":"create"}]}
+verify drafts.UzjbPEJ4gI65TQn8dVaTDu draft name: Harry Potter and the Battle at the Ministry | published name still: Battle of the Ministry of Magic | hR 40
+verify drafts.r5PBb5Nahg2bY9oktiHnab draft name: Mine-Cart Madness | published name still: Donkey Kong Mine Cart Madness | hR 40

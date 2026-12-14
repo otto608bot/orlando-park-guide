@@ -1,0 +1,18 @@
+Content integrity — 25 post(s) checked
+  Issues: 0  |  High: 0
+
+OK — no cliffhangers / empty bodies / mid-clause endings flagged.
+exit 0
+
+--- Draft check (local sanity-doc.json via analyze_post):
+{
+ "slug": "epic-universe-with-kids-rides-by-height",
+ "title": "Epic Universe with Kids: Rides by Height, Best Picks, and a Simple Plan (2027)",
+ "updatedAt": null,
+ "bodyChars": 13939,
+ "blockCount": 82,
+ "severity": "ok",
+ "flags": [],
+ "details": [],
+ "url": "https://planyourpark.com/blog/epic-universe-with-kids-rides-by-height/"
+}

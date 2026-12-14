@@ -1,6 +1,11 @@
 # Backlog
 
 ## P0 — this sprint
+- [ ] **Epic Universe with kids (2026-12-14)** — Sanity draft `drafts.blogPost-epic-universe-with-kids-rides-by-height` + ride-name drafts (Battle at the Ministry, Mine-Cart Madness) await review; original hero/IG/pin pending (`ops/buffer/epic-universe-with-kids-rides-by-height-2026-12/README.md`) — `ops/drafts/epic-universe-with-kids/QA-NOTES.md`
+- [ ] **CTR refresh: `epic-universe-rides-ranked-guide`** (1,023 impr / 0 clicks / pos 16.0, 28d to 2026-12-12) — retarget to "best rides ranked", add heights summary + link to the Epic with-kids post to avoid cannibalization
+- [ ] **Fyre Drill closure Jan 25 – Feb 4, 2027** — flip `eu-fyre-drill` isClosed as a draft when it starts; revert after
+- [ ] **Topic candidate: Orlando theme park tickets for families** (tickets/deals cluster 158 queries / 544 impr / 0 clicks / pos 29; family subset 17 / 44, 28d to 2026-12-12)
+- [ ] **live_blog_qa vs Amazon pick boxes** — PR #85 pick-box cards now trip `overlong_amazon_anchor` (55 high on production 2026-12-14); adjust the rule or the card markup
 - [x] **Deploy GA4 affiliate-click tracking** — live 2026-09-25 (`408cc2c`, Netlify `6ab67243c35a3a0008e66abc`); first event review due after 7–14 days — `ops/weekly/2026-09-25-affiliate-tracking-deploy.md`
 - [x] **Parks hub mobile decision chooser + Disney vs Universal kids post** — live 2026-09-25 (`cf74148`, Netlify `6ab6f4b389ed7300089baf7a`); watch `park_decision_click` + CTR — `ops/weekly/2026-09-25-parks-mobile-disney-vs-universal-deploy.md`
 - [ ] **CTR package: parks hub** (229 impr / 0 clk / pos 29.1) — title/H1/intro + height-landing + ticket links (draft→dual QA→approve)

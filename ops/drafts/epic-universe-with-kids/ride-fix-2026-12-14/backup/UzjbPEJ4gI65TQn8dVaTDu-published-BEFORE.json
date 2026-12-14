@@ -1,0 +1,21 @@
+{
+ "_createdAt": "2026-03-31T21:34:11Z",
+ "_id": "UzjbPEJ4gI65TQn8dVaTDu",
+ "_rev": "VJmvqbMO4RfGA2q2jKnvgg",
+ "_type": "ride",
+ "_updatedAt": "2026-11-18T01:48:37Z",
+ "accessibility": [
+  "wheelchair"
+ ],
+ "description": "Travel through the Ministry of Magic to stop Dolores Umbridge in this technologically advanced dark ride. An immersive Harry Potter experience.",
+ "heightRequirement": 40,
+ "land": "Ministry of Magic",
+ "name": "Battle of the Ministry of Magic",
+ "park": "Epic Universe",
+ "rideType": "Dark Ride",
+ "slug": {
+  "_type": "slug",
+  "current": "eu-battle-ministry"
+ },
+ "thrillLevel": 3
+}

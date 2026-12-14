@@ -1,0 +1,40 @@
+[
+ {
+  "create": {
+   "_type": "ride",
+   "accessibility": [
+    "wheelchair"
+   ],
+   "description": "Travel through the Ministry of Magic to stop Dolores Umbridge in this technologically advanced dark ride. An immersive Harry Potter experience.",
+   "heightRequirement": 40,
+   "land": "Ministry of Magic",
+   "name": "Harry Potter and the Battle at the Ministry",
+   "park": "Epic Universe",
+   "rideType": "Dark Ride",
+   "slug": {
+    "_type": "slug",
+    "current": "eu-battle-ministry"
+   },
+   "thrillLevel": 3,
+   "_id": "drafts.UzjbPEJ4gI65TQn8dVaTDu"
+  }
+ },
+ {
+  "create": {
+   "_type": "ride",
+   "accessibility": [],
+   "description": "A thrilling family coaster through the Donkey Kong Mine with tech that creates the illusion of jumping over broken track sections.",
+   "heightRequirement": 40,
+   "land": "Super Nintendo World",
+   "name": "Mine-Cart Madness",
+   "park": "Epic Universe",
+   "rideType": "Family Coaster",
+   "slug": {
+    "_type": "slug",
+    "current": "eu-mine-cart"
+   },
+   "thrillLevel": 3,
+   "_id": "drafts.r5PBb5Nahg2bY9oktiHnab"
+  }
+ }
+]
