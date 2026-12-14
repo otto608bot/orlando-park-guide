@@ -8,7 +8,7 @@ Weekly post package (2026-12-14): **Epic Universe with Kids: Rides by Height, Be
 - Dual QA: `qa.py` 110/110; integrity clean; local rendered check 0 high (6 template mediums). Notes: `QA-NOTES.md`.
 - Social pack (DRAFT, nothing sent to Buffer): `ops/buffer/epic-universe-with-kids-rides-by-height-2026-12/`.
 - Amazon: `planyourpar0a-20` only.
-- Images: new, original hero (1376×768), Instagram (1080×1080) and pin (1000×1500) in `ops/buffer/epic-universe-with-kids-rides-by-height-2026-12/images/`, alt text updated. Hero set on the Sanity **draft** only (rev `bmYt5aR7V8C9tRa9ijSQz0`); no published doc exists.
-- **Review note:** please give the hero castle (cream with blue-and-gold spires, also in the pin) a quick look-alike check against real park castles before publishing.
+- Images: REAL Wikimedia Commons photos of Epic Universe, swapped in 2026-12-14 to replace the generated art (Bennett rejected generated ride and park art): hero (1376×768, Cosmos Fountain in Celestial Park), Instagram (1080×1080, Hiccup's Wing Gliders) and pin (1000×1500, Isle of Berk). Alt text updated. Credits in `ops/buffer/epic-universe-with-kids-rides-by-height-2026-12/CREDITS.md`. Photo hero set on the Sanity **draft** only (asset `image-9e6b8878f50ed90c74cfe0d89caa8e6f10d85f2f-1376x768-jpg`); no published doc exists.
+- The earlier castle look-alike flag is resolved: none of the photos shows a castle.
 
 Do not merge without Bennett's approval. Do not publish the Sanity draft from this PR.

@@ -1,5 +1,5 @@
 # QA notes: epic-universe-with-kids-rides-by-height (2026-12-14)
-Sanity draft: `drafts.blogPost-epic-universe-with-kids-rides-by-height` (82 blocks, ~2,420 words, readTime 11). **Not published.** Hero NOT set yet (images pending; see `ops/buffer/epic-universe-with-kids-rides-by-height-2026-12/README.md` and `finish.py`).
+Sanity draft: `drafts.blogPost-epic-universe-with-kids-rides-by-height` (82 blocks, ~2,420 words, readTime 11). **Not published.** Hero set on the draft: real Wikimedia Commons photo (Cosmos Fountain, Celestial Park), swapped in 2026-12-14 to replace the generated art; credits in `ops/buffer/epic-universe-with-kids-rides-by-height-2026-12/CREDITS.md`.
 
 ## Sources (all accessed 2026-12-14, saved in `official/`)
 - Universal ride height requirements page (`uo-heights.txt`): all 11 Epic heights, supervising-companion rules, test-seat asterisks, no hand-held infants on Carousel/Fyre Drill.
@@ -28,3 +28,7 @@ Manual review fixes during QA: Volcano Bay closure added to the 3–5-day P2P li
 1. Cannibalization: `epic-universe-rides-ranked-guide` (1,023 impr / 0 clicks) currently catches the kids/height queries. Recommend a follow-up CTR refresh that retargets it to "best rides ranked" and links here.
 2. Amazon: per instruction this post uses `planyourpar0a-20` only and was **not** mapped to `pyp-heights-20` like the other series posts.
 3. Re-check on publish day: Fyre Drill window, holiday end date (Jan 3), Volcano Bay date.
+
+## Image swap (2026-12-14)
+- All three images (hero, Instagram, pin) are now real Wikimedia Commons photos of Epic Universe, replacing the generated art. The generated hero and pin had a castle that looked like Cinderella Castle; the castle flag is resolved. Credits: `ops/buffer/epic-universe-with-kids-rides-by-height-2026-12/CREDITS.md`.
+- Sanity draft hero updated to the photo asset `image-9e6b8878f50ed90c74cfe0d89caa8e6f10d85f2f-1376x768-jpg` with new alt text. Draft only; nothing published.
