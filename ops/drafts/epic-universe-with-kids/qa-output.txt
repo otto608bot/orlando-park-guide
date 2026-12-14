@@ -1,0 +1,113 @@
+== QA PASS 1
+PASS link /affiliate-disclosure/ 200
+PASS anchor<=60 "See our affiliate disclosure" 
+PASS link /rides/for/epic-universe-under-40/ 200
+PASS anchor<=60 "Epic Universe rides under 40 i" 
+PASS link /rides/for/epic-universe-all/ 200
+PASS anchor<=60 "every Epic Universe ride" 
+PASS link /blog/universal-orlando-height-requirements/ 200
+PASS anchor<=60 "Universal height requirements " 
+PASS link /blog/islands-of-adventure-with-kids-rides-by-height/ 200
+PASS anchor<=60 "Islands of Adventure with kids" 
+PASS link /rides/for/epic-universe-calm-under-40/ 200
+PASS anchor<=60 "calm Epic Universe rides under" 
+PASS link /rides/for/epic-universe-under-40/ 200
+PASS anchor<=60 "Epic Universe rides under 40 i" 
+PASS link /rides/for/epic-universe-48/ 200
+PASS anchor<=60 "48-inch Epic Universe list" 
+PASS link /blog/epic-universe-1-day-plan/ 200
+PASS anchor<=60 "Epic Universe 1-day plan" 
+PASS link /parks/epic-universe/ 200
+PASS anchor<=60 "Epic Universe park page" 
+PASS link /blog/universal-orlando-parks-with-kids/ 200
+PASS anchor<=60 "Universal Orlando parks with k" 
+PASS link /blog/epic-universe-rides-ranked-guide/ 200
+PASS anchor<=60 "Epic Universe rides ranked" 
+PASS link https://www.amazon.com/dp/B0CP74JJ3Z?tag=planyourpar0a-20 200
+PASS anchor<=60 "rain poncho pack" 
+PASS link https://www.amazon.com/dp/B0BTHVCV49?tag=planyourpar0a-20 200
+PASS anchor<=60 "waterproof phone pouch" 
+PASS link https://www.amazon.com/dp/B0DT12DNVF?tag=planyourpar0a-20 200
+PASS anchor<=60 "portable power bank" 
+PASS link /blog/disney-world-packing-list-kids/ 200
+PASS anchor<=60 "Disney World kids packing list" 
+PASS link /blog/epic-universe-tickets-guide/ 200
+PASS anchor<=60 "Epic Universe tickets guide" 
+PASS link /deals/ 200
+PASS anchor<=60 "Universal and Orlando deals pa" 
+PASS link /parks/ 200
+PASS anchor<=60 "park chooser" 
+PASS link /rides/for/epic-universe-48/ 200
+PASS anchor<=60 "Epic Universe rides at 48 inch" 
+PASS link /blog/universal-orlando-parks-with-kids/ 200
+PASS anchor<=60 "Universal Orlando parks with k" 
+PASS amazon links use ONLY tag=planyourpar0a-20 
+PASS no empty headings 
+PASS no empty list items 
+PASS no markdown tables (renderer) 
+PASS internal links have trailing slash 
+PASS excerpt <=170 chars (170) 
+PASS title <=90 chars (78) 
+PASS title has primary query 
+== QA PASS 2
+PASS disclosure is first block and before first affiliate link 
+PASS links ride finder Epic >=5 6
+PASS links park chooser /parks/ 
+PASS links /deals/ 
+PASS links park page 
+PASS links ranked guide + 1-day plan (cannibalization mgmt) 
+PASS no first-person lore / invented visits 
+PASS no prices 
+PASS no Genie+ / Lightning Lane (wrong resort) 
+PASS official height page Yoshi's Adventure=34 
+PASS official height page Mario Kart=40 
+PASS official height page Mine-Cart Madness=40 
+PASS official height page Hiccup's Wing Gliders=40 
+PASS official height page Battle at the Ministry=40 
+PASS official height page Curse of the Werewolf=40 
+PASS official height page Stardust Racers=48 
+PASS official height page Dragon Racer's Rally=48 
+PASS official height page Monsters Unchained=48 
+PASS official ride page Yoshi's Adventure=34 
+PASS official ride page Mario Kart=40 
+PASS official ride page Mine-Cart Madness=40 
+PASS official ride page Hiccup's Wing Gliders=40 
+PASS official ride page Battle at the Ministry=40 
+PASS official ride page Curse of the Werewolf=40 
+PASS official ride page Stardust Racers=48 
+PASS official ride page Dragon Racer's Rally=48 
+PASS official ride page Monsters Unchained=48 
+PASS official ride page constellation-carousel no minimum 
+PASS official ride page fyre-drill no minimum 
+PASS glance lists Yoshi's Adventure under 34 in 
+PASS glance lists Mario Kart under 40 in 
+PASS glance lists Mine-Cart Madness under 40 in 
+PASS glance lists Hiccup's Wing Gliders under 40 in 
+PASS glance lists Battle at the Ministry under 40 in 
+PASS glance lists Curse of the Werewolf under 40 in 
+PASS glance lists Stardust Racers under 48 in 
+PASS glance lists Dragon Racer's Rally under 48 in 
+PASS glance lists Monsters Unchained under 48 in 
+PASS glance no-minimum = Carousel + Fyre Drill 
+PASS counts 2 / 3 / 8 / 11 consistent 
+PASS Fyre Drill closure official Jan 25-Feb 4 2027 
+PASS body Fyre Drill closure dates 
+PASS Epic: only Fyre Drill on closures list 
+PASS JPRA Jan 27, 2027 official + body 
+PASS Volcano Bay closure official + mentioned 
+PASS holiday dates official 
+PASS Snoggletog + SNW decor official 
+PASS free queue lockers Hiccup/Monsters/Stardust official 
+PASS Family Care Center by Ministry official 
+PASS Stardust metal detector official 
+PASS infant list official (Astronomica, Cirque, Untrainable Dragon, Viking) 
+PASS constellation-carousel no hand-held infants official 
+PASS fyre-drill no hand-held infants official 
+PASS P2P incl Epic + Express Unlimited not at Epic official 
+PASS two indoor sit-down stage shows (official blog) 
+PASS quotes verbatim in official pages 
+PASS heights dated 
+PASS no age-to-height mapping 
+PASS no crowd/wait predictions 
+PASS no Disney trademarks / wrong-resort names 
+fails 0 of 110

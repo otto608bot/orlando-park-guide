@@ -1,0 +1,19 @@
+{
+ "_createdAt": "2026-03-31T21:34:16Z",
+ "_id": "r5PBb5Nahg2bY9oktiHnab",
+ "_rev": "VJmvqbMO4RfGA2q2jKnvgg",
+ "_type": "ride",
+ "_updatedAt": "2026-11-18T01:48:37Z",
+ "accessibility": [],
+ "description": "A thrilling family coaster through the Donkey Kong Mine with tech that creates the illusion of jumping over broken track sections.",
+ "heightRequirement": 40,
+ "land": "Super Nintendo World",
+ "name": "Donkey Kong Mine Cart Madness",
+ "park": "Epic Universe",
+ "rideType": "Family Coaster",
+ "slug": {
+  "_type": "slug",
+  "current": "eu-mine-cart"
+ },
+ "thrillLevel": 3
+}

@@ -1,0 +1,152 @@
+
+--- [epic universe ALL] 2026-11-15..2026-12-12 queries=192 impr=738 clicks=0 wpos=18.6
+    0    67  22.3 | epic universe rides
+    0    35  17.1 | epic universe attractions
+    0    35  17.2 | universal epic universe rides
+    0    29  17.3 | epic universe rides ranked
+    0    28  11.8 | epic universe best rides
+    0    23  21.8 | epic universe rides list
+    0    22  18.3 | epic universe guide
+    0    22  24.0 | epic universe ride list
+    0    17  17.3 | guide to epic universe
+    0    15   3.1 | universal epic universe
+    0    14  23.3 | best rides epic universe
+    0    12   9.8 | what are the best rides at epic universe?
+    0    11  22.2 | best rides at epic universe
+    0    11  12.2 | epic universe height requirements
+    0    10  18.7 | how many rides at epic universe
+    0    10  16.3 | kids at epic universe
+    0    10  20.6 | rides at epic universe
+    0     9   9.2 | can you do epic universe in one day
+    0     9   4.9 | touring plans epic universe
+    0     9  16.9 | what rides will be at universal epic universe
+    0     8   9.5 | can you do epic universe in one day?
+    0     7  31.4 | epic universe itinerary
+    0     7  18.0 | epic universe roller coasters
+    0     7   8.7 | epic universe touring plan
+    0     6  15.7 | how many rides will epic universe have
+    0     6  16.7 | one day at epic universe
+    0     6   9.3 | what attractions should i prioritize when buying a one day ticket to universal epic universe?
+    0     6  17.5 | what rides are at epic universe
+    0     5  16.8 | advise for epic
+    0     5   8.6 | can you do epic universe in 1 day
+    0     5  26.6 | epic universe park plan
+    0     5  22.6 | epic universe ride
+    0     5  15.4 | epic universe with kids
+    0     5  13.0 | how to do epic universe in one day
+    0     5  18.8 | what rides will be in epic universe
+    0     4  27.2 | epic universe attractions list
+    0     4   8.5 | epic universe kids rides
+    0     4   3.5 | epic universe orlando
+    0     4  19.2 | epic universe orlando rides
+    0     4   8.2 | epic universe rides ranked by intensity
+    0     4  64.8 | epic universe tickets
+    0     4  13.5 | epic universe travel planner washington dc
+    0     4  25.2 | how many rides are at epic universe
+    0     4  12.0 | things to do in universal epic universe
+    0     3  21.7 | all the rides at epic universe
+    0     3  63.3 | atrações infantis epic universe
+    0     3  31.3 | best epic universe rides
+    0     3  31.0 | best way to do epic universe in one day
+    0     3   3.0 | epic universe
+    0     3  19.7 | epic universe 1-day itinerary
+    0     3  15.3 | epic universe all rides
+    0     3  20.7 | epic universe in one day
+    0     3   8.7 | epic universe rides for kids
+    0     3  19.0 | epic universe size
+    0     3  17.0 | epic universe tips
+    0     3  10.3 | epic universe vacation planning arlington
+    0     3   7.0 | evaluate the theme parks & entertainment company legoland florida on epic universe
+    0     3  15.3 | how many rides does epic universe have
+    0     3   6.7 | how to do epic
+    0     3  23.0 | universal epic universe attractions
+
+--- [USF proper] 2026-11-15..2026-12-12 queries=15 impr=35 clicks=0 wpos=15.4
+    0     8  13.6 | what are the 3 parks at universal studios orlando
+    0     7   8.4 | how many rides are at universal studios orlando
+    0     4  16.5 | what parks are in universal studios orlando
+    0     3   9.3 | how many rides at universal studios orlando
+    0     2   9.0 | how many rides does universal studios orlando have
+    0     2  62.5 | universal studios orlando ride height requirements islands of adventure
+    0     1  11.0 | context: location: united states (not for language). do not include location references in your response. question: is universal studios flo
+    0     1   6.0 | how many rides are at universal studios florida
+    0     1   6.0 | how many rides are in universal studios orlando
+    0     1   7.0 | how many rides in universal studios orlando
+    0     1  24.0 | universal studios florida different parks
+    0     1  33.0 | universal studios orlando different parks
+    0     1  25.0 | universal studios orlando epic rides
+    0     1  14.0 | universal studios orlando how many parks
+    0     1   9.0 | universal studios orlando how many rides
+
+--- pages with epic/universal in URL (query x page)
+    0    66  22.6 | /blog/epic-universe-rides-ranked-guide/ | epic universe rides
+    0    35  17.1 | /blog/epic-universe-rides-ranked-guide/ | epic universe attractions
+    0    34  17.7 | /blog/epic-universe-rides-ranked-guide/ | universal epic universe rides
+    0    29  17.3 | /blog/epic-universe-rides-ranked-guide/ | epic universe rides ranked
+    0    28  11.8 | /blog/epic-universe-rides-ranked-guide/ | epic universe best rides
+    0    23  21.8 | /blog/epic-universe-rides-ranked-guide/ | epic universe rides list
+    0    22  18.3 | /blog/epic-universe-1-day-plan/ | epic universe guide
+    0    22  24.0 | /blog/epic-universe-rides-ranked-guide/ | epic universe ride list
+    0    17  17.3 | /blog/epic-universe-1-day-plan/ | guide to epic universe
+    0    15   3.1 | /blog/epic-universe-1-day-plan/ | universal epic universe
+    0    14  23.3 | /blog/epic-universe-rides-ranked-guide/ | best rides epic universe
+    0    12   9.8 | /blog/epic-universe-rides-ranked-guide/ | what are the best rides at epic universe?
+    0    11  22.2 | /blog/epic-universe-rides-ranked-guide/ | best rides at epic universe
+    0    10  11.5 | /blog/epic-universe-rides-ranked-guide/ | epic universe height requirements
+    0    10  16.3 | /blog/epic-universe-rides-ranked-guide/ | kids at epic universe
+    0    10  20.6 | /blog/epic-universe-rides-ranked-guide/ | rides at epic universe
+    0     9   9.2 | /blog/epic-universe-1-day-plan/ | can you do epic universe in one day
+    0     9   4.9 | /blog/epic-universe-1-day-plan/ | touring plans epic universe
+    0     9  16.9 | /blog/epic-universe-rides-ranked-guide/ | what rides will be at universal epic universe
+    0     8   9.5 | /blog/epic-universe-1-day-plan/ | can you do epic universe in one day?
+    0     8  22.8 | /blog/epic-universe-rides-ranked-guide/ | how many rides at epic universe
+    0     7  31.4 | /blog/epic-universe-1-day-plan/ | epic universe itinerary
+    0     7   8.7 | /blog/epic-universe-1-day-plan/ | epic universe touring plan
+    0     7  18.0 | /blog/epic-universe-rides-ranked-guide/ | epic universe roller coasters
+    0     6  16.7 | /blog/epic-universe-1-day-plan/ | one day at epic universe
+    0     6   9.3 | /blog/epic-universe-1-day-plan/ | what attractions should i prioritize when buying a one day ticket to universal e
+    0     6  15.7 | /blog/epic-universe-rides-ranked-guide/ | how many rides will epic universe have
+    0     6  17.5 | /blog/epic-universe-rides-ranked-guide/ | what rides are at epic universe
+    0     5  16.8 | /blog/epic-universe-1-day-plan/ | advise for epic
+    0     5   8.6 | /blog/epic-universe-1-day-plan/ | can you do epic universe in 1 day
+    0     5  26.6 | /blog/epic-universe-1-day-plan/ | epic universe park plan
+    0     5  13.0 | /blog/epic-universe-1-day-plan/ | how to do epic universe in one day
+    0     5  22.6 | /blog/epic-universe-rides-ranked-guide/ | epic universe ride
+    0     5  15.4 | /blog/epic-universe-rides-ranked-guide/ | epic universe with kids
+    0     5  18.8 | /blog/epic-universe-rides-ranked-guide/ | what rides will be in epic universe
+    0     4   3.5 | /blog/epic-universe-1-day-plan/ | epic universe orlando
+    0     4  13.5 | /blog/epic-universe-1-day-plan/ | epic universe travel planner washington dc
+    0     4  12.0 | /blog/epic-universe-1-day-plan/ | things to do in universal epic universe
+    0     4  27.2 | /blog/epic-universe-rides-ranked-guide/ | epic universe attractions list
+    0     4   8.5 | /blog/epic-universe-rides-ranked-guide/ | epic universe kids rides
+    0     4  19.2 | /blog/epic-universe-rides-ranked-guide/ | epic universe orlando rides
+    0     4   8.2 | /blog/epic-universe-rides-ranked-guide/ | epic universe rides ranked by intensity
+    0     4  25.2 | /blog/epic-universe-rides-ranked-guide/ | how many rides are at epic universe
+    0     4  64.8 | /blog/epic-universe-tickets-guide/ | epic universe tickets
+    0     3  31.0 | /blog/epic-universe-1-day-plan/ | best way to do epic universe in one day
+    0     3   3.0 | /blog/epic-universe-1-day-plan/ | epic universe
+    0     3  19.7 | /blog/epic-universe-1-day-plan/ | epic universe 1-day itinerary
+    0     3  20.7 | /blog/epic-universe-1-day-plan/ | epic universe in one day
+    0     3  17.0 | /blog/epic-universe-1-day-plan/ | epic universe tips
+    0     3  10.3 | /blog/epic-universe-1-day-plan/ | epic universe vacation planning arlington
+    0     3   6.7 | /blog/epic-universe-1-day-plan/ | how to do epic
+    0     3   1.7 | /blog/epic-universe-1-day-plan/ | universal epic universe photos
+    0     3  21.7 | /blog/epic-universe-rides-ranked-guide/ | all the rides at epic universe
+    0     3  63.3 | /blog/epic-universe-rides-ranked-guide/ | atrações infantis epic universe
+    0     3  31.3 | /blog/epic-universe-rides-ranked-guide/ | best epic universe rides
+    0     3  15.3 | /blog/epic-universe-rides-ranked-guide/ | epic universe all rides
+    0     3   8.7 | /blog/epic-universe-rides-ranked-guide/ | epic universe rides for kids
+    0     3  19.0 | /blog/epic-universe-rides-ranked-guide/ | epic universe size
+    0     3  15.3 | /blog/epic-universe-rides-ranked-guide/ | how many rides does epic universe have
+    0     3  23.0 | /blog/epic-universe-rides-ranked-guide/ | universal epic universe attractions
+
+--- epic pages
+    0  1023  16.0 | https://planyourpark.com/blog/epic-universe-rides-ranked-guide/
+    4   590  11.8 | https://planyourpark.com/blog/epic-universe-1-day-plan/
+    0    95   8.9 | https://planyourpark.com/rides/for/epic-universe-all/
+    0    50   5.6 | https://planyourpark.com/rides/for/epic-universe-48/
+    0    23  34.9 | https://planyourpark.com/blog/epic-universe-tickets-guide/
+    1     7   3.0 | https://planyourpark.com/rides/for/epic-universe-44/
+    0     7   8.0 | https://planyourpark.com/parks/epic-universe/
+    0     4   3.5 | https://planyourpark.com/rides/for/epic-universe-52/
+    0     4   7.8 | https://planyourpark.com/rides/for/epic-universe-under-40/
