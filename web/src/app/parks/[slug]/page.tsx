@@ -8,6 +8,7 @@ import FilterSidebar from "@/components/FilterSidebar";
 import { getParkTicketLink } from "@/config/affiliate-links";
 import { rideLinkFor } from "@/lib/ride-presets";
 import { createPageMetadata, SITE_URL } from "@/lib/seo";
+import { sanityThumb } from "@/lib/link-in-bio";
 
 interface ParkPageProps {
   params: Promise<{ slug: string }>;
@@ -383,7 +384,7 @@ export default async function ParkDetailPage({ params }: ParkPageProps) {
       />
       {/* Hero Section */}
       <div className="park-hero" style={{ '--park-accent': accentColor } as React.CSSProperties}>
-        <img src={imageSrc} alt={park.image?.alt || park.name} className="park-hero-img" />
+        <img src={imageSrc} alt={park.image?.alt || park.name} className="park-hero-img" decoding="async" fetchPriority="high" />
         <div className="park-hero-overlay" />
         <div className="park-hero-content">
           <Link href="/parks" className="back-link">
@@ -486,7 +487,7 @@ export default async function ParkDetailPage({ params }: ParkPageProps) {
                 <Link key={post._id} href={`/blog/${post.slug?.current}`} className="park-blog-card">
                   {post.heroImage?.asset?.url && (
                     <div className="park-blog-img">
-                      <img src={post.heroImage.asset.url} alt={post.heroImage.alt || post.title} />
+                      <img src={sanityThumb(post.heroImage.asset.url, 800, 450) || post.heroImage.asset.url} alt={post.heroImage.alt || post.title} loading="lazy" decoding="async" />
                     </div>
                   )}
                   <div className="park-blog-info">

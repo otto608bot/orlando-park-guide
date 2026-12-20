@@ -118,7 +118,7 @@ export default function HomepageRides({ allRides, totalCount }: HomepageRidesPro
           <div key={park.slug} className="park-card">
             <Link href={buildParkHref(park.slug)} className="park-card-link">
               <div className="park-card-image">
-                <img src={`/${PARK_MAP[park.name]?.image || 'Disney-World.webp'}`} alt={park.name} />
+                <img src={`/${PARK_MAP[park.name]?.image || 'Disney-World.webp'}`} alt={park.name} loading="lazy" decoding="async" />
                 <div className="park-card-overlay" />
               </div>
               <div className="park-card-content">

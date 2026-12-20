@@ -114,6 +114,7 @@ export default async function LinksPage() {
               alt={newest.heroImage?.alt || ""}
               width={800}
               height={450}
+              decoding="async"
             />
             <div className="links-featured-body">
               <span className="links-featured-title">{newest.title}</span>
@@ -147,6 +148,7 @@ export default async function LinksPage() {
                     width={96}
                     height={54}
                     loading="lazy"
+                    decoding="async"
                   />
                   <span className="links-post-text">
                     <span className="links-post-title">{post.title}</span>

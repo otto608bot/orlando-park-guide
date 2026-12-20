@@ -5,7 +5,7 @@ export default function Footer() {
     <footer className="site-footer">
       <div className="footer-inner">
         <div className="footer-brand">
-          <img src="/logo-full.png" alt="Plan Your Park" className="footer-logo" />
+          <img src="/logo-full.png" alt="Plan Your Park" className="footer-logo" loading="lazy" decoding="async" />
         </div>
 
         <nav className="footer-links">

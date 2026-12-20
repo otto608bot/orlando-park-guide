@@ -43,7 +43,7 @@ export default function ParkCard({ park }: ParkCardProps) {
   return (
     <Link href={`/parks/${park.slug.current}`} className="park-card">
       <div className="park-card-image">
-        <img src={imageSrc} alt={altText} />
+        <img src={imageSrc} alt={altText} loading="lazy" decoding="async" />
       </div>
       <div className="park-card-content">
         <h3>{park.name}</h3>

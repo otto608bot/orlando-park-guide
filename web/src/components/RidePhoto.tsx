@@ -35,6 +35,7 @@ export default function RidePhoto({ ride, alt, placeholderClassName }: RidePhoto
     <img
       src={src}
       alt={alt ?? ride.name}
+      loading="lazy"
       decoding="async"
       onError={() => setFailed(true)}
     />
