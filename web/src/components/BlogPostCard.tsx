@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { sanityThumb } from '@/lib/link-in-bio';
 
 interface BlogPostCardProps {
   post: {
@@ -62,9 +63,9 @@ export default function BlogPostCard({ post }: BlogPostCardProps) {
     <Link href={`/blog/${post.slug.current}`} className="blog-post-card">
       <div className="blog-post-card-image">
         {post.heroImage?.asset?.url ? (
-          <img src={post.heroImage.asset.url} alt={post.heroImage.alt || post.title} />
+          <img src={sanityThumb(post.heroImage.asset.url, 800, 450) || post.heroImage.asset.url} alt={post.heroImage.alt || post.title} loading="lazy" decoding="async" />
         ) : (
-          <img src={fallbackImage} alt={post.title} className="blog-post-fallback-img" />
+          <img src={fallbackImage} alt={post.title} className="blog-post-fallback-img" loading="lazy" decoding="async" />
         )}
       </div>
       <div className="blog-post-card-content">

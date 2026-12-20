@@ -36,5 +36,5 @@ export function sanityThumb(url: string | null | undefined, width: number, heigh
   if (!url) return null;
   if (!url.startsWith("https://cdn.sanity.io/")) return url;
   const sep = url.includes("?") ? "&" : "?";
-  return `${url}${sep}w=${width}&h=${height}&fit=crop&auto=format`;
+  return `${url}${sep}w=${width}&h=${height}&fit=crop&auto=format&q=75`;
 }

@@ -1,0 +1,16 @@
+# Long-lived caching for static images (filenames are not content-hashed,
+# so 30 days instead of immutable: replaced images refresh within a month).
+/images/*
+  Cache-Control: public, max-age=2592000
+
+/*.jpg
+  Cache-Control: public, max-age=2592000
+
+/*.jpeg
+  Cache-Control: public, max-age=2592000
+
+/*.png
+  Cache-Control: public, max-age=2592000
+
+/*.webp
+  Cache-Control: public, max-age=2592000
