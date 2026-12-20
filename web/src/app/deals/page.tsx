@@ -6,13 +6,13 @@ import { AFFILIATE_LINKS } from "@/config/affiliate-links";
 import { createPageMetadata, getDealsJsonLd } from "@/lib/seo";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "Orlando Theme Park Ticket Deals for Families",
+  title: "Cheap Orlando Theme Park Tickets (2026–2027): Disney, Universal & Epic Universe Deals",
   description:
-    "Compare Disney, Universal, Epic Universe, and SeaWorld ticket deal options for family trips — plus packing gear parents actually use.",
+    "Save on Disney World, Universal Orlando, Epic Universe, SeaWorld & LEGOLAND tickets through authorized discount partners — plus parent-tested park gear.",
   path: "/deals",
 });
 
-const SPONSORED_REL = "noopener noreferrer sponsored" as const;
+const SPONSORED_REL = "sponsored noopener noreferrer" as const;
 
 
 
@@ -221,20 +221,20 @@ export default function DealsPage() {
         </p>
       </section>
 
-      {/* Viator Comparison CTA */}
+      {/* Authorized Multi-Park Comparison CTA */}
       <div className="viator-cta">
-        <div className="viator-cta-icon">🔍</div>
+        <div className="viator-cta-icon">🎟️</div>
         <div className="viator-cta-text">
-          <strong>Compare prices across multiple sellers</strong>
-          <span>Check Viator, GetYourGuide, and other marketplaces before you buy.</span>
+          <strong>Compare all authorized Orlando ticket bundles</strong>
+          <span>See current Disney World, Universal Orlando, Epic Universe &amp; combo ticket savings side by side.</span>
         </div>
         <a
-          href={AFFILIATE_LINKS.viator}
+          href={AFFILIATE_LINKS.ucDealsPage}
           target="_blank"
           rel={SPONSORED_REL}
           className="viator-cta-btn"
         >
-          Compare Tickets →
+          See All Ticket Deals →
         </a>
       </div>
 
@@ -309,10 +309,10 @@ export default function DealsPage() {
 
       {/* Email Signup */}
       <section className="deals-email">
-        <div className="deals-email-icon">🏰</div>
-        <h2>Get Weekly Disney Tips</h2>
-        <p>Closures, new rides, and money-saving tips — delivered every Tuesday.</p>
-        <NewsletterForm />
+        <div className="deals-email-icon">📋</div>
+        <h2>Get Our Free Printable Orlando Park Packing Checklist</h2>
+        <p>Instant 1-page PDF checklist for Disney World, Universal &amp; Epic Universe — plus weekly ticket deals.</p>
+        <NewsletterForm source="deals" />
       </section>
 
       <style>{`
