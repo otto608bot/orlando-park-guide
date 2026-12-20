@@ -6,6 +6,7 @@ import ParkRidesGrid from "@/components/ParkRidesGrid";
 import CharacterDiningTable from "@/components/CharacterDiningTable";
 import FilterSidebar from "@/components/FilterSidebar";
 import { getParkTicketLink } from "@/config/affiliate-links";
+import TripPlanningBanner from "@/components/TripPlanningBanner";
 import { rideLinkFor } from "@/lib/ride-presets";
 import { createPageMetadata, SITE_URL } from "@/lib/seo";
 import { sanityThumb } from "@/lib/link-in-bio";
@@ -527,6 +528,12 @@ export default async function ParkDetailPage({ params }: ParkPageProps) {
           extra cost to you.{" "}
           <Link href="/affiliate-disclosure/">Affiliate disclosure</Link>.
         </p>
+
+        <TripPlanningBanner
+          amazonSlug="parks"
+          showTicketCta={false}
+          emailSource={`park-${slug}`}
+        />
       </div>
 
       <style>{`

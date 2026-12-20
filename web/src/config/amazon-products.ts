@@ -30,7 +30,7 @@ export const AMAZON_ASSOCIATE_TAG = "planyourpar0a-20";
 export const AMAZON_DISCLOSURE =
   "As an Amazon Associate I earn from qualifying purchases.";
 
-export const AMAZON_LINK_REL = "sponsored nofollow noopener" as const;
+export const AMAZON_LINK_REL = "sponsored noopener noreferrer" as const;
 
 export type AmazonProductId =
   | "stroller-3dlite"
@@ -748,6 +748,174 @@ export const AMAZON_MODULES: AmazonModule[] = [
     title: "Our picks: A Universal Park Day",
     productIds: ["anker-zolo-20k", "frogg-toggs-chilly-pad", "cloudten-ponchos-4pk"],
   },
+  // Remaining 17 live blog posts (100% blog coverage)
+  {
+    id: "char-dining-kids",
+    slug: "best-disney-world-character-dining-kids",
+    variant: "compact",
+    title: "Our picks: Character Dining & Park Day",
+    productIds: ["autograph-castle", "thinkbaby-spf50", "anker-zolo-20k", "hydroflask-32oz"],
+  },
+  {
+    id: "char-dining-book",
+    slug: "how-to-book-disney-character-dining",
+    variant: "compact",
+    title: "Our picks: Character Meal Essentials",
+    productIds: ["autograph-castle", "anker-zolo-20k", "stroller-fan-amacool", "hydroflask-32oz"],
+  },
+  {
+    id: "epic-kids-height",
+    slug: "epic-universe-with-kids-rides-by-height",
+    variant: "compact",
+    title: "Our picks: An Epic Universe Family Day",
+    productIds: ["anker-zolo-20k", "frogg-toggs-chilly-pad", "cloudten-ponchos-4pk", "prohear-032-kids"],
+  },
+  {
+    id: "epic-tickets",
+    slug: "epic-universe-tickets-guide",
+    variant: "compact",
+    title: "Our picks: Epic Universe Park-Day Basics",
+    productIds: ["anker-zolo-20k", "hydroflask-32oz", "cloudten-ponchos-4pk", "frogg-toggs-chilly-pad"],
+  },
+  {
+    id: "epic-ranked",
+    slug: "epic-universe-rides-ranked-guide",
+    variant: "compact",
+    title: "Our picks: Epic Universe Ride Day",
+    productIds: ["anker-zolo-20k", "frogg-toggs-chilly-pad", "hiearcool-pouch-2pk", "prohear-032-kids"],
+  },
+  {
+    id: "epic-1day",
+    slug: "epic-universe-1-day-plan",
+    variant: "compact",
+    title: "Our picks: Full-Day Epic Universe Gear",
+    productIds: ["anker-zolo-20k", "frogg-toggs-chilly-pad", "hydroflask-32oz", "bandaid-proheal"],
+  },
+  {
+    id: "how-many-rides",
+    slug: "how-many-rides-orlando-theme-parks",
+    variant: "compact",
+    title: "Our picks: Multi-Park Orlando Essentials",
+    productIds: ["stroller-fan-amacool", "anker-zolo-20k", "frogg-toggs-chilly-pad", "cloudten-ponchos-4pk"],
+  },
+  {
+    id: "ioa-kids-height",
+    slug: "islands-of-adventure-with-kids-rides-by-height",
+    variant: "compact",
+    title: "Our picks: Islands of Adventure & Water Rides",
+    productIds: ["hiearcool-pouch-2pk", "cloudten-ponchos-4pk", "frogg-toggs-chilly-pad", "anker-zolo-20k"],
+  },
+  {
+    id: "legoland-heights",
+    slug: "legoland-florida-rides-by-height",
+    variant: "compact",
+    title: "Our picks: A LEGOLAND Florida Day",
+    productIds: ["thinkbaby-spf50", "stroller-fan-amacool", "hydroflask-32oz", "prohear-032-kids"],
+  },
+  {
+    id: "disney-vs-universal",
+    slug: "disney-vs-universal-with-kids-2026",
+    variant: "compact",
+    title: "Our picks: Disney & Universal Park Basics",
+    productIds: ["stroller-3dlite", "anker-zolo-20k", "frogg-toggs-chilly-pad", "cloudten-ponchos-4pk"],
+  },
+  {
+    id: "universal-summer-2026",
+    slug: "universal-orlando-summer-2026",
+    variant: "compact",
+    title: "Our picks: Beat the Orlando Summer Heat",
+    productIds: ["frogg-toggs-chilly-pad", "stroller-fan-amacool", "thinkbaby-spf50", "hydroflask-32oz"],
+  },
+  {
+    id: "best-time-disney",
+    slug: "best-time-visit-disney-world-2026",
+    variant: "compact",
+    title: "Our picks: Year-Round Orlando Weather Gear",
+    productIds: ["cloudten-ponchos-4pk", "frogg-toggs-chilly-pad", "anker-zolo-20k", "thinkbaby-spf50"],
+  },
+  {
+    id: "disney-world-guide-gear",
+    slug: "disney-world-guide",
+    variant: "compact",
+    title: "Our picks: Disney World Family Essentials",
+    productIds: ["stroller-3dlite", "anker-zolo-20k", "frogg-toggs-chilly-pad", "cloudten-ponchos-4pk"],
+  },
+  {
+    id: "free-things-disney",
+    slug: "free-things-disney-world",
+    variant: "compact",
+    title: "Our picks: Budget-Friendly Park Basics",
+    productIds: ["hydroflask-32oz", "anker-zolo-20k", "thinkbaby-spf50", "autograph-castle"],
+  },
+  {
+    id: "mk-under-40",
+    slug: "best-magic-kingdom-rides-kids-under-40-inches",
+    variant: "compact",
+    title: "Our picks: Magic Kingdom Under 40 Inches",
+    productIds: ["stroller-3dlite", "stroller-fan-amacool", "prohear-032-kids", "autograph-castle"],
+  },
+  {
+    id: "beat-crowds",
+    slug: "beat-disney-world-crowds",
+    variant: "compact",
+    title: "Our picks: Rope-Drop to Fireworks Gear",
+    productIds: ["anker-zolo-20k", "bandaid-proheal", "frogg-toggs-chilly-pad", "hydroflask-32oz"],
+  },
+  {
+    id: "closures-march-2026",
+    slug: "orlando-closures-march-2026",
+    variant: "compact",
+    title: "Our picks: Orlando Park-Day Essentials",
+    productIds: ["anker-zolo-20k", "cloudten-ponchos-4pk", "hydroflask-32oz", "bandaid-proheal"],
+  },
+  // Utility & hub pages
+  {
+    id: "rides-hub-gear",
+    slug: "rides",
+    variant: "compact",
+    title: "Park-Day Essentials Parents Actually Pack",
+    intro: "Once you know what your kids can ride, these are the four items families use most on a full Orlando park day.",
+    productIds: ["anker-zolo-20k", "stroller-fan-amacool", "frogg-toggs-chilly-pad", "cloudten-ponchos-4pk"],
+  },
+  {
+    id: "parks-hub-gear",
+    slug: "parks",
+    variant: "compact",
+    title: "Our Top Orlando Park-Day Picks",
+    intro: "Parent-tested gear that works across Disney World, Universal Orlando, Epic Universe, SeaWorld, and LEGOLAND.",
+    productIds: ["stroller-3dlite", "anker-zolo-20k", "hydroflask-32oz", "thinkbaby-spf50"],
+  },
+  {
+    id: "char-dining-hub-gear",
+    slug: "character-dining",
+    variant: "compact",
+    title: "Character Dining & Park-Day Picks",
+    intro: "Bring an autograph book before your meal and keep phones charged for character photos all day.",
+    productIds: ["autograph-castle", "anker-zolo-20k", "thinkbaby-spf50", "hydroflask-32oz"],
+  },
+  {
+    id: "rides-preset-gear",
+    slug: "rides-for",
+    variant: "compact",
+    title: "Park-Day Gear for Families",
+    intro: "Helpful basics for long lines, loud queues, and Florida heat.",
+    productIds: ["stroller-fan-amacool", "prohear-032-kids", "frogg-toggs-chilly-pad", "anker-zolo-20k"],
+  },
+  {
+    id: "packing-checklist-gear",
+    slug: "packing-checklist",
+    variant: "compact",
+    title: "Top-Rated Gear From This Checklist",
+    intro: "Our most-recommended items from the printable checklist above.",
+    productIds: [
+      "anker-zolo-20k",
+      "stroller-fan-amacool",
+      "frogg-toggs-chilly-pad",
+      "cloudten-ponchos-4pk",
+      "thinkbaby-spf50",
+      "hydroflask-32oz",
+    ],
+  },
 ];
 
 function normalizeHeading(value: string): string {
@@ -798,18 +966,47 @@ export function productsForModule(module: AmazonModule): AmazonProduct[] {
 
 /** Page-type tracking IDs inside the same Associates account. */
 export const AMAZON_TAG_BY_SLUG: Record<string, string> = {
+  // Packing lists & printable checklist
   "disney-world-packing-list": "pyp-pack-20",
   "disney-world-packing-list-kids": "pyp-pack-kids-20",
+  "packing-checklist": "pyp-pack-20",
+
+  // Deals page
   deals: "pyp-deals-20",
+
+  // Toddler / baby / under-40 guides
   "disney-world-rides-for-toddlers-and-preschoolers": "pyp-toddler-20",
   "disney-world-with-baby-toddler": "pyp-toddler-20",
+  "best-magic-kingdom-rides-kids-under-40-inches": "pyp-toddler-20",
+
+  // Ride height finder, presets & height guides
+  rides: "pyp-heights-20",
+  "rides-for": "pyp-heights-20",
   "magic-kingdom-with-kids-rides-by-height": "pyp-heights-20",
   "epcot-with-kids-rides-by-height": "pyp-heights-20",
   "animal-kingdom-with-kids-rides-by-height": "pyp-heights-20",
   "universal-orlando-height-requirements": "pyp-heights-20",
   "how-many-rides-orlando-theme-parks": "pyp-heights-20",
   "islands-of-adventure-with-kids-rides-by-height": "pyp-heights-20",
+  "epic-universe-with-kids-rides-by-height": "pyp-heights-20",
+  "epic-universe-rides-ranked-guide": "pyp-heights-20",
+  "legoland-florida-rides-by-height": "pyp-heights-20",
+
+  // Park hubs, character dining & general planning guides
+  parks: "pyp-gear-20",
+  "character-dining": "pyp-gear-20",
   "universal-orlando-parks-with-kids": "pyp-gear-20",
+  "best-disney-world-character-dining-kids": "pyp-gear-20",
+  "how-to-book-disney-character-dining": "pyp-gear-20",
+  "disney-vs-universal-with-kids-2026": "pyp-gear-20",
+  "universal-orlando-summer-2026": "pyp-gear-20",
+  "epic-universe-tickets-guide": "pyp-gear-20",
+  "epic-universe-1-day-plan": "pyp-gear-20",
+  "best-time-visit-disney-world-2026": "pyp-gear-20",
+  "disney-world-guide": "pyp-gear-20",
+  "free-things-disney-world": "pyp-gear-20",
+  "beat-disney-world-crowds": "pyp-gear-20",
+  "orlando-closures-march-2026": "pyp-gear-20",
 };
 
 export function getAmazonTagForSlug(slug?: string | null): string {

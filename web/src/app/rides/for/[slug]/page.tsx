@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getParkTicketLink } from "@/config/affiliate-links";
+import TripPlanningBanner from "@/components/TripPlanningBanner";
 import { filterRides, groupRidesByPark, PARK_SLUG_MAP, rideMatchesHeight } from "@/lib/ride-filter";
 import {
   getRidePresetBySlug,
@@ -339,6 +340,12 @@ export default async function RidePresetLandingPage({ params }: PageProps) {
           Full interactive grid: <Link href="/rides/">Orlando ride finder by height</Link>
         </p>
       </section>
+
+      <TripPlanningBanner
+        amazonSlug="rides-for"
+        showTicketCta={false}
+        emailSource={`rides-preset-${slug}`}
+      />
 
       <style>{`
         .preset-landing {

@@ -11,6 +11,7 @@ import {
   AMAZON_DISCLOSURE,
   AMAZON_LINK_REL,
   findAmazonModuleAfterHeading,
+  getAmazonModulesForSlug,
   getAmazonTagForSlug,
   isAmazonUrl,
   resolveAmazonHref,
@@ -75,7 +76,7 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
     ? post.tags
     : ["Orlando theme parks", "Disney World planning", "Universal Orlando tips"];
 
-  const canonicalPath = `/blog/${slug}`;
+  const canonicalPath = `/blog/${slug}/`;
   const image = post.heroImage?.asset?.url;
 
   return {
@@ -262,6 +263,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
     ? null
     : findFirstAffiliateBlockKey(post.body, slug);
   const disclosure = { shown: bodyAlreadyHasAmazonDisclosure };
+  const renderedModuleIds = new Set<string>();
   let pendingHeading: string | null = null;
 
   function disclosureIfBlock(value?: { _key?: string }) {
@@ -276,14 +278,28 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
     if (!pendingHeading) return null;
     const module = findAmazonModuleAfterHeading(slug, pendingHeading);
     pendingHeading = null;
-    if (!module) return null;
+    if (!module || renderedModuleIds.has(module.id)) return null;
+    renderedModuleIds.add(module.id);
     const showDisclosure = !disclosure.shown;
     if (showDisclosure) disclosure.shown = true;
     return <AmazonProductModule module={module} showDisclosure={showDisclosure} />;
   }
 
   function FlushPendingAmazonModule() {
-    return flushPendingModule();
+    const headingModule = flushPendingModule();
+    const remaining = getAmazonModulesForSlug(slug).filter((m) => !renderedModuleIds.has(m.id));
+    if (!headingModule && remaining.length === 0) return null;
+    return (
+      <>
+        {headingModule}
+        {remaining.map((module) => {
+          renderedModuleIds.add(module.id);
+          const showDisclosure = !disclosure.shown;
+          if (showDisclosure) disclosure.shown = true;
+          return <AmazonProductModule key={module.id} module={module} showDisclosure={showDisclosure} />;
+        })}
+      </>
+    );
   }
 
   function renderHeading(
@@ -325,7 +341,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
         if (ticketText) {
           return (
             <p>
-              <a href={getTicketButtonHref(ticketText)} target="_blank" rel="noopener noreferrer" className="ticket-cta-btn">
+              <a href={getTicketButtonHref(ticketText)} target="_blank" rel="sponsored noopener noreferrer" className="ticket-cta-btn">
                 Buy {ticketText} →
               </a>
             </p>
@@ -602,9 +618,9 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
         </section>
 
         <div className="blog-email-capture">
-          <h3>Get park updates in your inbox</h3>
-          <p>Closures, new rides, and practical money-saving tips — delivered weekly.</p>
-          <NewsletterForm />
+          <h3>Get Our Free Printable Orlando Park Packing Checklist</h3>
+          <p>Instant 1-page PDF checklist for Disney World, Universal &amp; Epic Universe — plus weekly ticket deals and ride updates.</p>
+          <NewsletterForm source={`blog-${slug}`} />
         </div>
       </main>
     </>

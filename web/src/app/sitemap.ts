@@ -14,7 +14,7 @@ type SitemapRecord = {
 
 const STATIC_ROUTES: MetadataRoute.Sitemap = [
   {
-    url: SITE_URL,
+    url: `${SITE_URL}/`,
     lastModified: new Date(),
     changeFrequency: "daily",
     priority: 1,
@@ -36,6 +36,12 @@ const STATIC_ROUTES: MetadataRoute.Sitemap = [
     lastModified: new Date(),
     changeFrequency: "weekly",
     priority: 0.8,
+  },
+  {
+    url: `${SITE_URL}/packing-checklist/`,
+    lastModified: new Date(),
+    changeFrequency: "monthly",
+    priority: 0.7,
   },
   {
     url: `${SITE_URL}/deals/`,

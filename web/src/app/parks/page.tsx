@@ -5,11 +5,12 @@ import ParkCard from "@/components/ParkCard";
 import ParksDecisionTracker from "@/components/ParksDecisionTracker";
 import { createPageMetadata, getParksHubJsonLd } from "@/lib/seo";
 import { AFFILIATE_LINKS } from "@/config/affiliate-links";
+import TripPlanningBanner from "@/components/TripPlanningBanner";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "Orlando Parks: All 9 Theme Parks Compared for Families (2026)",
+  title: "All 9 Orlando Theme Parks Compared for Families (2026–2027): Best Park by Kid Age",
   description:
-    "The full list of Orlando theme parks: 4 Disney World parks, 3 Universal parks including Epic Universe, SeaWorld and LEGOLAND. Compare by kid age, height and thrills.",
+    "Disney World vs. Universal, Epic Universe, SeaWorld & LEGOLAND compared side by side by kid height, age, and thrill level — pick the right Orlando parks fast.",
   path: "/parks",
   keywords: [
     "orlando parks",
@@ -148,7 +149,7 @@ export default async function ParksPage() {
           </li>
         </ul>
         <p className="parks-cta-row">
-          <a className="parks-cta" href={AFFILIATE_LINKS.ucDealsPage} rel="nofollow sponsored">
+          <a className="parks-cta" href={AFFILIATE_LINKS.ucDealsPage} target="_blank" rel="sponsored noopener noreferrer">
             Compare Orlando ticket deals
           </a>
           <Link className="parks-cta secondary" href="/rides/for/under-40/">
@@ -195,6 +196,15 @@ export default async function ParksPage() {
           so nobody walks into a line a kid cannot ride.
         </p>
       </section>
+
+      <TripPlanningBanner
+        amazonSlug="parks"
+        ticketHref={AFFILIATE_LINKS.ucDealsPage}
+        ticketHeading="Compare Discount Tickets for All 9 Orlando Parks"
+        ticketCopy="Check authorized multi-day savings for Walt Disney World, Universal Orlando, Epic Universe, SeaWorld, and LEGOLAND before you buy."
+        ticketCtaText="Check Ticket Deals →"
+        emailSource="parks"
+      />
 
       <style>{`
         .parks-page-container {
