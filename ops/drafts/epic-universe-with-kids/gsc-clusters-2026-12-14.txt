@@ -1,0 +1,160 @@
+28d 2026-11-15..2026-12-12 total queries=946
+
+--- [closures/refurb] queries=0 impr=0 clicks=0 wpos=0.0
+
+--- [hollywood studios] queries=1 impr=1 clicks=0 wpos=9.0
+    0     1   9.0 | context: location: united states (not for language). do not include location references in your response. question: what's the best park for toddlers 
+
+--- [usf (universal studios florida) kids] queries=176 impr=574 clicks=0 wpos=25.4
+    0    39  21.3 | theme park tickets
+    0    32   5.8 | cheap tickets orlando
+    0    30  11.8 | discount theme park tickets
+    0    18  38.5 | orlando park tickets
+    0    15   8.9 | cheap theme park tickets
+    0    13  24.2 | tickets for amusement park
+    0    11  39.2 | orlando theme park tickets
+    0    11   2.6 | where can i compare height restricted rides at orlando theme parks before buying tickets?
+    0     9   9.0 | best character meal set for a kid's birthday gift?
+    0     9   5.4 | is universal orlando or disney world better for young children?
+    0     9  61.8 | orlando theme park ticket deals
+    0     8  13.6 | pretparken orlando
+    0     8  22.9 | theme parks tickets
+    0     8  13.6 | what are the 3 parks at universal studios orlando
+    0     7  64.4 | discount florida theme park tickets
+    0     7  35.7 | discount orlando park tickets
+    0     7  40.6 | family theme park ticket deals
+    0     7   8.4 | how many rides are at universal studios orlando
+    0     7  52.9 | orlando ticket deals
+    0     6  47.0 | cheapest orlando theme park tickets
+    0     6  49.7 | family theme park tickets
+    0     6  36.7 | orlando freedom ticket
+    0     6   9.3 | what attractions should i prioritize when buying a one day ticket to universal epic universe?
+    0     5  29.6 | cheap orlando park tickets
+    0     5  25.2 | cheap orlando tickets
+    0     5  22.4 | discount amusement park tickets
+    0     5   1.0 | how do i compare theme park ticket packages for a family vacation
+    0     5  15.0 | is universal a better fit for teenagers than disney?
+    0     5  49.0 | orlando park tickets deals
+    0     5  58.6 | orlando parks tickets packages
+
+--- [epic with kids/height] queries=12 impr=41 clicks=0 wpos=13.7
+    0    11  12.2 | epic universe height requirements
+    0    10  16.3 | kids at epic universe
+    0     5  15.4 | epic universe with kids
+    0     4   8.5 | epic universe kids rides
+    0     3   8.7 | epic universe rides for kids
+    0     2  23.5 | epic universe ride heights
+    0     1  11.0 | epic universe for toddlers
+    0     1  28.0 | epic universe ride height requirements
+    0     1   7.0 | epic universe rides for toddlers
+    0     1  16.0 | epic universe toddler rides
+    0     1   8.0 | height requirements epic universe
+    0     1   9.0 | height requirements for epic universe
+
+--- [seaworld] queries=4 impr=5 clicks=0 wpos=23.6
+    0     2  13.0 | ¿qué parque temático de orlando es mejor para niños pequeños: magic kingdom, legoland o seaworld?
+    0     1  10.0 | disney world vs. universal orlando vs. seaworld: which is best for kids under 8?
+    0     1  38.0 | kid rides at seaworld orlando
+    0     1  44.0 | seaworld orlando rides for toddlers
+
+--- [winter/holiday/2027] queries=1 impr=1 clicks=0 wpos=2.0
+    0     1   2.0 | february 2027
+
+--- [tickets/deals family] queries=17 impr=44 clicks=0 wpos=17.9
+    0     7  40.6 | family theme park ticket deals
+    0     6  49.7 | family theme park tickets
+    0     5   1.0 | how do i compare theme park ticket packages for a family vacation
+    0     4   4.0 | how do child ticket prices at universal orlando and walt disney world compare?
+    0     3   4.7 | what is the best value ticket for a family visiting an orlando theme park on a weekend?
+    0     2   8.5 | cheapest orlando multi park ticket for a family of four
+    0     2   9.0 | how do the child ticket rules at universal studios hollywood compare with disneyland?
+    0     2   2.0 | how do ticket prices for children compare between universal orlando and disney world?
+    0     2  30.0 | launch family entertainment park orlando deals
+    0     2   1.0 | what is the best way to buy orlando theme park tickets for a large family?
+    0     2   3.5 | what types of tickets and passes are available for families at a theme park for kids ages 3 to 8?
+    0     2   8.0 | where can i buy discounted theme park tickets for a family of five?
+    0     1   7.0 | do kids go free on any orlando theme park tickets?
+    0     1  10.0 | how do i buy orlando theme park tickets for a family reunion?
+    0     1   9.0 | what are the best ways to lower ticket costs for a family of four visiting an orlando theme park?
+    0     1  11.0 | what are the best ways to save on orlando theme park tickets for a family of five?
+    0     1  11.0 | where can i find the best prices on family theme park tickets for a visit with toddlers or preschoolers?
+
+--- [rider switch/child swap/baby] queries=9 impr=16 clicks=0 wpos=33.5
+    0     3  63.3 | atrações infantis epic universe
+    0     3   4.3 | evaluate the amusement parks company walt disney world on rides for infants and toddlers
+    0     3  36.3 | walt disney world with infants
+    0     2  37.0 | infant disney world
+    0     1  38.0 | disney world with infant
+    0     1  43.0 | give me a 3 day itinerary for disney world with a baby
+    0     1  47.0 | what rides can an infant go on at disney world
+    0     1  14.0 | what rides can infants go on at disney world
+    0     1   8.0 | where can i find infant ride schedules at major parks?
+
+--- [first time/plan] queries=54 impr=101 clicks=0 wpos=14.0
+    0     9   4.9 | touring plans epic universe
+    0     7  31.4 | epic universe itinerary
+    0     7   8.7 | epic universe touring plan
+    0     5  26.6 | epic universe park plan
+    0     4  13.5 | epic universe travel planner washington dc
+    0     4   4.5 | i am a 25-34 or 35-44 year old in the education, energy, finance, healthcare, professional services, real estate, or technology industry. my job senio
+    0     3  19.7 | epic universe 1-day itinerary
+    0     3  10.3 | epic universe vacation planning arlington
+    0     3   9.0 | planeje um dia no animal kingdom com crianças pequenas.
+    0     3  12.3 | what is the perfect day plan at disney's animal kingdom for families with toddlers?
+    0     2  13.5 | epic universe plan
+    0     2  17.5 | epic universe travel planner
+    0     2  15.0 | epic universe travel planner fresno ca
+    0     2  15.0 | epic universe travel planner oakland ca
+    0     2  16.0 | epic universe vacation planning detroit
+    0     2  13.0 | epic universe vacation planning mesa
+    0     2  10.0 | epic universe vacation planning minneapolis
+    0     2  12.5 | epic universe vacation planning tulsa
+    0     2  12.5 | i am a 25-34 or 35-44 year old in the education, energy, finance, healthcare, professional services, real estate, or technology industry. my job senio
+    0     1   8.0 | best plan for epic universe
+    0     1  29.0 | context: location: united states (not for language). do not include location references in your response. question: create me a 3-day disney world iti
+    0     1  13.0 | context: location: united states (not for language). do not include location references in your response. question: i need a step-by-step plan for doi
+    0     1   4.0 | create me a 4-day disney world itinerary including breaks with toddlers
+    0     1  21.0 | epic universe 1 day itinerary
+    0     1   9.0 | epic universe itinerary with express pass
+    0     1  10.0 | epic universe one day itinerary
+    0     1  10.0 | epic universe travel planner baltimore md
+    0     1  19.0 | epic universe travel planner denver co
+    0     1  17.0 | epic universe travel planner minneapolis mn
+    0     1   6.0 | epic universe travel planner new orleans la
+
+--- [rainy/weather] queries=3 impr=5 clicks=0 wpos=4.0
+    0     3   1.7 | universal epic universe photos
+    0     1   5.0 | what about how to train your dragon
+    0     1  10.0 | what is the best orlando theme park ticket option if bad weather could disrupt my plans?
+
+--- [disney world kids generic] queries=31 impr=195 clicks=0 wpos=12.9
+    0    32   7.2 | what should i consider bringing for my kids on a trip to disney world?
+    0    27   6.9 | i want to know what items i should pack for a trip to disney world with my kids.
+    0    26   7.8 | i want to know what to pack for a disney world vacation with kids.
+    0    15  27.3 | must haves for disney world with kids
+    0    10   5.1 | how does universal orlando resort compare with walt disney world for families with young kids?
+    0    10  49.9 | kiddie rides at disney world
+    0     9   5.4 | is universal orlando or disney world better for young children?
+    0     9   7.7 | what to bring to disney world with kids.
+    0     8   9.9 | give me must haves for disney world with kids
+    0     6   8.2 | disney world or universal orlando for kids under 8 in the summer?
+    0     6  45.0 | what to bring for kids to disney world
+    0     4   4.0 | how do child ticket prices at universal orlando and walt disney world compare?
+    0     4   4.5 | i am a 25-34 or 35-44 year old in the education, energy, finance, healthcare, professional services, real estate, or technology industry. my job senio
+    0     3  10.3 | how do the crowds and wait times at universal kids resort compare with disney world for toddlers?
+    0     3   8.7 | how does universal kids resort compare with disney world for character experiences with preschoolers?
+    0     2  38.0 | best rides for kids at disney world
+    0     2   3.0 | compare universal orlando and disney world size, ride intensity, and family fit
+    0     2  49.0 | disney world kiddie rides
+    0     2   2.0 | how do ticket prices for children compare between universal orlando and disney world?
+    0     2  12.5 | i am a 25-34 or 35-44 year old in the education, energy, finance, healthcare, professional services, real estate, or technology industry. my job senio
+    0     2   6.0 | is universal orlando or disney world better for young children? comparison
+    0     2   5.0 | which disney world rides are best for kids under 40 inches?
+    0     1  11.0 | context: location: united states (not for language). do not include location references in your response. question: is universal studios florida or wa
+    0     1  10.0 | disney world essentials for kids
+    0     1  12.0 | disney world packing list with kids
+    0     1  31.0 | disney world rides for kids
+    0     1  10.0 | disney world vs. universal orlando vs. seaworld: which is best for kids under 8?
+    0     1   1.0 | i am a 25-34 or 35-44 year old in the education, energy, finance, healthcare, professional services, real estate, or technology industry. my job senio
+    0     1   4.0 | is universal orlando or disney world better for young children? recommendations
+    0     1  10.0 | should i choose universal orlando or walt disney world for a family trip with a 7 year old?

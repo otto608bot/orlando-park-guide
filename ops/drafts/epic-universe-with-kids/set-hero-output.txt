@@ -1,0 +1,15 @@
+== Original generated-art run (2026-12-14) ==
+ok hero-1376x768.jpg ['1376', '768', 'JPEG']
+ok instagram-1x1.jpg ['1080', '1080', 'JPEG']
+ok pin-1000x1500.jpg ['1000', '1500', 'JPEG']
+asset image-f4321a55b1dbb6641b97755425d90e64aaf32ffa-1376x768-jpg
+{"transactionId":"bmYt5aR7V8C9tRa9ijSQz0","results":[{"id":"drafts.blogPost-epic-universe-with-kids-rides-by-height","operation":"update"}]}
+verify {"_type": "image", "alt": "A family of four seen from behind, a small child riding on dad's shoulders and another child holding mom's hand, walks a stone garden promenade toward a bronze ring-globe fountain, with a cream castle with blue-and-gold spires on a hill, a red-and-teal roller coaster and a striped carousel among palm trees and flower beds at sunset.", "asset": {"_ref": "image-f4321a55b1dbb6641b97755425d90e64aaf32ffa-1376x768-jpg", "_type": "reference"}}
+
+== Real-photo swap (2026-12-14) ==
+hero-1376x768.jpg (1376, 768) JPEG  [real photo: Cosmos Fountain, Celestial Park, Wikimedia Commons, CC0]
+before: rev WcMQqS1INh1jkZwFj8p9qG, asset image-864cf3b7652928fe986a9ce659d8d446250623ee-1376x768-jpg (generated castle-free art, uploaded after b6d24bc, never committed)
+new asset image-9e6b8878f50ed90c74cfe0d89caa8e6f10d85f2f-1376x768-jpg
+{"transactionId":"bmYt5aR7V8C9tRa9ijUyCH","results":[{"id":"drafts.blogPost-epic-universe-with-kids-rides-by-height","operation":"update"}]}
+verify rev bmYt5aR7V8C9tRa9ijUyCH {"_type": "image", "alt": "The Cosmos Fountain in Celestial Park at Universal Epic Universe, with spraying water jets in a round turquoise pool, in front of the Helios Grand Hotel with its copper domes under a clear blue sky.", "asset": {"_ref": "image-9e6b8878f50ed90c74cfe0d89caa8e6f10d85f2f-1376x768-jpg", "_type": "reference"}}
+published exists: False

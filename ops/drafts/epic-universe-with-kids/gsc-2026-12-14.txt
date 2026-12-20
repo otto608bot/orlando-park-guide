@@ -1,0 +1,432 @@
+=== 28d 2026-11-15..2026-12-12 rows=946
+  0   125  0.00%  29.2 | orlando parks
+  0    86  0.00%  16.5 | orlando theme parks
+  0    72  0.00%  29.1 | parks in orlando florida
+  0    67  0.00%  22.3 | epic universe rides
+  0    53  0.00%  29.0 | parks in orlando
+  0    49  0.00%  10.0 | how many theme parks are in orlando
+  0    49  0.00%  16.6 | walt disney character dining reservations
+  0    47  0.00%  16.9 | orlando amusement parks
+  0    46  0.00%  27.6 | animal kingdom rides for toddlers
+  0    45  0.00%  39.7 | magic kingdom rides for kids
+  0    39  0.00%  17.2 | booking disney character meals
+  0    39  0.00%  21.3 | theme park tickets
+  0    38  0.00%  28.8 | animal kingdom rides for kids
+  0    35  0.00%  17.1 | epic universe attractions
+  0    35  0.00%  44.7 | islands of adventure for kids
+  0    35  0.00%  17.2 | universal epic universe rides
+  0    34  0.00%  15.0 | disney character lunch reservations
+  0    32  0.00%   5.8 | cheap tickets orlando
+  0    32  0.00%   7.2 | what should i consider bringing for my kids on a trip to disney world?
+  0    31  0.00%  12.1 | animal kingdom ride heights
+  0    31  0.00%  42.5 | epcot rides for kids
+  0    30  0.00%  11.8 | discount theme park tickets
+  0    29  0.00%  51.9 | best epcot rides for kids
+  0    29  0.00%  17.3 | epic universe rides ranked
+  0    28  0.00%  11.8 | epic universe best rides
+  0    27  0.00%   6.9 | i want to know what items i should pack for a trip to disney world with my kids.
+  0    27  0.00%  43.3 | save on theme parks orlando
+  0    26  0.00%  11.5 | animal kingdom height requirements
+  0    26  0.00%   7.8 | i want to know what to pack for a disney world vacation with kids.
+  0    24  0.00%  48.8 | epcot for kids
+  0    24  0.00%  14.3 | how may rides are at epcot
+  0    24  0.00%  30.0 | orlando theme parks for families
+  0    23  0.00%  21.8 | epic universe rides list
+  0    22  0.00%  18.3 | epic universe guide
+  0    22  0.00%  24.0 | epic universe ride list
+  0    21  0.00%  41.8 | rides for 4 year olds at disney world
+  0    20  0.00%  49.4 | disney world rides for 3 year olds
+  0    19  0.00%   8.2 | how many parks are in orlando
+  0    19  0.00%  19.1 | park in orlando
+  0    19  0.00%  56.5 | rides for preschoolers at disney world
+  0    18  0.00%  38.5 | orlando park tickets
+  0    18  0.00%  34.2 | parques de orlando
+  0    17  0.00%  17.3 | guide to epic universe
+  0    17  0.00%  22.6 | orlando florida parks
+  0    17  0.00%  14.1 | theme parks in orlando
+  0    16  0.00%  32.6 | amusement park deals
+  0    16  0.00%  19.1 | how many rides are at animal kingdom
+  0    15  0.00%   7.3 | animal kingdom rides height requirements
+  0    15  0.00%   8.9 | cheap theme park tickets
+  0    15  0.00%  25.5 | family theme parks in orlando
+  0    15  0.00%  27.3 | must haves for disney world with kids
+  0    15  0.00%  22.1 | orlando park
+  0    15  0.00%  42.5 | save on attractions orlando
+  0    15  0.00%   3.1 | universal epic universe
+  0    15  0.00%   3.7 | what are the best rides for kids under 40 inches in orlando?
+  0    14  0.00%  24.8 | animal kingdom toddler rides
+  0    14  0.00%  23.3 | best rides epic universe
+  0    14  0.00%  35.5 | magic kingdom height requirements
+  0    13  0.00%  10.7 | animal kingdom ride height requirements
+  0    13  0.00%  39.6 | disney world rides for 4 year olds
+  0    13  0.00%  11.0 | how many theme parks are there in orlando
+  0    13  0.00%  24.2 | tickets for amusement park
+  0    12  0.00%   4.1 | context: location: united states (not for language). do not include location references in your response. question: best places for character experiences with young kids.
+  0    12  0.00%  39.1 | epcot rides for 4 year old
+  0    12  0.00%  10.7 | park orlando
+  0    12  0.00%   9.8 | what are the best rides at epic universe?
+  0    11  0.00%   6.3 | animal kingdom
+  0    11  0.00%   8.8 | animal kingdom height requirements 2026
+  0    11  0.00%  22.2 | best rides at epic universe
+  0    11  0.00%  12.2 | epic universe height requirements
+  0    11  0.00%  10.2 | height requirement for kali river rapids
+  0    11  0.00%  38.3 | magic kingdom ride heights
+  0    11  0.00%  39.2 | orlando theme park tickets
+  0    11  0.00%   2.6 | where can i compare height restricted rides at orlando theme parks before buying tickets?
+  0    10  0.00%  14.1 | all parks in orlando
+  0    10  0.00%  13.5 | all the amusement parks in orlando florida
+  0    10  0.00%   5.1 | how does universal orlando resort compare with walt disney world for families with young kids?
+  0    10  0.00%  13.0 | how many parks are in orlando florida
+  0    10  0.00%  19.7 | how many rides are at magic kingdom
+  0    10  0.00%  18.7 | how many rides at epic universe
+  0    10  0.00%  49.9 | kiddie rides at disney world
+  0    10  0.00%  16.3 | kids at epic universe
+  0    10  0.00%  10.1 | low-height children's rides
+  0    10  0.00%  19.1 | orlando theme parks list
+  0    10  0.00%  12.3 | parks in orlando florida for kids
+  0    10  0.00%  20.6 | rides at epic universe
+  0    10  0.00%  23.0 | what rides can a toddler ride at disney world
+  0    10  0.00%   7.3 | which orlando parks are the best choice for families with children who are not tall enough for major rides?
+  0     9  0.00%   9.0 | best character meal set for a kid's birthday gift?
+  0     9  0.00%   9.2 | can you do epic universe in one day
+  0     9  0.00%  38.2 | epcot for preschoolers
+  0     9  0.00%  11.4 | how many parks in orlando
+  0     9  0.00%   5.4 | is universal orlando or disney world better for young children?
+  0     9  0.00%  26.1 | orlando activity deals
+  0     9  0.00%  61.8 | orlando theme park ticket deals
+  0     9  0.00%   4.9 | touring plans epic universe
+  0     9  0.00%  16.9 | what rides will be at universal epic universe
+  0     9  0.00%   7.7 | what to bring to disney world with kids.
+  0     8  0.00%   9.5 | can you do epic universe in one day?
+  0     8  0.00%  36.5 | discounts on attractions orlando
+  0     8  0.00%  12.1 | epcot ride heights
+  0     8  0.00%  41.2 | epcot rides for 3 year old
+  0     8  0.00%  10.2 | fun parks in orlando
+  0     8  0.00%  10.9 | fun parks in orlando florida
+  0     8  0.00%   9.9 | give me must haves for disney world with kids
+  0     8  0.00%  13.1 | how many theme parks in orlando
+  0     8  0.00%   7.4 | list of disney world character dining
+  0     8  0.00%  12.5 | parks orlando
+  0     8  0.00%  13.6 | pretparken orlando
+  0     8  0.00%  22.9 | theme parks tickets
+  0     8  0.00%  13.6 | what are the 3 parks at universal studios orlando
+  0     7  0.00%  16.3 | all theme parks in orlando
+  0     7  0.00%   8.1 | animal kingdom no height requirement rides
+  0     7  0.00%  34.6 | animal kingdom with kids
+  0     7  0.00%   9.6 | avatar ride animal kingdom height
+  0     7  0.00%  15.6 | context: location: united states (not for language). do not include location references in your response. question: how should i compare orlando theme parks for a family trip?
+  0     7  0.00%  64.4 | discount florida theme park tickets
+  0     7  0.00%  35.7 | discount orlando park tickets
+  0     7  0.00%  34.1 | discounts on theme parks orlando
+  0     7  0.00%  49.0 | disney rides for 4 year olds
+  0     7  0.00%  31.4 | epic universe itinerary
+  0     7  0.00%  18.0 | epic universe roller coasters
+  0     7  0.00%   8.7 | epic universe touring plan
+  0     7  0.00%  40.6 | family theme park ticket deals
+  0     7  0.00%  18.3 | how many amusement parks are in orlando
+  0     7  0.00%   8.4 | how many rides are at universal studios orlando
+  0     7  0.00%  50.4 | islands of adventure for toddlers
+  0     7  0.00%  12.9 | kali river rapids height
+  0     7  0.00%  50.7 | orlando theme park deals
+  0     7  0.00%  52.9 | orlando ticket deals
+  0     7  0.00%  20.3 | theme parks orlando
+  0     7  0.00%  21.4 | universal orlando parks
+  0     7  0.00%  22.9 | universal studios orlando parks
+  0     7  0.00%   5.7 | what are the best rides at orlando theme parks for kids under 40 inches tall?
+  0     6  0.00%  47.0 | cheapest orlando theme park tickets
+  0     6  0.00%  12.8 | context: location: united states (not for language). do not include location references in your response. question: is epcot a good choice for a family with kids who are too short for many thrill rides, or should we pick a different park?
+  0     6  0.00%   8.2 | disney world or universal orlando for kids under 8 in the summer?
+  0     6  0.00%  57.7 | disney world rides for 5 year olds
+  0     6  0.00%  49.7 | family theme park tickets
+  0     6  0.00%   5.7 | fun parks in orlando fl
+  0     6  0.00%   7.8 | how do i prepare a toddler for a long orlando theme park day?
+  0     6  0.00%  15.7 | how many rides will epic universe have
+  0     6  0.00%   8.3 | how many theme parks does orlando have
+  0     6  0.00%  22.8 | magic kingdom height requirements for rides
+  0     6  0.00%  22.8 | magic kingdom ride height requirements
+  0     6  0.00%  16.7 | one day at epic universe
+  0     6  0.00%  36.7 | orlando freedom ticket
+  0     6  0.00%  51.7 | rides for 3 year olds at disney world
+  0     6  0.00%   6.5 | what are all the parks in orlando
+  0     6  0.00%   9.3 | what attractions should i prioritize when buying a one day ticket to universal epic universe?
+--- [hollywood] queries=3 impr=4 clicks=0 wpos=9.5
+    0     2  0.00%   9.0 | how do the child ticket rules at universal studios hollywood compare with disneyland?
+    0     1  0.00%   9.0 | context: location: united states (not for language). do not include location references in your response. question: what's the best park for toddlers — magic kingdom, epcot, hollywood studios, or animal kingdom?
+    0     1  0.00%  11.0 | how do height requirements at universal studios hollywood compare with disneyland?
+--- [seaworld] queries=4 impr=5 clicks=0 wpos=23.6
+    0     2  0.00%  13.0 | ¿qué parque temático de orlando es mejor para niños pequeños: magic kingdom, legoland o seaworld?
+    0     1  0.00%  10.0 | disney world vs. universal orlando vs. seaworld: which is best for kids under 8?
+    0     1  0.00%  38.0 | kid rides at seaworld orlando
+    0     1  0.00%  44.0 | seaworld orlando rides for toddlers
+--- [magic kingdom] queries=42 impr=166 clicks=0 wpos=29.3
+    0    45  0.00%  39.7 | magic kingdom rides for kids
+    0    14  0.00%  35.5 | magic kingdom height requirements
+    0    11  0.00%  38.3 | magic kingdom ride heights
+    0    10  0.00%  19.7 | how many rides are at magic kingdom
+    0     6  0.00%  22.8 | magic kingdom height requirements for rides
+    0     6  0.00%  22.8 | magic kingdom ride height requirements
+    0     5  0.00%  24.0 | height requirements magic kingdom
+    0     5  0.00%  17.2 | magic kingdom rides and height requirements
+    0     5  0.00%  33.0 | magic kingdom rides without height requirement
+    0     5  0.00%  44.4 | magic kingdom with kids
+    0     4  0.00%  37.8 | magic kingdom rides height requirements
+    0     3  0.00%  19.3 | height requirements for magic kingdom rides
+    0     3  0.00%   7.7 | magic kingdom
+    0     3  0.00%  10.0 | magic kingdom kiddie rides
+    0     3  0.00%  34.7 | magic kingdom rides by height
+    0     3  0.00%  20.7 | magic kingdom rides for 4 year olds
+    0     3  0.00%  10.7 | ride heights magic kingdom
+    0     3  0.00%   5.0 | what about magic kingdom
+    0     2  0.00%  12.5 | height restrictions magic kingdom
+    0     2  0.00%  48.0 | magic kingdom kids rides
+    0     2  0.00%   4.0 | magic kingdome
+    0     2  0.00%  11.5 | which of the following classic magic kingdom park attractions has a height requirement
+    0     2  0.00%  13.0 | ¿qué parque temático de orlando es mejor para niños pequeños: magic kingdom, legoland o seaworld?
+    0     1  0.00%   4.0 | at magic kingdom
+    0     1  0.00%  60.0 | best magic kingdom rides for kids
+--- [epic] queries=192 impr=738 clicks=0 wpos=18.6
+    0    67  0.00%  22.3 | epic universe rides
+    0    35  0.00%  17.1 | epic universe attractions
+    0    35  0.00%  17.2 | universal epic universe rides
+    0    29  0.00%  17.3 | epic universe rides ranked
+    0    28  0.00%  11.8 | epic universe best rides
+    0    23  0.00%  21.8 | epic universe rides list
+    0    22  0.00%  18.3 | epic universe guide
+    0    22  0.00%  24.0 | epic universe ride list
+    0    17  0.00%  17.3 | guide to epic universe
+    0    15  0.00%   3.1 | universal epic universe
+    0    14  0.00%  23.3 | best rides epic universe
+    0    12  0.00%   9.8 | what are the best rides at epic universe?
+    0    11  0.00%  22.2 | best rides at epic universe
+    0    11  0.00%  12.2 | epic universe height requirements
+    0    10  0.00%  18.7 | how many rides at epic universe
+    0    10  0.00%  16.3 | kids at epic universe
+    0    10  0.00%  20.6 | rides at epic universe
+    0     9  0.00%   9.2 | can you do epic universe in one day
+    0     9  0.00%   4.9 | touring plans epic universe
+    0     9  0.00%  16.9 | what rides will be at universal epic universe
+    0     8  0.00%   9.5 | can you do epic universe in one day?
+    0     7  0.00%  31.4 | epic universe itinerary
+    0     7  0.00%  18.0 | epic universe roller coasters
+    0     7  0.00%   8.7 | epic universe touring plan
+    0     6  0.00%  15.7 | how many rides will epic universe have
+--- [islands/usf] queries=53 impr=143 clicks=0 wpos=26.2
+    0    35  0.00%  44.7 | islands of adventure for kids
+    0     8  0.00%  13.6 | what are the 3 parks at universal studios orlando
+    0     7  0.00%   8.4 | how many rides are at universal studios orlando
+    0     7  0.00%  50.4 | islands of adventure for toddlers
+    0     7  0.00%  22.9 | universal studios orlando parks
+    0     5  0.00%  29.4 | height requirements for islands of adventure rides
+    0     4  0.00%  34.5 | islands of adventure height requirements
+    0     4  0.00%  13.2 | parks in universal studios
+    0     4  0.00%  16.2 | universal studios different parks
+    0     4  0.00%  16.5 | what parks are in universal studios orlando
+    0     3  0.00%   9.3 | how many rides at universal studios orlando
+    0     3  0.00%  27.7 | islands of adventure ride heights
+    0     3  0.00%  29.0 | universal studios epic universe rides
+    0     3  0.00%  27.7 | universal studios florida parks
+    0     2  0.00%   9.0 | how do the child ticket rules at universal studios hollywood compare with disneyland?
+    0     2  0.00%  14.0 | how many parks are in universal studios
+    0     2  0.00%   8.0 | how many rides at islands of adventure
+    0     2  0.00%   9.0 | how many rides does universal studios orlando have
+    0     2  0.00%  30.0 | islands of adventure ride height requirements
+    0     2  0.00%  62.5 | universal studios orlando ride height requirements islands of adventure
+    0     2  0.00%   6.0 | what about islands of adventure
+    0     1  0.00%  11.0 | context: location: united states (not for language). do not include location references in your response. question: is universal studios florida or walt disney world a better vacation for families with kids of all ages?
+    0     1  0.00%  28.0 | epic universal studios rides
+    0     1  0.00%   3.0 | epic universe vs universal studios
+    0     1  0.00%  10.0 | height requirements for islands of adventure
+--- [animal kingdom] queries=57 impr=337 clicks=1 wpos=17.0
+    0    46  0.00%  27.6 | animal kingdom rides for toddlers
+    0    38  0.00%  28.8 | animal kingdom rides for kids
+    0    31  0.00%  12.1 | animal kingdom ride heights
+    0    26  0.00%  11.5 | animal kingdom height requirements
+    0    16  0.00%  19.1 | how many rides are at animal kingdom
+    0    15  0.00%   7.3 | animal kingdom rides height requirements
+    0    14  0.00%  24.8 | animal kingdom toddler rides
+    0    13  0.00%  10.7 | animal kingdom ride height requirements
+    0    11  0.00%   6.3 | animal kingdom
+    0    11  0.00%   8.8 | animal kingdom height requirements 2026
+    0     7  0.00%   8.1 | animal kingdom no height requirement rides
+    0     7  0.00%  34.6 | animal kingdom with kids
+    0     7  0.00%   9.6 | avatar ride animal kingdom height
+    0     5  0.00%  13.6 | animal kingdom rides without height requirement
+    0     5  0.00%  32.2 | toddler rides at animal kingdom
+    0     5  0.00%  11.4 | what about animal kingdom
+    1     4 25.00%  12.8 | height requirements for animal kingdom
+    0     4  0.00%   8.0 | animal kingdom rides by height
+    0     4  0.00%   4.0 | animal kingdom rides with height requirements
+    0     4  0.00%   6.5 | height requirements for animal kingdom rides
+    0     4  0.00%  10.0 | no height requirement rides at animal kingdom
+    0     4  0.00%  26.8 | rides at animal kingdom for toddlers
+    0     3  0.00%   7.0 | animal kingdom height requirements for rides
+    0     3  0.00%   7.3 | animal kingdom kids rides
+    0     3  0.00%   6.0 | animal kingdom rides
+--- [epcot] queries=53 impr=235 clicks=0 wpos=32.3
+    0    31  0.00%  42.5 | epcot rides for kids
+    0    29  0.00%  51.9 | best epcot rides for kids
+    0    24  0.00%  48.8 | epcot for kids
+    0    24  0.00%  14.3 | how may rides are at epcot
+    0    12  0.00%  39.1 | epcot rides for 4 year old
+    0     9  0.00%  38.2 | epcot for preschoolers
+    0     8  0.00%  12.1 | epcot ride heights
+    0     8  0.00%  41.2 | epcot rides for 3 year old
+    0     6  0.00%  12.8 | context: location: united states (not for language). do not include location references in your response. question: is epcot a good choice for a family with kids who are too short for many thrill rides, or should we pick a different park?
+    0     5  0.00%  31.2 | epcot height requirements
+    0     5  0.00%  52.8 | epcot kids rides
+    0     4  0.00%  10.8 | epcot rides by height
+    0     4  0.00%  44.2 | epcot with toddlers
+    0     4  0.00%   8.2 | outline the full epcot rides list and group them by age appropriateness
+    0     3  0.00%  10.0 | epcot
+    0     3  0.00%   9.0 | epcot rides for 5 year old
+    0     3  0.00%  39.7 | epcot with kids
+    0     3  0.00%   6.7 | no height requirement rides at epcot
+    0     3  0.00%  50.0 | playground epcot
+    0     3  0.00%   8.3 | what about epcot
+    0     2  0.00%  58.5 | best epcot rides for toddlers
+    0     2  0.00%  10.5 | bounce epcot
+    0     2  0.00%   8.5 | epcot no height requirement rides
+    0     2  0.00%  42.0 | epcot rides for toddlers
+    0     2  0.00%   9.5 | epcot rides with height requirements
+--- [legoland] queries=14 impr=24 clicks=0 wpos=19.2
+    0     3  0.00%   7.0 | evaluate the theme parks & entertainment company legoland florida on epic universe
+    0     3  0.00%  17.7 | legoland florida ride heights
+    0     3  0.00%  50.3 | legoland florida rides
+    0     3  0.00%   9.3 | which is better for a birthday outing, universal orlando or legoland florida?
+    0     2  0.00%   7.5 | legoland florida rides by height
+    0     2  0.00%  13.0 | ¿qué parque temático de orlando es mejor para niños pequeños: magic kingdom, legoland o seaworld?
+    0     1  0.00%  11.0 | how many rides are at legoland
+    0     1  0.00%  47.0 | how many rides are at legoland florida
+    0     1  0.00%  10.0 | legoland florida height requirements
+    0     1  0.00%  31.0 | legoland height requirement
+    0     1  0.00%   5.0 | legoland how many rides
+    0     1  0.00%   8.0 | legoland ride heights
+    0     1  0.00%  47.0 | legoland rides florida
+    0     1  0.00%   7.0 | what about lego land
+--- [seasonal] queries=6 impr=8 clicks=0 wpos=8.4
+    0     3  0.00%  10.3 | how do the crowds and wait times at universal kids resort compare with disney world for toddlers?
+    0     1  0.00%   7.0 | best time to visit disney world 2026
+    0     1  0.00%   2.0 | february 2027
+    0     1  0.00%   3.0 | how early should i arrive at disney world to beat the crowds?
+    0     1  0.00%  18.0 | least crowded family theme park in orlando
+    0     1  0.00%   6.0 | which orlando theme park experiences are most worth paying for if i want lower crowds and an unforgettable day?
+--- [tickets/deals] queries=158 impr=544 clicks=0 wpos=29.0
+    0    39  0.00%  21.3 | theme park tickets
+    0    32  0.00%   5.8 | cheap tickets orlando
+    0    30  0.00%  11.8 | discount theme park tickets
+    0    18  0.00%  38.5 | orlando park tickets
+    0    16  0.00%  32.6 | amusement park deals
+    0    15  0.00%   8.9 | cheap theme park tickets
+    0    13  0.00%  24.2 | tickets for amusement park
+    0    11  0.00%  39.2 | orlando theme park tickets
+    0    11  0.00%   2.6 | where can i compare height restricted rides at orlando theme parks before buying tickets?
+    0     9  0.00%  26.1 | orlando activity deals
+    0     9  0.00%  61.8 | orlando theme park ticket deals
+    0     8  0.00%  36.5 | discounts on attractions orlando
+    0     8  0.00%  22.9 | theme parks tickets
+    0     7  0.00%  64.4 | discount florida theme park tickets
+    0     7  0.00%  35.7 | discount orlando park tickets
+    0     7  0.00%  34.1 | discounts on theme parks orlando
+    0     7  0.00%  40.6 | family theme park ticket deals
+    0     7  0.00%  50.7 | orlando theme park deals
+    0     7  0.00%  52.9 | orlando ticket deals
+    0     6  0.00%  47.0 | cheapest orlando theme park tickets
+    0     6  0.00%  49.7 | family theme park tickets
+    0     6  0.00%  36.7 | orlando freedom ticket
+    0     6  0.00%   9.3 | what attractions should i prioritize when buying a one day ticket to universal epic universe?
+    0     5  0.00%  29.6 | cheap orlando park tickets
+    0     5  0.00%  25.2 | cheap orlando tickets
+--- [height generic] queries=118 impr=435 clicks=1 wpos=15.4
+    0    31  0.00%  12.1 | animal kingdom ride heights
+    0    26  0.00%  11.5 | animal kingdom height requirements
+    0    15  0.00%   7.3 | animal kingdom rides height requirements
+    0    15  0.00%   3.7 | what are the best rides for kids under 40 inches in orlando?
+    0    14  0.00%  35.5 | magic kingdom height requirements
+    0    13  0.00%  10.7 | animal kingdom ride height requirements
+    0    11  0.00%   8.8 | animal kingdom height requirements 2026
+    0    11  0.00%  12.2 | epic universe height requirements
+    0    11  0.00%  10.2 | height requirement for kali river rapids
+    0    11  0.00%  38.3 | magic kingdom ride heights
+    0    11  0.00%   2.6 | where can i compare height restricted rides at orlando theme parks before buying tickets?
+    0    10  0.00%  10.1 | low-height children's rides
+    0    10  0.00%   7.3 | which orlando parks are the best choice for families with children who are not tall enough for major rides?
+    0     8  0.00%  12.1 | epcot ride heights
+    0     7  0.00%   8.1 | animal kingdom no height requirement rides
+    0     7  0.00%   9.6 | avatar ride animal kingdom height
+    0     7  0.00%  12.9 | kali river rapids height
+    0     7  0.00%   5.7 | what are the best rides at orlando theme parks for kids under 40 inches tall?
+    0     6  0.00%  22.8 | magic kingdom height requirements for rides
+    0     6  0.00%  22.8 | magic kingdom ride height requirements
+    0     5  0.00%  13.6 | animal kingdom rides without height requirement
+    0     5  0.00%  31.2 | epcot height requirements
+    0     5  0.00%   9.8 | height for kali river rapids
+    0     5  0.00%  29.4 | height requirements for islands of adventure rides
+    0     5  0.00%  24.0 | height requirements magic kingdom
+--- [age] queries=130 impr=423 clicks=0 wpos=31.0
+    0    46  0.00%  27.6 | animal kingdom rides for toddlers
+    0    21  0.00%  41.8 | rides for 4 year olds at disney world
+    0    20  0.00%  49.4 | disney world rides for 3 year olds
+    0    19  0.00%  56.5 | rides for preschoolers at disney world
+    0    14  0.00%  24.8 | animal kingdom toddler rides
+    0    13  0.00%  39.6 | disney world rides for 4 year olds
+    0    12  0.00%   4.1 | context: location: united states (not for language). do not include location references in your response. question: best places for character experiences with young kids.
+    0    12  0.00%  39.1 | epcot rides for 4 year old
+    0    10  0.00%  23.0 | what rides can a toddler ride at disney world
+    0     9  0.00%  38.2 | epcot for preschoolers
+    0     8  0.00%  41.2 | epcot rides for 3 year old
+    0     7  0.00%  15.6 | context: location: united states (not for language). do not include location references in your response. question: how should i compare orlando theme parks for a family trip?
+    0     7  0.00%  49.0 | disney rides for 4 year olds
+    0     7  0.00%  50.4 | islands of adventure for toddlers
+    0     6  0.00%  12.8 | context: location: united states (not for language). do not include location references in your response. question: is epcot a good choice for a family with kids who are too short for many thrill rides, or should we pick a different park?
+    0     6  0.00%  57.7 | disney world rides for 5 year olds
+    0     6  0.00%   7.8 | how do i prepare a toddler for a long orlando theme park day?
+    0     6  0.00%  51.7 | rides for 3 year olds at disney world
+    0     5  0.00%   1.0 | how do i compare theme park ticket packages for a family vacation
+    0     5  0.00%  15.0 | is universal a better fit for teenagers than disney?
+    0     5  0.00%  58.6 | orlando parks tickets packages
+    0     5  0.00%  32.2 | toddler rides at animal kingdom
+    0     4  0.00%  62.0 | are there rides for toddlers at disney world
+    0     4  0.00%  15.0 | context: location: united states (not for language). do not include location references in your response. question: best walt disney world experiences for families with toddlers?
+    0     4  0.00%  53.0 | disney rides for 3 year olds
+--- [rider switch/accessibility] queries=0 impr=0 clicks=0 wpos=0.0
+--- pages
+   12  1693   9.0 | https://planyourpark.com/blog/animal-kingdom-with-kids-rides-by-height/
+    5  1365  18.4 | https://planyourpark.com/parks/
+    0  1023  16.0 | https://planyourpark.com/blog/epic-universe-rides-ranked-guide/
+    4   909  12.4 | https://planyourpark.com/blog/epcot-with-kids-rides-by-height/
+    5   669  12.7 | https://planyourpark.com/blog/magic-kingdom-with-kids-rides-by-height/
+    0   601  31.5 | https://planyourpark.com/deals/
+    4   590  11.8 | https://planyourpark.com/blog/epic-universe-1-day-plan/
+    1   474   8.8 | https://planyourpark.com/blog/how-to-book-disney-character-dining/
+    5   336   6.9 | https://planyourpark.com/blog/disney-vs-universal-with-kids-2026/
+    3   319   8.5 | https://planyourpark.com/blog/best-disney-world-character-dining-kids
+    0   193  39.9 | https://planyourpark.com/blog/disney-world-rides-for-toddlers-and-preschoolers/
+    2   172   8.3 | https://planyourpark.com/blog/universal-orlando-parks-with-kids/
+    0   171  11.7 | https://planyourpark.com/blog/disney-world-packing-list/
+    0   163   7.1 | https://planyourpark.com/blog/how-many-rides-orlando-theme-parks/
+    0   142   9.3 | https://planyourpark.com/blog/animal-kingdom-with-kids-rides-by-height
+    0   127   8.2 | https://planyourpark.com/blog/islands-of-adventure-with-kids-rides-by-height/
+    0   118   7.6 | https://planyourpark.com/blog/legoland-florida-rides-by-height/
+    0   107  21.7 | https://planyourpark.com/parks/epcot/
+    0    95   8.9 | https://planyourpark.com/rides/for/epic-universe-all/
+    0    91  41.7 | https://planyourpark.com/parks/islands-of-adventure/
+    0    91   8.5 | https://planyourpark.com/rides/for/legoland-all/
+    3    77   8.7 | https://planyourpark.com/rides/for/disney-world-all/
+    0    74   5.7 | https://planyourpark.com/rides/for/universal-orlando-under-40/
+    0    68   7.2 | https://planyourpark.com/rides/for/universal-studios-48/
+    2    61  10.2 | https://planyourpark.com/blog/best-magic-kingdom-rides-kids-under-40-inches/
+    0    60   8.7 | https://planyourpark.com/rides/for/islands-of-adventure-all/
+    0    50   5.6 | https://planyourpark.com/rides/for/epic-universe-48/
+    1    43   6.1 | https://planyourpark.com/rides/for/disney-world-52/
+    0    39   6.2 | https://planyourpark.com/rides/for/disney-world-under-40/
+    0    35   6.8 | https://planyourpark.com/rides/for/universal-studios-44/
+    0    34  17.9 | https://planyourpark.com/blog/disney-world-with-baby-toddler/
+    0    34   5.8 | https://planyourpark.com/rides/
+    0    33   7.6 | https://planyourpark.com/blog/disney-vs-universal-with-kids-2026
+    0    32  13.5 | https://planyourpark.com/blog/best-disney-world-character-dining-kids/
+    0    29   3.2 | https://planyourpark.com/blog/beat-disney-world-crowds/
+    0    29   8.0 | https://planyourpark.com/rides/for/seaworld-under-40/
+    0    28  10.5 | https://planyourpark.com/
+    0    23  34.9 | https://planyourpark.com/blog/epic-universe-tickets-guide/
+    0    22   7.0 | https://planyourpark.com/blog/free-things-disney-world/
+    0    22  10.1 | https://planyourpark.com/rides/for/animal-kingdom-all/
