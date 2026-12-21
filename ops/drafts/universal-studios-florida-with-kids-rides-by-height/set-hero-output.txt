@@ -1,0 +1,2 @@
+Uploaded asset: image-efbc0980ad9cdc02883d1d4e6b3550e43262ae8f-1376x768-jpg
+Patch result: {"transactionId":"OF8XMqkml7uFUbklgVqVJE","results":[{"id":"drafts.blogPost-universal-studios-florida-with-kids-rides-by-height","operation":"update"}]}

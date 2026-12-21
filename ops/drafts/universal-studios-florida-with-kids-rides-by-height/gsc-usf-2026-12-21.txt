@@ -1,0 +1,135 @@
+
+=== TICKETS / DEALS (28d): 249 queries | 1003 impr | 0 clicks | avg_pos 33.2 ===
+    54 impr |  0 clk | pos   5.0 | cheap tickets orlando
+    50 impr |  0 clk | pos  24.3 | theme park tickets
+    37 impr |  0 clk | pos  42.1 | save on theme parks orlando
+    34 impr |  0 clk | pos  16.9 | discount theme park tickets
+    26 impr |  0 clk | pos  63.4 | epic universe tickets
+    25 impr |  0 clk | pos  38.3 | orlando park tickets
+    24 impr |  0 clk | pos  32.6 | amusement park deals
+    21 impr |  0 clk | pos  15.4 | cheap theme park tickets
+    18 impr |  0 clk | pos  43.2 | save on attractions orlando
+    17 impr |  0 clk | pos  24.8 | tickets for amusement park
+    14 impr |  0 clk | pos  59.4 | orlando theme park ticket deals
+    13 impr |  0 clk | pos  25.3 | orlando activity deals
+    13 impr |  0 clk | pos  42.6 | orlando theme park deals
+    12 impr |  0 clk | pos  44.9 | discount orlando park tickets
+    12 impr |  0 clk | pos  49.0 | cheap orlando theme park tickets
+    11 impr |  0 clk | pos  37.1 | orlando freedom ticket
+    11 impr |  0 clk | pos  39.2 | orlando theme park tickets
+    11 impr |  0 clk | pos  42.0 | family theme park ticket deals
+    11 impr |  0 clk | pos  45.7 | orlando park tickets deals
+    11 impr |  0 clk | pos  63.1 | discount florida theme park tickets
+    10 impr |  0 clk | pos   2.0 | how do i compare theme park ticket packages for a family vacation
+    10 impr |  0 clk | pos   6.7 | where can i compare height restricted rides at orlando theme parks before buying tickets?
+    10 impr |  0 clk | pos  36.2 | discounts on theme parks orlando
+    10 impr |  0 clk | pos  37.5 | cheap orlando park tickets
+    10 impr |  0 clk | pos  48.1 | cheapest orlando theme park tickets
+
+=== DISNEY HEIGHTS (28d): 62 queries | 244 impr | 1 clicks | avg_pos 14.0 ===
+    29 impr |  0 clk | pos  10.5 | animal kingdom ride heights
+    20 impr |  0 clk | pos   9.4 | animal kingdom height requirements
+    13 impr |  0 clk | pos  10.8 | animal kingdom ride height requirements
+    12 impr |  0 clk | pos   8.6 | animal kingdom rides height requirements
+    11 impr |  0 clk | pos   9.5 | animal kingdom height requirements 2026
+    10 impr |  0 clk | pos  43.1 | magic kingdom ride heights
+     9 impr |  0 clk | pos  11.7 | epcot ride heights
+     8 impr |  0 clk | pos   8.9 | avatar ride animal kingdom height
+     7 impr |  0 clk | pos  24.7 | magic kingdom height requirements
+     6 impr |  0 clk | pos   8.3 | animal kingdom no height requirement rides
+     6 impr |  0 clk | pos  12.7 | animal kingdom rides without height requirement
+     6 impr |  0 clk | pos  22.8 | magic kingdom height requirements for rides
+     6 impr |  0 clk | pos  29.3 | magic kingdom ride height requirements
+     5 impr |  1 clk | pos  10.4 | height requirements for animal kingdom
+     4 impr |  0 clk | pos   4.0 | animal kingdom rides with height requirements
+     4 impr |  0 clk | pos   8.0 | animal kingdom rides by height
+     4 impr |  0 clk | pos   9.0 | which disney world rides are best for kids under 40 inches?
+     4 impr |  0 clk | pos   9.8 | magic kingdom rides and height requirements
+     4 impr |  0 clk | pos  10.0 | no height requirement rides at animal kingdom
+     4 impr |  0 clk | pos  10.8 | epcot rides by height
+     4 impr |  0 clk | pos  21.8 | epcot height requirements
+     4 impr |  0 clk | pos  35.8 | magic kingdom rides without height requirement
+     3 impr |  0 clk | pos   5.0 | animal kingdom height requirements for rides
+     3 impr |  0 clk | pos   6.7 | no height requirement rides at epcot
+     3 impr |  0 clk | pos   7.0 | height requirements for animal kingdom rides
+
+=== ALL HEIGHT QUERIES (28d): 118 queries | 430 impr | 1 clicks | avg_pos 14.2 ===
+    29 impr |  0 clk | pos  10.5 | animal kingdom ride heights
+    20 impr |  0 clk | pos   4.1 | what are the best rides for kids under 40 inches in orlando?
+    20 impr |  0 clk | pos   9.4 | animal kingdom height requirements
+    13 impr |  0 clk | pos  10.8 | animal kingdom ride height requirements
+    12 impr |  0 clk | pos   8.6 | animal kingdom rides height requirements
+    11 impr |  0 clk | pos   9.1 | what are the best rides at orlando theme parks for kids under 40 inches tall?
+    11 impr |  0 clk | pos   9.5 | animal kingdom height requirements 2026
+    10 impr |  0 clk | pos   6.4 | which orlando parks are the best choice for families with children who are not tall enough for major rides?
+    10 impr |  0 clk | pos   6.7 | where can i compare height restricted rides at orlando theme parks before buying tickets?
+    10 impr |  0 clk | pos  16.3 | island of adventure height requirements
+    10 impr |  0 clk | pos  43.1 | magic kingdom ride heights
+     9 impr |  0 clk | pos  11.7 | epcot ride heights
+     9 impr |  0 clk | pos  14.2 | epic universe height requirements
+     8 impr |  0 clk | pos   8.9 | avatar ride animal kingdom height
+     8 impr |  0 clk | pos   9.8 | height requirement for kali river rapids
+     8 impr |  0 clk | pos  18.6 | islands of adventure height requirements
+     7 impr |  0 clk | pos  24.7 | magic kingdom height requirements
+     6 impr |  0 clk | pos   3.5 | what are the height requirements for rides at super nintendo world?
+     6 impr |  0 clk | pos   8.3 | animal kingdom no height requirement rides
+     6 impr |  0 clk | pos  12.7 | animal kingdom rides without height requirement
+     6 impr |  0 clk | pos  13.2 | kali river rapids height
+     6 impr |  0 clk | pos  22.8 | magic kingdom height requirements for rides
+     6 impr |  0 clk | pos  29.3 | magic kingdom ride height requirements
+     5 impr |  0 clk | pos   9.8 | height for kali river rapids
+     5 impr |  1 clk | pos  10.4 | height requirements for animal kingdom
+
+=== UNIVERSAL STUDIOS FL (28d): 38 queries | 95 impr | 0 clicks | avg_pos 13.1 ===
+    12 impr |  0 clk | pos   8.4 | how many rides are at universal studios orlando
+     9 impr |  0 clk | pos   7.1 | how many rides at universal studios orlando
+     8 impr |  0 clk | pos  13.6 | what are the 3 parks at universal studios orlando
+     7 impr |  0 clk | pos  14.9 | what parks are in universal studios orlando
+     5 impr |  0 clk | pos   4.6 | what reservations do i need for epic universe and universal studios florida at universal orlando?
+     4 impr |  0 clk | pos   8.8 | how many rides in universal studios orlando
+     4 impr |  0 clk | pos  13.2 | parks in universal studios
+     3 impr |  0 clk | pos   8.7 | how many rides does universal studios orlando have
+     3 impr |  0 clk | pos   9.0 | how do the child ticket rules at universal studios hollywood compare with disneyland?
+     3 impr |  0 clk | pos  27.7 | universal studios florida parks
+     3 impr |  0 clk | pos  29.0 | universal studios epic universe rides
+     2 impr |  0 clk | pos   3.5 | how many rides are at universal studios florida
+     2 impr |  0 clk | pos   7.0 | how many rides are there at universal studios orlando
+     2 impr |  0 clk | pos   9.0 | how many rides are in universal studios orlando
+     2 impr |  0 clk | pos  13.5 | universal studios different parks
+     2 impr |  0 clk | pos  14.0 | how many parks are in universal studios
+     2 impr |  0 clk | pos  25.5 | universal studios orlando parks
+     2 impr |  0 clk | pos  62.5 | universal studios orlando ride height requirements islands of adventure
+     1 impr |  0 clk | pos   1.0 | how many rides at universal studios florida
+     1 impr |  0 clk | pos   1.0 | how many rides universal studios orlando
+     1 impr |  0 clk | pos   1.0 | universal studios how many rides
+     1 impr |  0 clk | pos   2.0 | what about universal studios
+     1 impr |  0 clk | pos   3.0 | epic universe vs universal studios
+     1 impr |  0 clk | pos   6.0 | how much rides does universal studios have
+     1 impr |  0 clk | pos   8.0 | how many rides are at universal studios?
+
+=== DISNEY HEIGHTS (90d): 76 queries | 505 impr | 1 clicks | avg_pos 14.5 ===
+   108 impr |  0 clk | pos   8.5 | animal kingdom ride heights
+    42 impr |  0 clk | pos  11.9 | animal kingdom height requirements
+    30 impr |  0 clk | pos   7.9 | animal kingdom rides height requirements
+    25 impr |  0 clk | pos  33.8 | magic kingdom height requirements
+    24 impr |  0 clk | pos  12.5 | animal kingdom ride height requirements
+    15 impr |  0 clk | pos   8.9 | avatar ride animal kingdom height
+    15 impr |  0 clk | pos   9.3 | animal kingdom height requirements 2026
+    14 impr |  0 clk | pos   7.9 | animal kingdom rides and height requirements
+    14 impr |  0 clk | pos  39.3 | magic kingdom ride heights
+    11 impr |  0 clk | pos   6.8 | animal kingdom rides by height
+    11 impr |  0 clk | pos   8.5 | which of the following classic magic kingdom park attractions has a height requirement
+     9 impr |  0 clk | pos  10.7 | which disney world rides are best for kids under 40 inches?
+     9 impr |  0 clk | pos  11.7 | epcot ride heights
+     8 impr |  0 clk | pos   7.0 | height requirements for animal kingdom rides
+     8 impr |  0 clk | pos  13.4 | animal kingdom no height requirement rides
+     7 impr |  0 clk | pos   6.0 | animal kingdom height requirements for rides
+     7 impr |  0 clk | pos   8.3 | context: location: united states (not for language). do not include location references in your response. question: which animal kingdom attractions are best for little kids who aren’t tall enough for most rides?
+     7 impr |  0 clk | pos  26.3 | magic kingdom ride height requirements
+     6 impr |  0 clk | pos   4.5 | animal kingdom rides with height requirements
+     6 impr |  0 clk | pos  12.7 | animal kingdom rides without height requirement
+     6 impr |  0 clk | pos  22.8 | magic kingdom height requirements for rides
+     6 impr |  0 clk | pos  35.8 | magic kingdom rides without height requirement
+     5 impr |  0 clk | pos   9.8 | height requirements animal kingdom
+     5 impr |  1 clk | pos  10.4 | height requirements for animal kingdom
+     5 impr |  0 clk | pos  17.2 | magic kingdom rides and height requirements
