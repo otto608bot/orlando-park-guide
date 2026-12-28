@@ -11,12 +11,26 @@ declare global {
   }
 }
 
+const AMAZON_DOMAINS = ['amazon.com', 'amzn.to'];
+const TICKET_AFFILIATE_DOMAINS = [
+  'undercovertourist',
+  'dpbolvw.net',
+  'tkqlhce.com',
+  'anrdoezrs.net',
+  'kqzyfj.com',
+  'jdoqocy.com',
+];
+const MARKETPLACE_DOMAINS = ['viator.com', 'babyquip.com', 'stay22.com'];
+
+function matchesAny(href: string, domains: string[]): boolean {
+  const lower = href.toLowerCase();
+  return domains.some((domain) => lower.includes(domain));
+}
+
 function destinationType(href: string): string {
-  if (href.includes('amazon.com')) return 'amazon';
-  if (href.includes('undercovertourist') || href.includes('dpbolvw.net') || href.includes('tkqlhce.com') || href.includes('anrdoezrs.net')) {
-    return 'tickets';
-  }
-  if (href.includes('viator.com')) return 'marketplace';
+  if (matchesAny(href, AMAZON_DOMAINS)) return 'amazon';
+  if (matchesAny(href, TICKET_AFFILIATE_DOMAINS)) return 'tickets';
+  if (matchesAny(href, MARKETPLACE_DOMAINS)) return 'marketplace';
   return 'sponsored_external';
 }
 
@@ -25,18 +39,24 @@ export default function AffiliateClickTracker() {
     function onClick(event: MouseEvent) {
       const target = event.target;
       if (!(target instanceof Element)) return;
-      const link = target.closest<HTMLAnchorElement>('a[target="_blank"]');
+      const link = target.closest<HTMLAnchorElement>('a[href]');
       if (!link) return;
 
       const href = link.href;
-      const sponsored = link.rel.includes('sponsored') || href.includes('amazon.com') || href.includes('dpbolvw.net') || href.includes('tkqlhce.com') || href.includes('anrdoezrs.net');
-      if (!sponsored || !window.gtag) return;
+      const isAffiliate =
+        link.rel.includes('sponsored') ||
+        matchesAny(href, AMAZON_DOMAINS) ||
+        matchesAny(href, TICKET_AFFILIATE_DOMAINS) ||
+        matchesAny(href, MARKETPLACE_DOMAINS);
+
+      if (!isAffiliate || !window.gtag) return;
 
       window.gtag('event', 'affiliate_click', {
         page_path: window.location.pathname,
         destination_type: destinationType(href),
         link_text: (link.textContent || '').trim().slice(0, 120),
         link_url: href,
+        amazon_tag: link.dataset.amazonTag || undefined,
       });
     }
 

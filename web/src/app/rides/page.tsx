@@ -5,11 +5,13 @@ import { sanityClient } from "@/lib/sanity";
 import RidesClient from "./RidesClient";
 import { createPageMetadata, getRidesHubJsonLd } from "@/lib/seo";
 import { RIDE_HEIGHT_PRESETS } from "@/lib/ride-presets";
+import TripPlanningBanner from "@/components/TripPlanningBanner";
+import { AFFILIATE_LINKS } from "@/config/affiliate-links";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "Orlando Ride Finder by Height — Kids & Families (2026)",
+  title: "Orlando Ride Height Finder (2026–2027): Filter 150+ Disney & Universal Rides",
   description:
-    "Filter every major Orlando theme park ride by your kid’s height, thrill level, and park. Shareable presets for under 40\", 44\", 48\", and calm rides — Disney, Universal, Epic Universe & more.",
+    "Enter your child's height once to see every ride they can ride at Disney World, Universal, Epic Universe, SeaWorld & LEGOLAND. Shareable height lists for families.",
   path: "/rides",
   keywords: [
     "orlando rides by height",
@@ -153,6 +155,15 @@ export default async function RidesPage() {
       </section>
 
       <RidesClient rides={rides} />
+
+      <TripPlanningBanner
+        amazonSlug="rides"
+        ticketHref={AFFILIATE_LINKS.ucDealsPage}
+        ticketHeading="Ready to book your park days? Save on Orlando tickets"
+        ticketCopy="Once you know which parks fit your kids' heights, compare authorized discount Disney World, Universal Orlando, Epic Universe, SeaWorld & LEGOLAND tickets."
+        ticketCtaText="Compare Discount Tickets →"
+        emailSource="rides"
+      />
 
       <style>{`
         .rides-page-wrapper {

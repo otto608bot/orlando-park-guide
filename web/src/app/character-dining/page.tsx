@@ -4,11 +4,13 @@ import { sanityClient } from "@/lib/sanity";
 import type { CharacterDining } from "@/lib/sanity-types";
 import CharacterDiningClient from "./CharacterDiningClient";
 import { createPageMetadata, getCharacterDiningJsonLd } from "@/lib/seo";
+import TripPlanningBanner from "@/components/TripPlanningBanner";
+import { AFFILIATE_LINKS } from "@/config/affiliate-links";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "Disney World Character Dining List (2026): Prices, Meals & Characters",
+  title: "Disney World Character Dining (2026–2027): Prices, Characters & 60-Day Booking",
   description:
-    "Disney World character meals in one list: which characters appear at breakfast, lunch or dinner, Disney's official price tier, and how to book at 60 days.",
+    "Compare every Disney World character meal in one chart: which characters appear at breakfast, lunch & dinner, official price tiers, and whether you need a park ticket.",
   path: "/character-dining",
 });
 
@@ -111,6 +113,15 @@ export default async function CharacterDiningPage() {
           no extra cost to you. <Link href="/affiliate-disclosure/">Learn more</Link>.
         </p>
       </section>
+
+      <TripPlanningBanner
+        amazonSlug="character-dining"
+        ticketHref={AFFILIATE_LINKS.disney4DayParkHopper}
+        ticketHeading="Need Disney World Tickets for In-Park Character Dining?"
+        ticketCopy="In-park meals like Cinderella's Royal Table, Crystal Palace, and Tusker House require valid park admission. Compare authorized multi-day Disney ticket savings."
+        ticketCtaText="Compare Disney Tickets →"
+        emailSource="character-dining"
+      />
 
       <style>{`
         .dining-page { max-width: 1200px; margin: 0 auto; }

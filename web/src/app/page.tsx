@@ -8,9 +8,9 @@ import HomepageHeader from "@/components/HomepageHeader";
 import { createPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "Orlando Parks Ride Finder for Kids — Height & Thrill Filters",
+  title: "Plan Your Park: Orlando Ride Finder by Kid Height — Disney, Universal & Epic Universe",
   description:
-    "Plan Orlando theme parks with kids: filter Disney, Universal, Epic Universe, SeaWorld & LEGOLAND rides by height, thrills, and accessibility — then pick the right park.",
+    "Filter every Disney World, Universal Orlando, Epic Universe, SeaWorld & LEGOLAND ride by your child's height and thrill level — free family planning tool + ticket deals.",
   path: "/",
   keywords: [
     "orlando theme parks with kids",
@@ -109,7 +109,7 @@ export default async function HomePage() {
             <div className="email-signup-icon">🏰</div>
             <h3>Get Weekly Disney Tips</h3>
             <p>Closures, new rides, and money-saving tips — delivered every Tuesday.</p>
-            <NewsletterForm />
+            <NewsletterForm source="homepage" />
           </div>
         </section>
       </div>
