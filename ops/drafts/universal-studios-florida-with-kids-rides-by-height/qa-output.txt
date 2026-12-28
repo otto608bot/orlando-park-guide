@@ -1,0 +1,61 @@
+[Pass 1] PASS | link resolves /affiliate-disclosure/ (200)
+[Pass 1] PASS | anchor<=60 "affiliate disclosure" (20)
+[Pass 1] PASS | link resolves /rides/for/universal-studios-all/ (200)
+[Pass 1] PASS | anchor<=60 "Universal Studios Florida ride find" (37)
+[Pass 1] PASS | link resolves /rides/for/universal-studios-under-40/ (200)
+[Pass 1] PASS | anchor<=60 "Universal Studios under-40-inch rid" (43)
+[Pass 1] PASS | link resolves /rides/for/universal-studios-44/ (200)
+[Pass 1] PASS | anchor<=60 "44-inch Universal Studios ride find" (37)
+[Pass 1] PASS | link resolves /rides/for/universal-studios-48/ (200)
+[Pass 1] PASS | anchor<=60 "48-inch ride finder" (19)
+[Pass 1] PASS | link resolves /rides/for/universal-studios-52/ (200)
+[Pass 1] PASS | anchor<=60 "52-inch ride finder" (19)
+[Pass 1] PASS | link resolves /blog/universal-orlando-parks-with-kids/ (200)
+[Pass 1] PASS | anchor<=60 "Universal Orlando parks with kids g" (39)
+[Pass 1] PASS | link resolves /parks/ (200)
+[Pass 1] PASS | anchor<=60 "Orlando park chooser" (20)
+[Pass 1] PASS | link resolves /rides/for/universal-studios-calm-under-40/ (200)
+[Pass 1] PASS | anchor<=60 "calm under-40-inch ride finder" (30)
+[Pass 1] PASS | link resolves /blog/universal-orlando-height-requirements/ (200)
+[Pass 1] PASS | anchor<=60 "Universal Orlando height requiremen" (43)
+[Pass 1] PASS | link resolves /blog/how-many-rides-orlando-theme-parks/ (200)
+[Pass 1] PASS | anchor<=60 "Orlando theme park ride counts by h" (40)
+[Pass 1] PASS | link resolves https://www.amazon.com/s?k=quick+dry+microfiber+travel+towel+kids&tag=planyourpar0a-20 (0)
+[Pass 1] PASS | anchor<=60 "quick-dry microfiber towel" (26)
+[Pass 1] PASS | link resolves https://www.amazon.com/s?k=crossbody+belt+bag+theme+park&tag=planyourpar0a-20 (200)
+[Pass 1] PASS | anchor<=60 "theme park belt bag" (19)
+[Pass 1] PASS | link resolves https://www.amazon.com/s?k=clip+on+stroller+fan+rechargeable&tag=planyourpar0a-20 (200)
+[Pass 1] PASS | anchor<=60 "stroller fan" (12)
+[Pass 1] PASS | link resolves https://www.amazon.com/s?k=kids+insulated+water+bottle+leakproof&tag=planyourpar0a-20 (200)
+[Pass 1] PASS | anchor<=60 "reusable insulated water bottles" (32)
+[Pass 1] PASS | link resolves https://www.amazon.com/s?k=disposable+rain+ponchos+family+pack&tag=planyourpar0a-20 (200)
+[Pass 1] PASS | anchor<=60 "compact rain ponchos" (20)
+[Pass 1] PASS | link resolves /blog/islands-of-adventure-with-kids-rides-by-height/ (200)
+[Pass 1] PASS | anchor<=60 "Islands of Adventure with kids" (30)
+[Pass 1] PASS | link resolves /blog/epic-universe-with-kids-rides-by-height/ (200)
+[Pass 1] PASS | anchor<=60 "Epic Universe with kids" (23)
+[Pass 1] PASS | link resolves /deals/ (200)
+[Pass 1] PASS | anchor<=60 "Orlando theme park ticket deals pag" (36)
+[Pass 1] PASS | link resolves /parks/universal-studios-florida/ (200)
+[Pass 1] PASS | anchor<=60 "Universal Studios Florida park over" (39)
+[Pass 1] PASS | amazon links use ONLY tag=planyourpar0a-20 (5)
+[Pass 1] PASS | disclosure is first block before affiliate links
+[Pass 1] PASS | no first-person lore / invented visits
+[Pass 1] PASS | links USF ride finder >=5 (6)
+[Pass 1] PASS | links park chooser /parks/
+[Pass 1] PASS | links /deals/
+[Pass 1] PASS | links park page /parks/universal-studios-florida/
+[Pass 1] PASS | all 12 operating rides mentioned with correct heights
+[Pass 1] PASS | permanent and temporary closures noted
+[Pass 2] PASS | no empty headings
+[Pass 2] PASS | no empty list items
+[Pass 2] PASS | no markdown tables
+[Pass 2] PASS | internal links have trailing slash
+[Pass 2] PASS | excerpt <=170 chars (165)
+[Pass 2] PASS | title <=95 chars (90)
+[Pass 2] PASS | title has primary query
+[Pass 2] PASS | Sanity doc is draft ID
+[Pass 2] PASS | Portable Text blocks >= 40 (73)
+[Pass 2] PASS | hero/IG/pin images + CREDITS.md exist
+
+TOTAL: 59/59 passed, 0 failed
