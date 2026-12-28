@@ -1,6 +1,8 @@
 # Backlog
 
 ## P0 — this sprint
+- [ ] **Universal Orlando with toddlers (2026-12-28)** — Sanity draft `drafts.blogPost-universal-orlando-with-toddlers` (hero set, dual QA 64/64 PASS, integrity + draft live QA 0 findings) + Buffer pack `ops/buffer/universal-orlando-with-toddlers-2026-12/` await CEO approval — `ops/drafts/universal-orlando-with-toddlers/QA-NOTES.md`
+- [ ] **Popeye & Bluto's Bilge-Rat Barges closure Jan 15 – Feb 15, 2027** — Sanity draft `drafts.r5PBb5Nahg2bY9oktfr2V4` (`isClosed: true`) staged; publish on Jan 15, 2027 and revert `isClosed` after Feb 15, 2027 (note: Dudley Do-Right's Ripsaw Falls moved to Feb 17–21, 2027 on official park hours page)
 - [ ] **Epic Universe with kids (2026-12-14)** — Sanity draft `drafts.blogPost-epic-universe-with-kids-rides-by-height` + ride-name drafts (Battle at the Ministry, Mine-Cart Madness) await review; original hero/IG/pin pending (`ops/buffer/epic-universe-with-kids-rides-by-height-2026-12/README.md`) — `ops/drafts/epic-universe-with-kids/QA-NOTES.md`
 - [ ] **CTR refresh: `epic-universe-rides-ranked-guide`** (1,023 impr / 0 clicks / pos 16.0, 28d to 2026-12-12) — retarget to "best rides ranked", add heights summary + link to the Epic with-kids post to avoid cannibalization
 - [ ] **Fyre Drill closure Jan 25 – Feb 4, 2027** — flip `eu-fyre-drill` isClosed as a draft when it starts; revert after

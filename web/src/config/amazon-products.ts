@@ -814,6 +814,14 @@ export const AMAZON_MODULES: AmazonModule[] = [
     productIds: ["anker-zolo-20k", "stroller-fan-amacool", "simple-modern-kids-14oz", "cloudten-ponchos-4pk"],
   },
   {
+    id: "universal-toddlers-gear",
+    slug: "universal-orlando-with-toddlers",
+    afterHeading: "Practical tips for a toddler day at Universal",
+    variant: "compact",
+    title: "Our picks: Universal Orlando with Toddlers",
+    productIds: ["stroller-3dlite", "stroller-fan-amacool", "prohear-032-kids", "simple-modern-kids-14oz"],
+  },
+  {
     id: "legoland-heights",
     slug: "legoland-florida-rides-by-height",
     variant: "compact",
@@ -986,6 +994,7 @@ export const AMAZON_TAG_BY_SLUG: Record<string, string> = {
   "disney-world-rides-for-toddlers-and-preschoolers": "pyp-toddler-20",
   "disney-world-with-baby-toddler": "pyp-toddler-20",
   "best-magic-kingdom-rides-kids-under-40-inches": "pyp-toddler-20",
+  "universal-orlando-with-toddlers": "pyp-toddler-20",
 
   // Ride height finder, presets & height guides
   rides: "pyp-heights-20",

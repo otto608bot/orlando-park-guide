@@ -1,0 +1,24 @@
+{
+  "_createdAt": "2026-03-31T14:00:12Z",
+  "_id": "r5PBb5Nahg2bY9oktfr2V4",
+  "_rev": "q5bQv6QFqWcAZeLNabDZOV",
+  "_type": "ride",
+  "_updatedAt": "2026-03-31T17:42:32Z",
+  "accessibility": [
+    "transfer-accessible",
+    "not-pregnant-safe",
+    "loud-audio",
+    "sudden-movements"
+  ],
+  "description": "A rough whitewater raft ride",
+  "heightRequirement": 42,
+  "image": null,
+  "name": "Popeye & Bluto's Bilge-Rat Barges",
+  "park": "Islands of Adventure",
+  "rideDuration": "5 min",
+  "rideType": "Raft Ride",
+  "slug": {
+    "current": "ioa-popeye"
+  },
+  "thrillLevel": 4
+}
