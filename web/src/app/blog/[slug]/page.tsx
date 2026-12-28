@@ -396,12 +396,19 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
         const isInternal = href.startsWith("/") || href.startsWith("https://planyourpark.com") || href.startsWith("http://planyourpark.com");
         const cleanHref = href.replace(/^https?:\/\/planyourpark\.com/, "");
 
+        const isPartnerAffiliate = /undercovertourist|dpbolvw\.net|tkqlhce\.com|anrdoezrs\.net|kqzyfj\.com|jdoqocy\.com|viator\.com|babyquip\.com|stay22\.com/i.test(href);
+
         return isInternal ? (
           <Link href={cleanHref || href} className="inline-link">
             {children}
           </Link>
         ) : (
-          <a href={href} target="_blank" rel="noopener noreferrer" className="affiliate-link">
+          <a
+            href={href}
+            target="_blank"
+            rel={isPartnerAffiliate ? "sponsored noopener noreferrer" : "noopener noreferrer"}
+            className="affiliate-link"
+          >
             {children}
           </a>
         );
