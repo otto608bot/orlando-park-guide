@@ -1,0 +1,66 @@
+[Pass 1] PASS | link resolves /affiliate-disclosure/ (200)
+[Pass 1] PASS | anchor<=60 "affiliate disclosure" (20)
+[Pass 1] PASS | link resolves /rides/for/universal-orlando-under-40/ (200)
+[Pass 1] PASS | anchor<=60 "Universal Orlando ride finder" (29)
+[Pass 1] PASS | link resolves /parks/ (200)
+[Pass 1] PASS | anchor<=60 "park chooser" (12)
+[Pass 1] PASS | link resolves /blog/disney-vs-universal-with-kids-2026/ (200)
+[Pass 1] PASS | anchor<=60 "Disney vs. Universal with kids" (30)
+[Pass 1] PASS | link resolves /blog/universal-orlando-parks-with-kids/ (200)
+[Pass 1] PASS | anchor<=60 "Universal Orlando parks with kids" (33)
+[Pass 1] PASS | link resolves /blog/islands-of-adventure-with-kids-rides-by-height/ (200)
+[Pass 1] PASS | anchor<=60 "Islands of Adventure with kids" (30)
+[Pass 1] PASS | link resolves /blog/epic-universe-with-kids-rides-by-height/ (200)
+[Pass 1] PASS | anchor<=60 "Epic Universe with kids" (23)
+[Pass 1] PASS | link resolves /blog/disney-world-packing-list-kids/ (200)
+[Pass 1] PASS | anchor<=60 "Disney World packing list for kids" (34)
+[Pass 1] PASS | link resolves https://www.amazon.com/dp/B085L71L9R?tag=planyourpar0a-20 (200)
+[Pass 1] PASS | anchor<=60 "stroller fan" (12)
+[Pass 1] PASS | link resolves https://www.amazon.com/dp/B0B5YHCPJ6?tag=planyourpar0a-20 (200)
+[Pass 1] PASS | anchor<=60 "kids water bottle" (17)
+[Pass 1] PASS | link resolves https://www.amazon.com/dp/B0DGN9C8QF?tag=planyourpar0a-20 (200)
+[Pass 1] PASS | anchor<=60 "gallon snack and wet-clothes bags" (33)
+[Pass 1] PASS | link resolves /deals/ (200)
+[Pass 1] PASS | anchor<=60 "deals page" (10)
+[Pass 1] PASS | link resolves /rides/for/universal-orlando-under-40/ (200)
+[Pass 1] PASS | anchor<=60 "ride finder" (11)
+[Pass 1] PASS | amazon links use ONLY tag=planyourpar0a-20 (3)
+[Pass 1] PASS | disclosure is first block before affiliate links
+[Pass 1] PASS | no first-person lore / invented visits
+[Pass 1] PASS | links Universal ride finder
+[Pass 1] PASS | links park chooser /parks/
+[Pass 1] PASS | links /deals/
+[Pass 1] PASS | ride mentioned in post and official evidence: Caro-Seuss-el
+[Pass 1] PASS | ride mentioned in post and official evidence: One Fish, Two Fish
+[Pass 1] PASS | ride mentioned in post and official evidence: Storm Force Accelatron
+[Pass 1] PASS | ride mentioned in post and official evidence: Kang & Kodos
+[Pass 1] PASS | ride mentioned in post and official evidence: Villain-Con Minion Blast
+[Pass 1] PASS | ride mentioned in post and official evidence: Constellation Carousel
+[Pass 1] PASS | ride mentioned in post and official evidence: Fyre Drill
+[Pass 1] PASS | ride mentioned in post and official evidence: E.T. Adventure
+[Pass 1] PASS | ride mentioned in post and official evidence: Yoshi's Adventure
+[Pass 1] PASS | ride mentioned in post and official evidence: Trolls Trollercoaster
+[Pass 1] PASS | ride mentioned in post and official evidence: The Cat in the Hat
+[Pass 1] PASS | ride mentioned in post and official evidence: Seuss Trolley
+[Pass 1] PASS | ride mentioned in post and official evidence: Flight of the Hippogriff
+[Pass 1] PASS | ride mentioned in post and official evidence: Skull Island
+[Pass 1] PASS | ride mentioned in post and official evidence: Pteranodon Flyers
+[Pass 1] PASS | ride mentioned in post and official evidence: Camp Jurassic
+[Pass 1] PASS | ride mentioned in post and official evidence: If I Ran the Zoo
+[Pass 1] PASS | ride mentioned in post and official evidence: Me Ship, The Olive
+[Pass 1] PASS | ride mentioned in post and official evidence: Viking Training Camp
+[Pass 1] PASS | ride mentioned in post and official evidence: Hogwarts Express
+[Pass 1] PASS | closures noted
+[Pass 1] PASS | official evidence dated 2026-12-28
+[Pass 2] PASS | no empty headings
+[Pass 2] PASS | no empty list items
+[Pass 2] PASS | no markdown tables
+[Pass 2] PASS | internal links have trailing slash
+[Pass 2] PASS | excerpt <=170 chars (151)
+[Pass 2] PASS | title <=95 chars (78)
+[Pass 2] PASS | title has primary query
+[Pass 2] PASS | Sanity doc is draft ID
+[Pass 2] PASS | Portable Text blocks >= 40 (73)
+[Pass 2] PASS | hero/IG/pin images + CREDITS.md exist
+
+TOTAL: 64/64 passed, 0 failed

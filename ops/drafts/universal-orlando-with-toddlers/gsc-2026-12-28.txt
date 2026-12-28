@@ -1,0 +1,237 @@
+=== 28d 2026-11-29..2026-12-26 queries=1181 sum_impr=5084 sum_clicks=1
+--- [universal_toddler_preschool] queries=13 impr=99 clicks=0 wpos=30.2
+    0    35  0.00%  47.8 | islands of adventure for toddlers
+    0    15  0.00%  64.8 | atrações infantis epic universe
+    0    13  0.00%   7.5 | which universal theme park is best for families with young kids?
+    0    12  0.00%   3.8 | how does universal orlando resort compare with walt disney world for families with young kids?
+    0     7  0.00%   6.6 | how does universal kids resort compare with disney world for character experiences with preschoolers?
+    0     5  0.00%   8.6 | which is better for families with toddlers, walt disney world or universal orlando?
+    0     3  0.00%  10.3 | how do the crowds and wait times at universal kids resort compare with disney world for toddlers?
+    0     2  0.00%   3.5 | context: location: united states (not for language). do not include location references in your response. question: is universal orlando or disney world better for toddlers?
+    0     2  0.00%  12.5 | i am a 25-34 or 35-44 year old in the education, energy, finance, healthcare, professional services, real estate, or technology industry. my job seniority is at the vp, executive, entry, senior, manager, or director level. my main motivations: kids are top motivator to visit walt disney world resort – wanting the kids to experience before they are too old as well as kids themselves asking to come, followed by experiencing product (meeting favorite characters and attractions) which has been increasing over the years and enjoying the atmosphere (sights, music, sounds, smells) my main pain points: expense and value are top barrier, followed by the fear kids are too young to come to wdw (which has seen a decrease) and planning complexity is universal orlando or disney world better for toddlers?
+    0     2  0.00%   8.0 | is universal orlando or disney world better for toddlers?
+    0     1  0.00%   5.0 | best universal park for young kids
+    0     1  0.00%  16.0 | epic universe toddler rides
+    0     1  0.00%  11.0 | should i go to disney world or universal studios with toddlers
+--- [toddler_all] queries=108 impr=627 clicks=0 wpos=35.5
+    0    72  0.00%  29.7 | animal kingdom rides for toddlers
+    0    35  0.00%  47.8 | islands of adventure for toddlers
+    0    24  0.00%  18.1 | what rides can a toddler ride at disney world
+    0    23  0.00%  62.6 | epcot with toddlers
+    0    23  0.00%   5.7 | what are the best rides for kids under 40 inches in orlando?
+    0    21  0.00%  39.1 | rides for 4 year olds at disney world
+    0    20  0.00%  47.9 | disney world rides for 3 year olds
+    0    20  0.00%  50.9 | rides for preschoolers at disney world
+    0    19  0.00%  32.1 | animal kingdom toddler rides
+    0    18  0.00%  45.1 | disney world rides for 4 year olds
+    0    16  0.00%  33.2 | walt disney world with infants
+    0    15  0.00%  64.8 | atrações infantis epic universe
+    0    13  0.00%  31.9 | disney world with infant
+    0    13  0.00%  45.2 | epcot for preschoolers
+    0    13  0.00%  40.8 | epcot rides for 4 year old
+    0    12  0.00%  41.0 | disney rides for 4 year olds
+    0    11  0.00%  31.2 | disney world with a toddler
+    0    11  0.00%  50.2 | epcot rides for toddlers
+    0    10  0.00%  37.7 | toddler rides at animal kingdom
+    0     9  0.00%  46.7 | rides for 3 year olds at disney world
+    0     9  0.00%  48.6 | toddler rides at disney world
+    0     9  0.00%  17.0 | what are the best rides at orlando theme parks for kids under 40 inches tall?
+    0     7  0.00%   8.9 | are there any disney world attractions for babies and toddlers?
+    0     7  0.00%   7.9 | how do i prepare a toddler for a long orlando theme park day?
+    0     7  0.00%   6.6 | how does universal kids resort compare with disney world for character experiences with preschoolers?
+    0     6  0.00%  49.3 | best rides for toddlers at disney world
+    0     6  0.00%  26.5 | disney world with a 1 year old
+    0     6  0.00%  51.0 | epcot rides for 2 year olds
+    0     6  0.00%  35.0 | rides at animal kingdom for toddlers
+    0     6  0.00%  57.0 | rides for 2 year olds at disney world
+    0     5  0.00%  31.4 | disney world rides for 1 year olds
+    0     5  0.00%  49.4 | disney world rides for toddlers
+    0     5  0.00%  45.2 | epcot rides for 3 year old
+    0     5  0.00%  30.0 | rides for toddlers at animal kingdom
+    0     5  0.00%  70.2 | rides for toddlers at epcot
+    0     5  0.00%   8.6 | which is better for families with toddlers, walt disney world or universal orlando?
+    0     4  0.00%  54.5 | are there rides for toddlers at disney world
+    0     4  0.00%  60.0 | best epcot rides for toddlers
+    0     4  0.00%  53.5 | disney rides for 3 year olds
+    0     4  0.00%   5.0 | i want to know what rides are suitable for toddlers at disney world.
+--- [universal_kids_family] queries=69 impr=273 clicks=0 wpos=21.0
+    0    65  0.00%  41.7 | islands of adventure for kids
+    0    23  0.00%  18.7 | universal epic universe rides
+    0    13  0.00%   7.5 | which universal theme park is best for families with young kids?
+    0    12  0.00%   3.8 | how does universal orlando resort compare with walt disney world for families with young kids?
+    0     9  0.00%   8.3 | disney world or universal orlando for kids under 8 in the summer?
+    0     9  0.00%  17.8 | islands of adventure height requirements
+    0     8  0.00%   6.6 | evaluate the amusement parks company universal orlando on what parks are best for kids under 6
+    0     8  0.00%   7.6 | is universal orlando or disney world better for young children?
+    0     8  0.00%   9.9 | which universal park is best for kids
+    0     7  0.00%   6.6 | how does universal kids resort compare with disney world for character experiences with preschoolers?
+    0     6  0.00%  22.0 | islands of adventure ride heights
+    0     5  0.00%  29.4 | height requirements for islands of adventure rides
+    0     5  0.00%   6.4 | how do child ticket prices at universal orlando and walt disney world compare?
+    0     5  0.00%   4.4 | how do ticket prices for children compare between universal orlando and disney world?
+    0     5  0.00%  20.2 | universal islands of adventure height requirements
+    0     4  0.00%  16.8 | height requirements for islands of adventure
+    0     4  0.00%  24.2 | islands of adventure ride height requirements
+    0     4  0.00%  32.8 | universal epic universe height requirements
+    0     3  0.00%  10.3 | how do the crowds and wait times at universal kids resort compare with disney world for toddlers?
+    0     3  0.00%   4.3 | how do universal orlando and walt disney world compare on ride variety?
+    0     3  0.00%   9.3 | islands of adventure height requirements for rides
+    0     3  0.00%   6.7 | islands of adventure rides by height
+    0     3  0.00%  21.3 | universal epic rides
+    0     3  0.00%  29.0 | universal studios epic universe rides
+    0     2  0.00%   8.0 | best universal park for kids
+    0     2  0.00%   3.0 | compare universal orlando and disney world size, ride intensity, and family fit
+    0     2  0.00%  12.0 | height requirements islands of adventure
+    0     2  0.00%   8.0 | how do the child ticket rules at universal studios hollywood compare with disneyland?
+    0     2  0.00%   8.0 | how do universal kids resort and universal orlando differ in rides for kids under 8?
+    0     2  0.00%  12.5 | i am a 25-34 or 35-44 year old in the education, energy, finance, healthcare, professional services, real estate, or technology industry. my job seniority is at the vp, executive, entry, senior, manager, or director level. my main motivations: kids are top motivator to visit walt disney world resort – wanting the kids to experience before they are too old as well as kids themselves asking to come, followed by experiencing product (meeting favorite characters and attractions) which has been increasing over the years and enjoying the atmosphere (sights, music, sounds, smells) my main pain points: expense and value are top barrier, followed by the fear kids are too young to come to wdw (which has seen a decrease) and planning complexity is universal orlando or disney world better for toddlers?
+    0     2  0.00%   9.0 | islands of adventure rides height requirements
+    0     2  0.00%  19.0 | universal hulk ride height
+    0     2  0.00%  62.5 | universal studios orlando ride height requirements islands of adventure
+    0     2  0.00%   5.5 | which universal park is more kid friendly
+    0     1  0.00%   5.0 | best universal park for young kids
+    0     1  0.00%   9.0 | disney world vs universal orlando: which is better for my family?
+    0     1  0.00%  10.0 | disney world vs. universal orlando vs. seaworld: which is best for kids under 8?
+    0     1  0.00%  32.0 | epic adventure universal rides
+    0     1  0.00%   5.0 | epic universal rides
+    0     1  0.00%  28.0 | epic universal studios rides
+--- [universal_all] queries=361 impr=1218 clicks=0 wpos=21.1
+    0    65  0.00%  41.7 | islands of adventure for kids
+    0    46  0.00%  63.0 | epic universe tickets
+    0    43  0.00%  21.3 | epic universe rides
+    0    35  0.00%  47.8 | islands of adventure for toddlers
+    0    23  0.00%  18.7 | universal epic universe rides
+    0    21  0.00%  20.5 | epic universe guide
+    0    19  0.00%  15.9 | epic universe attractions
+    0    19  0.00%  24.1 | epic universe ride list
+    0    19  0.00%  22.1 | epic universe rides list
+    0    16  0.00%  16.6 | epic universe rides ranked
+    0    15  0.00%  64.8 | atrações infantis epic universe
+    0    15  0.00%  16.7 | epic universe height requirements
+    0    13  0.00%   2.9 | universal epic universe
+    0    13  0.00%   7.5 | which universal theme park is best for families with young kids?
+    0    12  0.00%   9.9 | detail epic universe tickets options, package structures, and base pricing rules
+    0    12  0.00%  11.6 | epic universe best rides
+    0    12  0.00%   3.8 | how does universal orlando resort compare with walt disney world for families with young kids?
+    0    12  0.00%   8.4 | how many rides are at universal studios orlando
+    0    12  0.00%  27.2 | universal epic universe tickets
+    0    12  0.00%   8.8 | what are the best rides at epic universe?
+    0    11  0.00%  20.5 | best rides epic universe
+    0    11  0.00%  14.7 | rides at epic universe
+    0     9  0.00%   8.3 | disney world or universal orlando for kids under 8 in the summer?
+    0     9  0.00%   8.9 | epic universe touring plan
+    0     9  0.00%   7.1 | how many rides at universal studios orlando
+    0     9  0.00%  17.8 | islands of adventure height requirements
+    0     9  0.00%   8.1 | what attractions should i prioritize when buying a one day ticket to universal epic universe?
+    0     8  0.00%  17.9 | epic universe vacation planning omaha
+    0     8  0.00%   6.6 | evaluate the amusement parks company universal orlando on what parks are best for kids under 6
+    0     8  0.00%   7.6 | is universal orlando or disney world better for young children?
+    0     8  0.00%   9.9 | which universal park is best for kids
+    0     7  0.00%  10.1 | can you do epic universe in one day
+    0     7  0.00%  16.6 | epic universe vacation planning arlington
+    0     7  0.00%  17.3 | guide to epic universe
+    0     7  0.00%   6.6 | how does universal kids resort compare with disney world for character experiences with preschoolers?
+    0     7  0.00%   7.4 | kid friendly rides at epic universe
+    0     7  0.00%  20.4 | kids at epic universe
+    0     7  0.00%  17.9 | one day at epic universe
+    0     7  0.00%   8.7 | which combo ticket is best for universal epic universe plus disney?
+    0     6  0.00%   6.8 | do i need a separate ticket for epic universe?
+--- [disney_vs_universal] queries=26 impr=95 clicks=0 wpos=7.4
+    0    12  0.00%   3.8 | how does universal orlando resort compare with walt disney world for families with young kids?
+    0     9  0.00%   8.3 | disney world or universal orlando for kids under 8 in the summer?
+    0     8  0.00%   7.6 | is universal orlando or disney world better for young children?
+    0     7  0.00%   6.6 | how does universal kids resort compare with disney world for character experiences with preschoolers?
+    0     7  0.00%   8.7 | which combo ticket is best for universal epic universe plus disney?
+    0     6  0.00%  14.2 | is universal a better fit for teenagers than disney?
+    0     5  0.00%   6.4 | how do child ticket prices at universal orlando and walt disney world compare?
+    0     5  0.00%   4.4 | how do ticket prices for children compare between universal orlando and disney world?
+    0     5  0.00%   8.6 | which is better for families with toddlers, walt disney world or universal orlando?
+    0     4  0.00%   7.8 | which is better for teenagers, walt disney world or universal orlando?
+    0     3  0.00%   5.7 | disney o universal: ¿cuál es mejor para niños?
+    0     3  0.00%  10.3 | how do the crowds and wait times at universal kids resort compare with disney world for toddlers?
+    0     3  0.00%   4.3 | how do universal orlando and walt disney world compare on ride variety?
+    0     2  0.00%   3.0 | compare universal orlando and disney world size, ride intensity, and family fit
+    0     2  0.00%   3.5 | context: location: united states (not for language). do not include location references in your response. question: is universal orlando or disney world better for toddlers?
+    0     2  0.00%   8.0 | how do the child ticket rules at universal studios hollywood compare with disneyland?
+    0     2  0.00%  12.5 | i am a 25-34 or 35-44 year old in the education, energy, finance, healthcare, professional services, real estate, or technology industry. my job seniority is at the vp, executive, entry, senior, manager, or director level. my main motivations: kids are top motivator to visit walt disney world resort – wanting the kids to experience before they are too old as well as kids themselves asking to come, followed by experiencing product (meeting favorite characters and attractions) which has been increasing over the years and enjoying the atmosphere (sights, music, sounds, smells) my main pain points: expense and value are top barrier, followed by the fear kids are too young to come to wdw (which has seen a decrease) and planning complexity is universal orlando or disney world better for toddlers?
+    0     2  0.00%   8.0 | is universal orlando or disney world better for toddlers?
+    0     1  0.00%   2.0 | disney or universal
+    0     1  0.00%   9.0 | disney world vs universal orlando: which is better for my family?
+    0     1  0.00%  10.0 | disney world vs. universal orlando vs. seaworld: which is best for kids under 8?
+    0     1  0.00%  11.0 | how do height requirements at universal studios hollywood compare with disneyland?
+    0     1  0.00%  10.0 | how does universal orlando resort compare with walt disney world for teenagers?
+    0     1  0.00%   6.0 | is universal studios florida or walt disney world a better vacation for families with kids of all ages?
+    0     1  0.00%  10.0 | should i choose universal orlando or walt disney world for a family trip with a 7 year old?
+    0     1  0.00%  11.0 | should i go to disney world or universal studios with toddlers
+--- top pages (Universal & toddler/under-40 related)
+    7  1529  16.6 | https://planyourpark.com/parks/
+    2   797  16.1 | https://planyourpark.com/blog/epic-universe-rides-ranked-guide/
+    0   783  10.0 | https://planyourpark.com/blog/islands-of-adventure-with-kids-rides-by-height/
+    3   694  12.6 | https://planyourpark.com/blog/epic-universe-1-day-plan/
+    0   419   8.0 | https://planyourpark.com/blog/epic-universe-with-kids-rides-by-height/
+    0   374   6.9 | https://planyourpark.com/blog/how-many-rides-orlando-theme-parks/
+    4   341   8.3 | https://planyourpark.com/blog/universal-orlando-parks-with-kids/
+    0   282  38.9 | https://planyourpark.com/blog/disney-world-rides-for-toddlers-and-preschoolers/
+    4   277   7.2 | https://planyourpark.com/blog/disney-vs-universal-with-kids-2026/
+    0   252  27.4 | https://planyourpark.com/blog/epic-universe-tickets-guide/
+    0   176  19.9 | https://planyourpark.com/blog/disney-world-with-baby-toddler/
+    0   147   9.5 | https://planyourpark.com/rides/for/epic-universe-48/
+    0   132  24.0 | https://planyourpark.com/parks/epcot/
+    0   109  43.0 | https://planyourpark.com/parks/islands-of-adventure/
+    0    98   6.3 | https://planyourpark.com/rides/for/universal-orlando-under-40/
+    0    77   8.7 | https://planyourpark.com/rides/for/islands-of-adventure-all/
+    1    70   8.4 | https://planyourpark.com/rides/for/epic-universe-all/
+    1    66   8.4 | https://planyourpark.com/rides/for/legoland-all/
+    0    64   6.8 | https://planyourpark.com/rides/for/universal-studios-48/
+    0    56   8.4 | https://planyourpark.com/rides/for/disney-world-all/
+    2    45   5.2 | https://planyourpark.com/rides/for/disney-world-52/
+    0    44   7.6 | https://planyourpark.com/blog/disney-vs-universal-with-kids-2026
+    0    43   6.9 | https://planyourpark.com/rides/for/universal-studios-44/
+    0    41   6.6 | https://planyourpark.com/rides/for/disney-world-under-40/
+    0    38   8.5 | https://planyourpark.com/rides/for/seaworld-under-40/
+    0    28   9.1 | https://planyourpark.com/rides/for/animal-kingdom-all/
+    0    26  13.7 | https://planyourpark.com/blog/best-magic-kingdom-rides-kids-under-40-inches/
+    0    21   8.1 | https://planyourpark.com/rides/for/hollywood-studios-all/
+    0    18   4.1 | https://planyourpark.com/rides/for/magic-kingdom-48/
+    0    18  18.4 | https://planyourpark.com/rides/for/universal-orlando-all/
+    3    15   5.8 | https://planyourpark.com/rides/for/epcot-under-40/
+    0    15  10.5 | https://planyourpark.com/rides/for/under-40/
+    0    12   9.3 | https://planyourpark.com/rides/for/universal-studios-all/
+    1    11   6.6 | https://planyourpark.com/rides/for/animal-kingdom-under-40/
+    0    11   5.5 | https://planyourpark.com/rides/for/magic-kingdom-under-40/
+    0     9   4.6 | https://planyourpark.com/rides/for/epic-universe-44/
+    0     9   5.8 | https://planyourpark.com/rides/for/height-44/
+    0     8   5.5 | https://planyourpark.com/rides/for/epcot-44/
+    0     8   6.9 | https://planyourpark.com/rides/for/epcot-calm-under-40/
+    0     8   5.9 | https://planyourpark.com/rides/for/legoland-48/
+    0     8   5.9 | https://planyourpark.com/rides/for/magic-kingdom-44/
+    1     7   3.6 | https://planyourpark.com/rides/for/islands-of-adventure-48/
+    0     7   7.4 | https://planyourpark.com/rides/for/universal-orlando-52/
+    0     7  10.1 | https://planyourpark.com/rides/for/universal-orlando-calm-under-40/
+    0     7   7.4 | https://planyourpark.com/rides/for/universal-studios-under-40/
+    0     6   5.7 | https://planyourpark.com/rides/for/hollywood-studios-48/
+    0     6   5.5 | https://planyourpark.com/rides/for/islands-of-adventure-under-40/
+    0     6   7.8 | https://planyourpark.com/rides/for/legoland-under-40/
+    0     5   4.2 | https://planyourpark.com/rides/for/animal-kingdom-48/
+    0     5   5.6 | https://planyourpark.com/rides/for/hollywood-studios-under-40/
+    0     4   1.5 | https://planyourpark.com/rides/for/epic-universe-under-40/
+    0     4   6.8 | https://planyourpark.com/rides/for/universal-studios-52/
+    0     3   7.0 | https://planyourpark.com/rides/for/disney-world-48/
+    0     3   6.7 | https://planyourpark.com/rides/for/epcot-52/
+    0     3   3.7 | https://planyourpark.com/rides/for/epic-universe-52/
+    0     3   7.0 | https://planyourpark.com/rides/for/magic-kingdom-all/
+    0     3  10.3 | https://planyourpark.com/rides/for/universal-orlando-44/
+    0     3   8.7 | https://planyourpark.com/rides/for/universal-orlando-48/
+    0     2   8.0 | https://planyourpark.com/blog/universal-orlando-summer-2026/
+    0     2   9.0 | https://planyourpark.com/rides/for/calm/
+    0     2   6.5 | https://planyourpark.com/rides/for/disney-world-calm-under-40/
+    0     2   9.0 | https://planyourpark.com/rides/for/epcot-all/
+    0     2   6.0 | https://planyourpark.com/rides/for/height-52/
+    0     2   3.0 | https://planyourpark.com/rides/for/hollywood-studios-44/
+    0     2   7.0 | https://planyourpark.com/rides/for/legoland-52/
+    0     1   5.0 | https://planyourpark.com/parks/magic-kingdom/
+    0     1  11.0 | https://planyourpark.com/rides/for/disney-world-44/
+    0     1   1.0 | https://planyourpark.com/rides/for/epic-universe-calm-under-40/
+    0     1   1.0 | https://planyourpark.com/rides/for/legoland-calm-under-40/
+    0     1  10.0 | https://planyourpark.com/rides/for/magic-kingdom-calm-under-40/
+    0     1   9.0 | https://planyourpark.com/rides/for/seaworld-calm-under-40/

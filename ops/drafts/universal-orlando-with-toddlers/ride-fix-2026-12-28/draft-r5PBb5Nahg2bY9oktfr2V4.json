@@ -1,0 +1,23 @@
+{
+  "_id": "drafts.r5PBb5Nahg2bY9oktfr2V4",
+  "_type": "ride",
+  "accessibility": [
+    "transfer-accessible",
+    "not-pregnant-safe",
+    "loud-audio",
+    "sudden-movements"
+  ],
+  "description": "A rough whitewater raft ride",
+  "heightRequirement": 42,
+  "image": null,
+  "name": "Popeye & Bluto's Bilge-Rat Barges",
+  "park": "Islands of Adventure",
+  "rideDuration": "5 min",
+  "rideType": "Raft Ride",
+  "slug": {
+    "current": "ioa-popeye"
+  },
+  "thrillLevel": 4,
+  "isClosed": true,
+  "closureNote": "Temporarily closed for scheduled maintenance January 15 \u2013 February 15, 2027 (official Universal Orlando park hours page, checked Dec 28, 2026). Revert isClosed when it reopens after February 15, 2027."
+}
