@@ -5,7 +5,7 @@
  * cards. Monthly link checks should walk AMAZON_PRODUCTS and hit each
  * https://www.amazon.com/dp/{asin} URL.
  *
- * Verified on November 24, 2026. Do not put prices or live star ratings
+ * Verified on November 24, 2026. January 1, 2027 monthly check replaced dead, unavailable, and weak picks. Do not put prices or live star ratings
  * on the site. Page-type tracking IDs (pyp-pack-20 and the rest) were
  * created the same day; planyourpar0a-20 stays the fallback for the
  * footer, the disclosure page, and hrefs stored in Sanity.
@@ -222,9 +222,9 @@ export const AMAZON_PRODUCTS: Record<AmazonProductId, AmazonProduct> = {
   },
   "anker-nano-5k": {
     id: "anker-nano-5k",
-    name: "Anker Nano 5,000mAh Power Bank",
-    why: "A slim 5,000mAh backup fits in a pocket when the big battery bank is in the stroller.",
-    asin: "B0F8J4WK57",
+    name: "Anker Nano 10,000mAh Power Bank",
+    why: "A slim backup fits in a pocket when the big battery bank is in the stroller.",
+    asin: "B0DGGKSV1X",
   },
   "fire-kids-tablet-8": {
     id: "fire-kids-tablet-8",
@@ -338,7 +338,7 @@ export const AMAZON_PRODUCTS: Record<AmazonProductId, AmazonProduct> = {
     id: "sungait-polarized",
     name: "SUNGAIT Polarized Sunglasses",
     why: "Polarized lenses cut glare on bright park days, which matters when kids are in direct sun for hours.",
-    asin: "B00E4NYQK4",
+    asin: "B07MH4Q8HN",
   },
   "baleaf-upf-shirt": {
     id: "baleaf-upf-shirt",
@@ -350,43 +350,43 @@ export const AMAZON_PRODUCTS: Record<AmazonProductId, AmazonProduct> = {
     id: "nb-608",
     name: "New Balance 608 Walking Shoes",
     why: "A supportive walking shoe is easier on feet after miles of park walking. Pick your family's size.",
-    asin: "B000P6GQ2C",
+    asin: "B07B3SF1NJ",
   },
   "refresh-tears": {
     id: "refresh-tears",
     name: "Refresh Plus Lubricating Eye Drops",
     why: "Single-use lubricating drops help with dry, tired eyes after a windy or air-conditioned park day.",
-    asin: "B000052YPM",
+    asin: "B000YMFZEA",
   },
   "imodium-ad": {
     id: "imodium-ad",
     name: "Imodium A-D Caplets",
     why: "An over-the-counter anti-diarrheal is worth packing in a family first-aid kit, used as the label directs.",
-    asin: "B000GCCO5O",
+    asin: "B01ASIAW4W",
   },
   "dramamine-kids": {
     id: "dramamine-kids",
     name: "Dramamine for Kids",
     why: "Kids' Dramamine is an OTC option for motion sickness, dosed as the label or your pediatrician directs.",
-    asin: "B000GG7H4A",
+    asin: "B0DSR9DFR2",
   },
   "nite-ize-sbiner": {
     id: "nite-ize-sbiner",
     name: "Nite Ize S-Biner Dual Carabiner",
     why: "A dual-carabiner keeps car keys clipped to a bag so they are harder to drop in a crowded park.",
-    asin: "B001E8XJ66",
+    asin: "B000WUIGYA",
   },
   "yogasleep-rohm": {
     id: "yogasleep-rohm",
     name: "Yogasleep Rohm Portable Sound Machine",
     why: "A compact white-noise machine helps little kids sleep in a bright or noisy resort room.",
-    asin: "B07PNR99L3",
+    asin: "B01D50RZQI",
   },
   "mission-cooling-gaiter": {
     id: "mission-cooling-gaiter",
     name: "MISSION Cooling Neck Gaiter",
     why: "A UPF cooling gaiter stays wet and cool around the neck in hot afternoon lines.",
-    asin: "B088TXW27T",
+    asin: "B00JE5FGBU",
   },
   "foe-aloe-gel": {
     id: "foe-aloe-gel",
@@ -404,7 +404,7 @@ export const AMAZON_PRODUCTS: Record<AmazonProductId, AmazonProduct> = {
     id: "columbia-watertight",
     name: "Columbia Watertight II Rain Jacket",
     why: "A packable rain jacket is more comfortable than a poncho if a storm lasts more than a few minutes. Pick your size.",
-    asin: "B0FYHVSZF4",
+    asin: "B00DQYWIHA",
   },
   "baleaf-rash-guard": {
     id: "baleaf-rash-guard",
@@ -468,9 +468,9 @@ export const AMAZON_PRODUCTS: Record<AmazonProductId, AmazonProduct> = {
   },
   "dove-dark-chocolate": {
     id: "dove-dark-chocolate",
-    name: "DOVE Promises Dark Chocolate",
+    name: "Dove Dark Chocolate Promises (2-Pack)",
     why: "Individually wrapped dark chocolate squares are an easy treat or blood-sugar backup.",
-    asin: "B07BMJVQSQ",
+    asin: "B01E5WS3BG",
   },
   "extra-gum": {
     id: "extra-gum",
@@ -498,15 +498,15 @@ export const AMAZON_PRODUCTS: Record<AmazonProductId, AmazonProduct> = {
   },
   "sunx-towelettes": {
     id: "sunx-towelettes",
-    name: "Sun X SPF 30 Sunscreen Towelettes",
+    name: "Eagle Wipes SPF 50 Mineral Sunscreen Wipes",
     why: "Single-use sunscreen wipes are easier to use on squirmy kids than another bottle of lotion.",
-    asin: "B003SPMZFW",
+    asin: "B0DB63D1NY",
   },
   "pampers-swaddlers": {
     id: "pampers-swaddlers",
     name: "Pampers Swaddlers Diapers",
     why: "Pack the size your child already wears, plus a few extras, so you are not hunting a store mid-day.",
-    asin: "B07FDNPK7K",
+    asin: "B08V6T37X5",
   },
   "pampers-wipes-travel": {
     id: "pampers-wipes-travel",
@@ -542,7 +542,7 @@ export const AMAZON_PRODUCTS: Record<AmazonProductId, AmazonProduct> = {
     id: "simple-modern-kids-pack",
     name: "Simple Modern Kids Backpack",
     why: "A small kids backpack lets a school-age child carry their own water, snacks, and a poncho.",
-    asin: "B08FFNRVRH",
+    asin: "B0C3NKXRQ8",
   },
 };
 
@@ -1043,6 +1043,20 @@ const ASIN_ALIASES: Record<string, AmazonProductId> = {
   B077TQRHC3: "bandaid-proheal",
   B09HRW7ZHB: "frogg-toggs-chilly-pad",
   B0D7GCYHD5: "cloudten-ponchos-4pk",
+  B0F8J4WK57: "anker-nano-5k",
+  B00E4NYQK4: "sungait-polarized",
+  B000P6GQ2C: "nb-608",
+  B000052YPM: "refresh-tears",
+  B000GCCO5O: "imodium-ad",
+  B000GG7H4A: "dramamine-kids",
+  B001E8XJ66: "nite-ize-sbiner",
+  B07PNR99L3: "yogasleep-rohm",
+  B088TXW27T: "mission-cooling-gaiter",
+  B0FYHVSZF4: "columbia-watertight",
+  B07BMJVQSQ: "dove-dark-chocolate",
+  B003SPMZFW: "sunx-towelettes",
+  B07FDNPK7K: "pampers-swaddlers",
+  B08FFNRVRH: "simple-modern-kids-pack",
 };
 
 const ASIN_TO_PRODUCT: Record<string, AmazonProductId> = {
